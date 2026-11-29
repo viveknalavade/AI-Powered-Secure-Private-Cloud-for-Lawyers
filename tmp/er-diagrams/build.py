@@ -1,0 +1,61 @@
+from pathlib import Path
+import html
+O=Path('output/presentation/er-diagrams');parts=[]
+def text(x,y,s,size=28,anchor='middle',color='#172f40',bold=False):parts.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Arial,sans-serif" font-size="{size}" fill="{color}" font-weight="{700 if bold else 400}">{html.escape(s)}</text>')
+def line(pts):parts.append('<polyline points="'+' '.join(f'{x},{y}' for x,y in pts)+'" fill="none" stroke="#526779" stroke-width="3"/>')
+def rect(x,y,w,h,fill='#e7f2fa',stroke='#24658a'):parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{fill}" stroke="{stroke}" stroke-width="3"/>')
+def badge(x,y,s):rect(x-24,y-23,48,36,'#ffffff','#ffffff');text(x,y+4,s,28,bold=True)
+def entity(x,y,w,name,color='#e7f2fa'):rect(x,y,w,86,color);text(x+w/2,y+53,name,31,bold=True)
+def attr(x,y,name,pk=False,w=250):parts.append(f'<ellipse cx="{x}" cy="{y}" rx="{w/2}" ry="31" fill="#fff" stroke="#8298a7" stroke-width="2"/>');text(x,y+9,name,25);parts.append(f'<line x1="{x-len(name)*6}" x2="{x+len(name)*6}" y1="{y+14}" y2="{y+14}" stroke="#172f40" stroke-width="2"/>') if pk else None
+def diamond(x,y,label,w=170):parts.append(f'<polygon points="{x},{y-48} {x+w/2},{y} {x},{y+48} {x-w/2},{y}" fill="#e1f0e3" stroke="#558464" stroke-width="3"/>');text(x,y+8,label,24,bold=True)
+def start(title,sub):
+ global parts;parts=['<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440"><rect width="2560" height="1440" fill="white"/>'];text(1280, sixty:=62,title,43,bold=True,color='#123f67');text(1280,103,sub,25,color='#4e6472')
+def save(name): (O/(name+'.svg')).write_text(''.join(parts)+'</svg>',encoding='utf8')
+start('Secure Lawyer Cloud | ER diagram 1','Core entities, selected attributes and relationship diamonds')
+# Connections are placed before nodes so endpoints cannot obscure labels.
+line([(1100,195),(840,355),(500,450)]);line([(1460,195),(1720,355),(2060,450)])
+line([(500,536),(790,635),(1100,743)]);line([(2060,536),(1770,635),(1460,743)])
+line([(1100,770),(770,910),(540,962)]);line([(1460,770),(1790,910),(2020,962)])
+line([(1190,786),(1040,1070),(850,1210)]);line([(1370,786),(1520,1070),(1700,1210)])
+for args in [(840,355,'Profile'),(1720,355,'Profile'),(790,635,'Submits'),(1770,635,'Assigned'),(770,910,'Contains'),(1790,910,'Summary'),(1040,1070,'Schedules',190),(1520,1070,'Reviewed',190)]:diamond(*args)
+for x,y,s in [(1020,250,'1'),(615,435,'1'),(1540,250,'1'),(1945,435,'1'),(580,575,'1'),(1020,710,'M'),(1980,575,'1'),(1540,710,'M'),(1010,815,'1'),(620,954,'M'),(1550,815,'1'),(1940,954,'1'),(1150,880,'1'),(915,1170,'M'),(1410,880,'1'),(1640,1170,'1')]:badge(x,y,s)
+for a,b in [((1100,177),(855,172)),((1460,177),(1695,172)),((1460,219),(1695,249)),((440,450),(270,361)),((530,450),(550,354)),((2020,450),(1990,350)),((2170,450),(2350,390)),((1280,700),(1280,635)),((1460,717),(1510,551)),((310,920),(250,858)),((350,1006),(280,1090)),((2220,920),(2310,845)),((2220,1006),(2310,1090)),((760,1296),(670,1340)),((1650,1296),(1610,1340))]:line([a,b])
+entity(1100,150,360,'users','#ece8f6');attr(730,172,'id (PK)',True);attr(1820,172,'email');attr(1820,249,'phone')
+entity(330,450,340,'clients');attr(230,330,'id (PK)',True);attr(550,323,'city')
+entity(1890,450,340,'lawyers','#e5f3df');attr(1980,319,'specialization',w=320);attr(2350,359,'id (PK)',True)
+entity(1100,700,360,'legal_cases','#fff0dc');attr(1280,604,'id (PK)',True);attr(1510,520,'status')
+entity(200,920,340,'documents');attr(230,827,'id (PK)',True);attr(270,1121,'original_file_name',w=320)
+entity(2020,920,370,'case_summaries','#e5f3df');attr(2310,814,'id (PK)',True);attr(2310,1121,'state')
+entity(680,1210,340,'meetings');attr(650,1358,'starts_at')
+entity(1530,1210,340,'lawyer_reviews','#e5f3df');attr(1640,1358,'rating')
+text(80,1410,'Rectangle: entity   |   Oval: attribute   |   Diamond: relationship   |   Underline: primary key',23,'start')
+text(2480,1410,'Maximum counts shown; related records may be absent.',23,'end')
+save('01_Conceptual-ER-Diagram')
+
+start('Secure Lawyer Cloud | ER diagram 2','All 16 tables | Selected fields | PK = primary key, FK = foreign key, UQ = unique')
+# Parent/child tree. Additional enforced links are named explicitly below.
+line([(1280,264),(1280,292),(530,292),(530,325)]);line([(1280,264),(1280,325)]);line([(1280,292),(2030,292),(2030,325)])
+line([(530,490),(530,524),(1130,524),(1130,560)]);line([(1280,490),(1280,560)])
+line([(1280,738),(1280,785)]);line([(190,785),(2370,785)])
+for x in [190,550,910,1270,1630,1990,2350]:line([(x,785),(x,860)])
+for x,y,s in [(1010,289,'1'),(560,311,'1'),(1310,310,'1'),(2000,310,'1'),(560,518,'1'),(1088,550,'M'),(1310,507,'1'),(1310,550,'M'),(1310,767,'1')]:badge(x,y,s)
+for x,s in zip([190,550,910,1270,1630,1990,2350],['M','M','M','M','1','1','1']):badge(x+22,825,s)
+def box(x,y,w,h,name,rows,col='#22638e',title_size=27):
+ rect(x,y,w,h,'#fff',col);parts.append(f'<path d="M{x+8},{y} H{x+w-8} Q{x+w},{y} {x+w},{y+8} V{y+43} H{x} V{y+8} Q{x},{y} {x+8},{y}" fill="{col}"/>');text(x+w/2,y+31,name,title_size,color='white',bold=True)
+ for i,row in enumerate(rows):text(x+16,y+77+i*33,row,23,'start')
+box(1055,132,450,132,'users',['PK id  VARCHAR(12)','email VARCHAR(254) • phone BIGINT'],'#664594')
+box(305,325,450,165,'clients',['PK id  VARCHAR(12)','FK/UQ user_id  VARCHAR(12)','account_role  ENUM'],'#216a98')
+box(1055,325,450,165,'lawyers',['PK id  VARCHAR(12)','FK/UQ user_id  VARCHAR(12)','years_of_experience  INT'],'#3e7c44')
+box(1805,325,450,165,'admins',['PK id  VARCHAR(12)','FK/UQ user_id  VARCHAR(12)','account_role  ENUM'],'#97612c')
+box(1030,560,500,178,'legal_cases',['PK id  VARCHAR(12)','FK client_id / lawyer_id  VARCHAR(12)','status  VARCHAR(30)'],'#a04445')
+children=[('documents',['PK id','FK case_id / uploaded_by','file_size  BIGINT'],'#216a98'),('case_history',['PK id','FK case_id / actor_id','status  VARCHAR(30)'],'#216a98'),('meetings',['PK id • FK case_id','starts_at  DATETIME(6)','type  VARCHAR(12)'],'#216a98'),('notifications',['PK id • FK case_id','FK recipient_id','read_at  DATETIME(6)'],'#216a98'),('case_summaries',['PK id • FK/UQ case_id','state  VARCHAR(16)','key_id  VARCHAR(32)'],'#3e7c44'),('case_document_indexes',['PK/FK case_id','state  VARCHAR(16)','key_id  VARCHAR(32)'],'#3e7c44'),('lawyer_reviews',['PK id • FK/UQ case_id','FK client_id / lawyer_id','rating  INT'],'#3e7c44')]
+for i,(name,rows,col) in enumerate(children):box(25+i*360,860,330,181,name,rows,col,23 if len(name)<20 else 22)
+text(80,1090,'Additional FKs: clients to documents; users to case_history and notifications; clients and lawyers to lawyer_reviews.',25,'start')
+text(80,1130,'Profile FKs check (user_id, account_role). The review-to-case FK checks (case_id, client_id, lawyer_id) together.',25,'start')
+text(80,1184,'Support tables without declared foreign keys',28,'start',bold=True)
+support=[('admin_activity',['PK id • actor_id / target_id','action  VARCHAR(40)']),('admin_control',['PK id  INT','Single coordination row: id = 1']),('id_sequences',['PK prefix  VARCHAR(8)','next_value  BIGINT']),('flyway_schema_history',['PK installed_rank  INT','version  VARCHAR(50)'])]
+for i,(name,rows) in enumerate(support):box(80+i*620,1210,540,132,name,rows,'#66747b')
+text(80,1389,'Entity IDs and their references: VARCHAR(12). UUID request keys remain VARCHAR(36). Selected columns only.',24,'start')
+text(80,1425,'1 = one; M = many. Maximum counts shown; child records may be absent. Clients and lawyers are M:N through legal_cases.',24,'start')
+save('02_Database-ER-Diagram')
+print('Created two SVG diagrams.')

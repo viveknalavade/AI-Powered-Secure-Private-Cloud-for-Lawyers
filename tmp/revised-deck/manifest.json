@@ -1,0 +1,114 @@
+[
+  {
+    "number": 1,
+    "title": "Original title"
+  },
+  {
+    "number": 2,
+    "title": "Introduction"
+  },
+  {
+    "number": 3,
+    "title": "Problem statements"
+  },
+  {
+    "number": 4,
+    "title": "System architecture (preserved)"
+  },
+  {
+    "number": 5,
+    "title": "ER diagram: core relationships"
+  },
+  {
+    "number": 6,
+    "title": "ER diagram: all tables"
+  },
+  {
+    "number": 7,
+    "title": "Key features"
+  },
+  {
+    "number": 8,
+    "title": "How our project is different"
+  },
+  {
+    "number": 9,
+    "title": "AI-assisted case review"
+  },
+  {
+    "number": 10,
+    "title": "Database creation"
+  },
+  {
+    "number": 11,
+    "title": "users table"
+  },
+  {
+    "number": 12,
+    "title": "clients table"
+  },
+  {
+    "number": 13,
+    "title": "lawyers table"
+  },
+  {
+    "number": 14,
+    "title": "admins table"
+  },
+  {
+    "number": 15,
+    "title": "legal_cases table"
+  },
+  {
+    "number": 16,
+    "title": "documents table"
+  },
+  {
+    "number": 17,
+    "title": "case_history table"
+  },
+  {
+    "number": 18,
+    "title": "case_summaries table"
+  },
+  {
+    "number": 19,
+    "title": "case_document_indexes table"
+  },
+  {
+    "number": 20,
+    "title": "meetings table"
+  },
+  {
+    "number": 21,
+    "title": "notifications table"
+  },
+  {
+    "number": 22,
+    "title": "lawyer_reviews table"
+  },
+  {
+    "number": 23,
+    "title": "admin_activity table"
+  },
+  {
+    "number": 24,
+    "title": "admin_control table"
+  },
+  {
+    "number": 25,
+    "title": "id_sequences table"
+  },
+  {
+    "number": 26,
+    "title": "flyway_schema_history table"
+  },
+  {
+    "number": 27,
+    "title": "Future scope (preserved)"
+  },
+  {
+    "number": 28,
+    "title": "Conclusion (preserved)"
+  }
+]

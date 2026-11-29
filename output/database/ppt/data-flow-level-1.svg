@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="white"/>
+<text x="45" y="70" fill="#183D38" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Data-flow diagram: internal processes</text>
+<text x="45" y="111" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Level 1 summary. Repeated actors and stores represent the same entity. Each lane names the input, output and storage.</text>
+<rect x="45" y="190" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="225" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Client / Lawyer / Admin</text>
+<rect x="705" y="190" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="227" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">1. Authentication</text>
+<rect x="1540" y="190" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="222" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">users + role profiles</text>
+<polyline points="410,212 705,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,207 705,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,217 705,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,237 410,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,232 410,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,242 410,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="184" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">credentials / account data</text>
+<text x="422" y="260" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">token / account</text>
+<polyline points="1235,212 1540,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,207 1540,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,217 1540,212" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,237 1235,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,232 1235,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,242 1235,237" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="184" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">account / password hash</text>
+<rect x="45" y="301" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="336" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Client / Lawyer</text>
+<rect x="705" y="301" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="338" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">2. Lawyer discovery &amp; profiles</text>
+<rect x="1540" y="301" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="333" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">lawyers + lawyer_reviews</text>
+<polyline points="410,323 705,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,318 705,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,328 705,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,348 410,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,343 410,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,353 410,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="295" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">filters / profile changes</text>
+<text x="422" y="371" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">profile list</text>
+<polyline points="1235,323 1540,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,318 1540,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,328 1540,323" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,348 1235,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,343 1235,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,353 1235,348" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="295" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">profiles / review data</text>
+<rect x="45" y="412" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="447" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Client / Assigned lawyer</text>
+<rect x="705" y="412" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="449" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">3. Case submission &amp; review</text>
+<rect x="1540" y="412" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="444" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">legal_cases + case_history</text>
+<polyline points="410,434 705,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,429 705,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,439 705,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,459 410,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,454 410,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,464 410,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="406" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">case details / decisions</text>
+<text x="422" y="482" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">case status</text>
+<polyline points="1235,434 1540,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,429 1540,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,439 1540,434" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,459 1235,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,454 1235,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,464 1235,459" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="406" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">case record / status</text>
+<rect x="45" y="523" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="558" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Client / Assigned lawyer</text>
+<rect x="705" y="523" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="560" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">4. Document management</text>
+<rect x="1540" y="523" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="555" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">documents + private files</text>
+<polyline points="410,545 705,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,540 705,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,550 705,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,570 410,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,565 410,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,575 410,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="517" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">file bytes / download ID</text>
+<text x="422" y="593" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">file / upload result</text>
+<polyline points="1235,545 1540,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,540 1540,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,550 1540,545" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,570 1235,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,565 1235,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,575 1235,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="517" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">metadata / encrypted bytes</text>
+<rect x="45" y="634" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="669" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Assigned lawyer</text>
+<rect x="705" y="634" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="671" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">5. AI analysis &amp; questions</text>
+<rect x="1540" y="634" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="666" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">summaries + document indexes</text>
+<polyline points="410,656 705,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,651 705,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,661 705,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,681 410,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,676 410,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,686 410,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="628" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">case text / question</text>
+<text x="422" y="704" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">AI result / cited answer</text>
+<polyline points="1235,656 1540,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,651 1540,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,661 1540,656" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,681 1235,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,676 1235,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,686 1235,681" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="628" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">encrypted results / index</text>
+<rect x="45" y="745" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="780" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Client / Assigned lawyer</text>
+<rect x="705" y="745" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="782" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">6. Meetings &amp; notifications</text>
+<rect x="1540" y="745" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="777" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">meetings + notifications</text>
+<polyline points="410,767 705,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,762 705,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,772 705,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,792 410,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,787 410,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,797 410,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="739" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">schedule / response / read</text>
+<text x="422" y="815" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">schedule / updates</text>
+<polyline points="1235,767 1540,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,762 1540,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,772 1540,767" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,792 1235,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,787 1235,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,797 1235,792" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="739" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">meeting state / messages</text>
+<rect x="45" y="856" width="365" height="67" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="227.5" y="891" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Administrator</text>
+<rect x="705" y="856" width="530" height="67" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="970.0" y="893" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">7. Account administration</text>
+<rect x="1540" y="856" width="340" height="67" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1710.0" y="888" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">users, lawyers + admin audit</text>
+<polyline points="410,878 705,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,873 705,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="695,883 705,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="705,903 410,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,898 410,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="420,908 410,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="422" y="850" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">approval / access changes</text>
+<text x="422" y="926" fill="#183D38" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">change confirmation</text>
+<polyline points="1235,878 1540,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,873 1540,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1530,883 1540,878" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1540,903 1235,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,898 1235,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1245,908 1235,903" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1247" y="850" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">verification / audit record</text>
+<text x="45" y="1030" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">Process 5 also exchanges prompts/results with the external AI provider. Authenticated users receive results from each process.</text>
+</svg>

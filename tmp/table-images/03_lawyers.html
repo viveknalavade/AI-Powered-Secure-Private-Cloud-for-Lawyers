@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>*{box-sizing:border-box}body{margin:0;width:1920px;height:1080px;background:#f3eddf;color:#1d1b18;font-family:Georgia,'Times New Roman',serif}.slide{padding:42px 95px;height:1080px;position:relative}h1{margin:0;text-align:right;font-weight:400;font-size:76px;letter-spacing:-2px}h2{font-size:39px;margin:28px 0 22px} .code{background:#fff;padding:30px 32px;display:grid;gap:32px;align-items:start}pre{font-family:Consolas,'Courier New',monospace;line-height:1.28;margin:0;white-space:pre;color:#25343a}.kw{color:#147d9b;font-weight:bold}.str{color:#a36c19}.layout{display:grid;grid-template-columns:1120px 1fr;gap:52px;align-items:center}.layout.wide{display:block}.wide .code{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.notes{font-size:30px;line-height:1.4;padding-left:24px;margin:0}.notes li{padding-left:5px;margin:0 0 32px}.wide .notes{display:flex;gap:65px;font-size:25px;margin-top:25px}.wide .notes li{flex:1;margin:0}.foot{position:absolute;bottom:23px;left:95px;right:95px;display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:16px;color:#706b62}</style></head><body><main class="slide"><h1>DATABASE TABLES</h1><h2>LAWYERS</h2><section class="layout wide"><div class="code"><pre style="font-size:24px"><span class="kw">CREATE</span> <span class="kw">TABLE</span> `lawyers` (
+  `id` <span class="kw">VARCHAR</span>(12) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `user_id` <span class="kw">VARCHAR</span>(12) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `account_role` <span class="kw">ENUM</span>(<span class="str">&#x27;CLIENT&#x27;</span>,<span class="str">&#x27;LAWYER&#x27;</span>,<span class="str">&#x27;ADMIN&#x27;</span>) <span class="kw">NOT</span> <span class="kw">NULL</span> <span class="kw">DEFAULT</span>
+      <span class="str">&#x27;LAWYER&#x27;</span>,
+  `bar_registration_number` <span class="kw">VARCHAR</span>(100) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `specialization` <span class="kw">VARCHAR</span>(100) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `years_of_experience` <span class="kw">INT</span> <span class="kw">NOT</span> <span class="kw">NULL</span> <span class="kw">DEFAULT</span> <span class="str">&#x27;0&#x27;</span>,
+  `profile_image_path` <span class="kw">VARCHAR</span>(500) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `address` <span class="kw">VARCHAR</span>(500) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `city` <span class="kw">VARCHAR</span>(100) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `state` <span class="kw">VARCHAR</span>(100) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `languages` <span class="kw">VARCHAR</span>(500) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `education` <span class="kw">VARCHAR</span>(2000) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `professional_experience` <span class="kw">VARCHAR</span>(4000) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `biography` <span class="kw">VARCHAR</span>(2000) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,</pre><pre style="font-size:24px">  `consultation_type` <span class="kw">ENUM</span>(<span class="str">&#x27;ONLINE&#x27;</span>,<span class="str">&#x27;OFFLINE&#x27;</span>,<span class="str">&#x27;BOTH&#x27;</span>) <span class="kw">NOT</span> <span class="kw">NULL</span>
+      <span class="kw">DEFAULT</span> <span class="str">&#x27;BOTH&#x27;</span>,
+  `verification_status`
+      <span class="kw">ENUM</span>(<span class="str">&#x27;PENDING_VERIFICATION&#x27;</span>,<span class="str">&#x27;VERIFIED&#x27;</span>,<span class="str">&#x27;REJECTED&#x27;</span>) <span class="kw">NOT</span> <span class="kw">NULL</span>
+      <span class="kw">DEFAULT</span> <span class="str">&#x27;PENDING_VERIFICATION&#x27;</span>,
+  `available` <span class="kw">TINYINT</span>(1) <span class="kw">NOT</span> <span class="kw">NULL</span> <span class="kw">DEFAULT</span> <span class="str">&#x27;0&#x27;</span>,
+  `consultation_fee` decimal(10,2) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `created_at` <span class="kw">DATETIME</span>(6) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `updated_at` <span class="kw">DATETIME</span>(6) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `version` <span class="kw">BIGINT</span> <span class="kw">NOT</span> <span class="kw">NULL</span> <span class="kw">DEFAULT</span> <span class="str">&#x27;0&#x27;</span>,
+  `profile_photo` <span class="kw">MEDIUMBLOB</span>,
+  <span class="kw">PRIMARY</span> <span class="kw">KEY</span> (`id`),
+  <span class="kw">UNIQUE</span> (`user_id`),
+  <span class="kw">UNIQUE</span> (`bar_registration_number`),
+  <span class="kw">FOREIGN</span> <span class="kw">KEY</span> (`user_id`, `account_role`) <span class="kw">REFERENCES</span> `users`
+      (`id`, `role`) <span class="kw">ON</span> <span class="kw">DELETE</span> <span class="kw">RESTRICT</span> <span class="kw">ON</span> <span class="kw">UPDATE</span> <span class="kw">RESTRICT</span>
+);</pre></div><ul class="notes"><li>Stores qualifications, specialization, experience, fees and profile photos.</li><li>Tracks administrator verification and the lawyer’s availability.</li></ul></section><footer class="foot"><span>Columns and key relationships. CHECK constraints and secondary indexes omitted for readability.</span><span>Secure Lawyer Cloud &nbsp; 03</span></footer></main></body></html>

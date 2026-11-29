@@ -1,0 +1,114 @@
+[
+  {
+    "name": "01_users",
+    "table": "users",
+    "columns": 11,
+    "lines": 16,
+    "font": 24
+  },
+  {
+    "name": "02_clients",
+    "table": "clients",
+    "columns": 9,
+    "lines": 16,
+    "font": 24
+  },
+  {
+    "name": "03_lawyers",
+    "table": "lawyers",
+    "columns": 22,
+    "lines": 33,
+    "font": 24
+  },
+  {
+    "name": "04_admins",
+    "table": "admins",
+    "columns": 6,
+    "lines": 13,
+    "font": 24
+  },
+  {
+    "name": "05_legal_cases",
+    "table": "legal_cases",
+    "columns": 15,
+    "lines": 24,
+    "font": 21
+  },
+  {
+    "name": "06_documents",
+    "table": "documents",
+    "columns": 14,
+    "lines": 22,
+    "font": 23
+  },
+  {
+    "name": "07_case_history",
+    "table": "case_history",
+    "columns": 8,
+    "lines": 15,
+    "font": 24
+  },
+  {
+    "name": "08_case_summaries",
+    "table": "case_summaries",
+    "columns": 14,
+    "lines": 20,
+    "font": 24
+  },
+  {
+    "name": "09_case_document_indexes",
+    "table": "case_document_indexes",
+    "columns": 12,
+    "lines": 17,
+    "font": 24
+  },
+  {
+    "name": "10_meetings",
+    "table": "meetings",
+    "columns": 13,
+    "lines": 19,
+    "font": 24
+  },
+  {
+    "name": "11_notifications",
+    "table": "notifications",
+    "columns": 11,
+    "lines": 19,
+    "font": 24
+  },
+  {
+    "name": "12_lawyer_reviews",
+    "table": "lawyer_reviews",
+    "columns": 9,
+    "lines": 20,
+    "font": 24
+  },
+  {
+    "name": "13_admin_activity",
+    "table": "admin_activity",
+    "columns": 8,
+    "lines": 11,
+    "font": 24
+  },
+  {
+    "name": "14_admin_control",
+    "table": "admin_control",
+    "columns": 1,
+    "lines": 4,
+    "font": 24
+  },
+  {
+    "name": "15_id_sequences",
+    "table": "id_sequences",
+    "columns": 2,
+    "lines": 6,
+    "font": 24
+  },
+  {
+    "name": "16_flyway_schema_history",
+    "table": "flyway_schema_history",
+    "columns": 10,
+    "lines": 13,
+    "font": 24
+  }
+]

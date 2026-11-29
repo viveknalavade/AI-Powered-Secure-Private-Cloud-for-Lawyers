@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>*{box-sizing:border-box}body{margin:0;width:1920px;height:1080px;background:#f3eddf;color:#1d1b18;font-family:Georgia,'Times New Roman',serif}.slide{padding:42px 95px;height:1080px;position:relative}h1{margin:0;text-align:right;font-weight:400;font-size:76px;letter-spacing:-2px}h2{font-size:39px;margin:28px 0 22px} .code{background:#fff;padding:30px 32px;display:grid;gap:32px;align-items:start}pre{font-family:Consolas,'Courier New',monospace;line-height:1.28;margin:0;white-space:pre;color:#25343a}.kw{color:#147d9b;font-weight:bold}.str{color:#a36c19}.layout{display:grid;grid-template-columns:1120px 1fr;gap:52px;align-items:center}.layout.wide{display:block}.wide .code{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.notes{font-size:30px;line-height:1.4;padding-left:24px;margin:0}.notes li{padding-left:5px;margin:0 0 32px}.wide .notes{display:flex;gap:65px;font-size:25px;margin-top:25px}.wide .notes li{flex:1;margin:0}.foot{position:absolute;bottom:23px;left:95px;right:95px;display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:16px;color:#706b62}</style></head><body><main class="slide"><h1>DATABASE TABLES</h1><h2>NOTIFICATIONS</h2><section class="layout "><div class="code"><pre style="font-size:24px"><span class="kw">CREATE</span> <span class="kw">TABLE</span> `notifications` (
+  `id` <span class="kw">VARCHAR</span>(12) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `recipient_id` <span class="kw">VARCHAR</span>(12) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `case_id` <span class="kw">VARCHAR</span>(12) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `meeting_id` <span class="kw">VARCHAR</span>(12) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `event_key` <span class="kw">VARCHAR</span>(120) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `type` <span class="kw">VARCHAR</span>(40) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `message` <span class="kw">VARCHAR</span>(250) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `read_at` <span class="kw">DATETIME</span>(6) <span class="kw">DEFAULT</span> <span class="kw">NULL</span>,
+  `created_at` <span class="kw">DATETIME</span>(6) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `updated_at` <span class="kw">DATETIME</span>(6) <span class="kw">NOT</span> <span class="kw">NULL</span>,
+  `version` <span class="kw">BIGINT</span> <span class="kw">NOT</span> <span class="kw">NULL</span> <span class="kw">DEFAULT</span> <span class="str">&#x27;0&#x27;</span>,
+  <span class="kw">PRIMARY</span> <span class="kw">KEY</span> (`id`),
+  <span class="kw">UNIQUE</span> (`recipient_id`,`event_key`),
+  <span class="kw">FOREIGN</span> <span class="kw">KEY</span> (`recipient_id`) <span class="kw">REFERENCES</span> `users` (`id`) <span class="kw">ON</span> <span class="kw">DELETE</span>
+      <span class="kw">CASCADE</span>,
+  <span class="kw">FOREIGN</span> <span class="kw">KEY</span> (`case_id`) <span class="kw">REFERENCES</span> `legal_cases` (`id`) <span class="kw">ON</span>
+      <span class="kw">DELETE</span> <span class="kw">CASCADE</span>
+);</pre></div><ul class="notes"><li>Stores in-app updates for a user and records when they were read.</li><li>User and case links have foreign keys. meeting_id is an optional logical reference.</li></ul></section><footer class="foot"><span>Columns and key relationships. CHECK constraints and secondary indexes omitted for readability.</span><span>Secure Lawyer Cloud &nbsp; 11</span></footer></main></body></html>

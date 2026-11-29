@@ -1,0 +1,26 @@
+{
+  "pages": 74,
+  "columns": 165,
+  "sections": {
+    "Table photo first. Every SQL line explained below it.": 1,
+    "01. users": 2,
+    "02. clients": 7,
+    "03. lawyers": 11,
+    "04. admins": 18,
+    "05. legal_cases": 22,
+    "06. documents": 28,
+    "07. case_history": 34,
+    "08. case_summaries": 38,
+    "09. case_document_indexes": 43,
+    "10. meetings": 47,
+    "11. notifications": 52,
+    "12. lawyer_reviews": 57,
+    "13. admin_activity": 62,
+    "14. admin_control": 66,
+    "15. id_sequences": 68,
+    "16. flyway_schema_history": 70,
+    "Quick revision and sources": 74
+  },
+  "tables": 16,
+  "ddl_lines": 297
+}

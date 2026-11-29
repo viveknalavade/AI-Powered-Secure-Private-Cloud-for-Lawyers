@@ -1,0 +1,215 @@
+erDiagram
+    admin_activity {
+        varchar id PK
+        varchar actor_id
+        varchar target_id
+        varchar action
+        varchar reason
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    admin_control {
+        int id PK
+    }
+    admins {
+        varchar id PK
+        varchar user_id FK,UK
+        enum account_role FK
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    case_document_indexes {
+        varchar case_id PK,FK
+        varchar state
+        varchar request_key
+        datetime started_at
+        datetime completed_at
+        char source_hash
+        varchar embedding_model
+        mediumblob encrypted_index
+        varbinary nonce
+        varchar key_id
+        datetime question_started_at
+        varchar question_key
+    }
+    case_history {
+        varchar id PK
+        varchar case_id FK
+        varchar actor_id FK
+        varchar status
+        varchar note
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    case_summaries {
+        varchar id PK
+        varchar case_id FK,UK
+        varchar request_key
+        varchar state
+        datetime started_at
+        datetime completed_at
+        char source_hash
+        mediumblob encrypted_result
+        varbinary nonce
+        varchar key_id
+        varchar model
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    clients {
+        varchar id PK
+        varchar user_id FK,UK
+        enum account_role FK
+        varchar address
+        varchar city
+        varchar state
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    documents {
+        varchar id PK
+        varchar case_id FK
+        varchar uploaded_by FK
+        varchar original_file_name
+        varchar storage_name UK
+        varchar media_type
+        bigint file_size
+        char checksum
+        varbinary nonce
+        varchar key_id
+        varchar encryption_status
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    flyway_schema_history {
+        int installed_rank PK
+        varchar version
+        varchar description
+        varchar type
+        varchar script
+        int checksum
+        varchar installed_by
+        timestamp installed_on
+        int execution_time
+        tinyint success
+    }
+    id_sequences {
+        varchar prefix PK
+        bigint next_value
+    }
+    lawyer_reviews {
+        varchar id PK
+        varchar lawyer_id FK
+        varchar client_id FK
+        varchar case_id FK,UK
+        int rating
+        varchar comment
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    lawyers {
+        varchar id PK
+        varchar user_id FK,UK
+        enum account_role FK
+        varchar bar_registration_number UK
+        varchar specialization
+        int years_of_experience
+        varchar profile_image_path
+        varchar address
+        varchar city
+        varchar state
+        varchar languages
+        varchar education
+        varchar professional_experience
+        varchar biography
+        enum consultation_type
+        enum verification_status
+        tinyint available
+        decimal consultation_fee
+        datetime created_at
+        datetime updated_at
+        bigint version
+        mediumblob profile_photo
+    }
+    legal_cases {
+        varchar id PK
+        varchar client_id FK
+        varchar lawyer_id FK
+        varchar submission_key
+        varchar title
+        varchar category
+        text description
+        date incident_date
+        varchar location
+        text additional_information
+        varchar status
+        datetime created_at
+        datetime updated_at
+        bigint version
+        varchar decision_note
+    }
+    meetings {
+        varchar id PK
+        varchar case_id FK
+        varchar request_key
+        datetime starts_at
+        datetime ends_at
+        varchar type
+        varchar status
+        varchar destination
+        varchar notes
+        varchar response_note
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    notifications {
+        varchar id PK
+        varchar recipient_id FK
+        varchar case_id FK
+        varchar meeting_id
+        varchar event_key
+        varchar type
+        varchar message
+        datetime read_at
+        datetime created_at
+        datetime updated_at
+        bigint version
+    }
+    users {
+        varchar id PK
+        varchar full_name
+        varchar email UK
+        varchar phone
+        varchar password_hash
+        enum role
+        tinyint active
+        datetime created_at
+        datetime updated_at
+        bigint version
+        bigint token_version
+    }
+    users ||--o| admins : "user_id,account_role"
+    legal_cases ||--o| case_document_indexes : "case_id"
+    legal_cases ||--o{ case_history : "case_id"
+    users ||--o{ case_history : "actor_id"
+    legal_cases ||--o| case_summaries : "case_id"
+    users ||--o| clients : "user_id,account_role"
+    legal_cases ||--o{ documents : "case_id"
+    clients ||--o{ documents : "uploaded_by"
+    legal_cases ||--o| lawyer_reviews : "case_id,client_id,lawyer_id"
+    clients ||--o{ lawyer_reviews : "client_id"
+    lawyers ||--o{ lawyer_reviews : "lawyer_id"
+    users ||--o| lawyers : "user_id,account_role"
+    clients ||--o{ legal_cases : "client_id"
+    lawyers ||--o{ legal_cases : "lawyer_id"
+    legal_cases ||--o{ meetings : "case_id"
+    users ||--o{ notifications : "recipient_id"
+    legal_cases ||--o{ notifications : "case_id"

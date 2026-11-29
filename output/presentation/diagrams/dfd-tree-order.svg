@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#0D101B"/>
+<text x="80" y="88" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="46" font-weight="700" text-anchor="start">Data flow diagram</text>
+<text x="80" y="134" fill="#A9B7CC" font-family="Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Level 0 / Context diagram in tree order</text>
+<rect x="630" y="190" width="660" height="130" rx="20" fill="#171F30" stroke="#63E0DA" stroke-width="2"/>
+<text x="960" y="254" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">0. Secure Lawyer Cloud</text>
+<text x="960" y="291" fill="#A9B7CC" font-family="Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">One application process</text>
+<polyline points="715,320 715,400 260,400 260,570" fill="none" stroke="#63E0DA" stroke-width="2.5"/>
+<polygon points="260,570 266.0,556.0 254.0,556.0" fill="#63E0DA"/>
+<polygon points="715,320 709.0,334.0 721.0,334.0" fill="#63E0DA"/>
+<rect x="60" y="570" width="400" height="76" rx="0" fill="#171F30" stroke="#35445F" stroke-width="2"/>
+<text x="260" y="620" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">CLIENT</text>
+<text x="82" y="710" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">TO THE APP</text>
+<text x="82" y="749" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Case details and evidence</text>
+<text x="82" y="833" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">FROM THE APP</text>
+<text x="82" y="872" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Lawyer profiles, case status,</text>
+<text x="82" y="903" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">meetings and saved insights</text>
+<polyline points="885,320 885,460 725,460 725,570" fill="none" stroke="#63E0DA" stroke-width="2.5"/>
+<polygon points="725,570 731.0,556.0 719.0,556.0" fill="#63E0DA"/>
+<polygon points="885,320 879.0,334.0 891.0,334.0" fill="#63E0DA"/>
+<rect x="525" y="570" width="400" height="76" rx="0" fill="#171F30" stroke="#35445F" stroke-width="2"/>
+<text x="725" y="620" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">LAWYER</text>
+<text x="547" y="710" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">TO THE APP</text>
+<text x="547" y="749" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Decisions, AI requests</text>
+<text x="547" y="780" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">and meeting proposals</text>
+<text x="547" y="833" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">FROM THE APP</text>
+<text x="547" y="872" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Assigned cases, evidence,</text>
+<text x="547" y="903" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">AI results and client responses</text>
+<polyline points="1035,320 1035,460 1195,460 1195,570" fill="none" stroke="#63E0DA" stroke-width="2.5"/>
+<polygon points="1195,570 1201.0,556.0 1189.0,556.0" fill="#63E0DA"/>
+<polygon points="1035,320 1029.0,334.0 1041.0,334.0" fill="#63E0DA"/>
+<rect x="995" y="570" width="400" height="76" rx="0" fill="#171F30" stroke="#35445F" stroke-width="2"/>
+<text x="1195" y="620" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">ADMIN</text>
+<text x="1017" y="710" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">TO THE APP</text>
+<text x="1017" y="749" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Verification decisions</text>
+<text x="1017" y="780" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">and account actions</text>
+<text x="1017" y="833" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">FROM THE APP</text>
+<text x="1017" y="872" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Profiles and administrative</text>
+<text x="1017" y="903" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">activity records</text>
+<polyline points="1205,320 1205,400 1660,400 1660,570" fill="none" stroke="#63E0DA" stroke-width="2.5"/>
+<polygon points="1660,570 1666.0,556.0 1654.0,556.0" fill="#63E0DA"/>
+<polygon points="1205,320 1199.0,334.0 1211.0,334.0" fill="#63E0DA"/>
+<rect x="1460" y="570" width="400" height="76" rx="0" fill="#171F30" stroke="#35445F" stroke-width="2"/>
+<text x="1660" y="620" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">AI PROVIDER</text>
+<text x="1482" y="710" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">TO THE APP</text>
+<text x="1482" y="749" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Generated responses</text>
+<text x="1482" y="833" fill="#63E0DA" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">FROM THE APP</text>
+<text x="1482" y="872" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">Permitted case/document</text>
+<text x="1482" y="903" fill="#F2F3FC" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">text and questions</text>
+<text x="80" y="1000" fill="#A9B7CC" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Each branch represents two-way data exchange with the app; directions are listed beneath each entity.</text>
+<text x="80" y="1043" fill="#63E0DA" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">AI calls require explicit lawyer initiation and private configuration. The lawyer makes the case decision.</text>
+</svg>

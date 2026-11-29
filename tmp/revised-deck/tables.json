@@ -1,0 +1,114 @@
+[
+  {
+    "table": "users",
+    "create": "CREATE TABLE users (\n  id VARCHAR(12) NOT NULL,\n  full_name VARCHAR(120) NOT NULL,\n  email VARCHAR(254) NOT NULL,\n  phone BIGINT NOT NULL,\n  password_hash VARCHAR(60) NOT NULL,\n  role ENUM('CLIENT','LAWYER','ADMIN') NOT NULL,\n  active TINYINT(1) NOT NULL DEFAULT '1',\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO users SET\n  id = 'UI_001',\n  full_name = 'Tejas Demo',\n  email = 'tejas@example.test',\n  phone = 9876543210,\n  password_hash = @demo_hash,\n  role = 'CLIENT',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "One shared identity supports every account role.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "clients",
+    "create": "CREATE TABLE clients (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT\n   NULL DEFAULT 'CLIENT',\n  address VARCHAR(500) DEFAULT NULL,\n  city VARCHAR(100) DEFAULT NULL,\n  state VARCHAR(100) DEFAULT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO clients SET\n  id = 'CI_101',\n  user_id = 'UI_001',\n  city = 'Pune',\n  state = 'Maharashtra',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "UNIQUE(user_id) allows one client profile per matching user.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "lawyers",
+    "create": "CREATE TABLE lawyers (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  bar_registration_number VARCHAR(100) NOT NULL,\n  specialization VARCHAR(100) NOT NULL,\n  years_of_experience INT NOT NULL DEFAULT '0',\n  verification_status\n   ENUM('PENDING_VERIFICATION','VERIFIED','REJECTED')\n   NOT NULL DEFAULT 'PENDING_VERIFICATION',\n  available TINYINT(1) NOT NULL DEFAULT '0',\n  consultation_fee DECIMAL(10,2) DEFAULT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO lawyers SET\n  id = 'LI_01',\n  user_id = 'UI_002',\n  bar_registration_number = 'DEMO/BAR/001',\n  specialization = 'Civil Law',\n  years_of_experience = 5,\n  verification_status = 'VERIFIED',\n  available = 1,\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "Experience, specialization and approval support lawyer discovery.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "admins",
+    "create": "CREATE TABLE admins (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT\n   NULL DEFAULT 'ADMIN',\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO admins SET\n  id = 'AI_01',\n  user_id = 'UI_003',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "The role link requires an ADMIN user account.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "legal_cases",
+    "create": "CREATE TABLE legal_cases (\n  id VARCHAR(12) NOT NULL,\n  client_id VARCHAR(12) NOT NULL,\n  lawyer_id VARCHAR(12) NOT NULL,\n  submission_key VARCHAR(36) NOT NULL,\n  title VARCHAR(200) NOT NULL,\n  description TEXT NOT NULL,\n  status VARCHAR(30) NOT NULL DEFAULT 'SUBMITTED',\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO legal_cases SET\n  id = 'CA_001',\n  client_id = 'CI_101',\n  lawyer_id = 'LI_01',\n  submission_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  title = 'Marker dispute - demo',\n  category = 'General',\n  description = 'Fictional classroom complaint.',\n  location = 'Pune classroom',\n  status = 'ACCEPTED',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "Each case links one client with one lawyer.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "documents",
+    "create": "CREATE TABLE documents (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  uploaded_by VARCHAR(12) NOT NULL,\n  original_file_name VARCHAR(180) NOT NULL,\n  storage_name VARCHAR(40) NOT NULL,\n  file_size BIGINT NOT NULL,\n  nonce VARBINARY(12) NOT NULL,\n  key_id VARCHAR(32) NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO documents SET\n  id = 'DI_001',\n  case_id = 'CA_001',\n  uploaded_by = 'CI_101',\n  original_file_name = 'statement.pdf',\n  storage_name = 'demo-evidence.enc',\n  media_type = 'application/pdf',\n  file_size = 2048,\n  checksum = SHA2('demo',256),\n  nonce = UNHEX('00112233445566778899aabb'),\n  key_id = 'demo-key',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "Metadata stays in MySQL; encrypted evidence stays in file storage.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. File metadata fixture only; no real ciphertext or usable uploaded file is represented."
+  },
+  {
+    "table": "case_history",
+    "create": "CREATE TABLE case_history (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  actor_id VARCHAR(12) NOT NULL,\n  status VARCHAR(30) NOT NULL,\n  note VARCHAR(2000) DEFAULT NULL,\n  created_at DATETIME(6) NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO case_history SET\n  id = 'CHI_001',\n  case_id = 'CA_001',\n  actor_id = 'UI_002',\n  status = 'ACCEPTED',\n  note = 'Accepted for initial review.',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "A case can have many recorded status events.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "case_summaries",
+    "create": "CREATE TABLE case_summaries (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  request_key VARCHAR(36) NOT NULL,\n  state VARCHAR(16) NOT NULL,\n  started_at DATETIME(6) NOT NULL,\n  encrypted_result MEDIUMBLOB,\n  nonce VARBINARY(12) DEFAULT NULL,\n  key_id VARCHAR(32) DEFAULT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO case_summaries SET\n  id = 'CSI_001',\n  case_id = 'CA_001',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  state = 'RUNNING',\n  started_at = @now,\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "One current summary-state row per case.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "case_document_indexes",
+    "create": "CREATE TABLE case_document_indexes (\n  case_id VARCHAR(12) NOT NULL,\n  state VARCHAR(16) NOT NULL,\n  request_key VARCHAR(36) NOT NULL,\n  started_at DATETIME(6) NOT NULL,\n  encrypted_index MEDIUMBLOB,\n  nonce VARBINARY(12) DEFAULT NULL,\n  key_id VARCHAR(32) DEFAULT NULL,\n  PRIMARY KEY (case_id)\n);",
+    "insert": "INSERT INTO case_document_indexes SET\n  case_id = 'CA_001',\n  state = 'RUNNING',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  started_at = @now;",
+    "caption": "The case ID is both the primary key and a foreign key.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "meetings",
+    "create": "CREATE TABLE meetings (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  starts_at DATETIME(6) NOT NULL,\n  ends_at DATETIME(6) NOT NULL,\n  type VARCHAR(12) NOT NULL,\n  status VARCHAR(24) NOT NULL,\n  destination VARCHAR(500) NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO meetings SET\n  id = 'MI_001',\n  case_id = 'CA_001',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  starts_at = '2026-09-22 10:00:00',\n  ends_at = '2026-09-22 10:30:00',\n  type = 'ONLINE',\n  status = 'PROPOSED',\n  destination = 'https://meet.example.test/demo',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "Case-linked appointments support online or offline meetings.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "notifications",
+    "create": "CREATE TABLE notifications (\n  id VARCHAR(12) NOT NULL,\n  recipient_id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  meeting_id VARCHAR(12) DEFAULT NULL,\n  message VARCHAR(250) NOT NULL,\n  read_at DATETIME(6) DEFAULT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO notifications SET\n  id = 'NI_001',\n  recipient_id = 'UI_001',\n  case_id = 'CA_001',\n  meeting_id = 'MI_001',\n  event_key = 'demo-meeting-proposed',\n  type = 'MEETING_PROPOSED',\n  message = 'A meeting has been proposed.',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "One recipient can receive many private case updates.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "lawyer_reviews",
+    "create": "CREATE TABLE lawyer_reviews (\n  id VARCHAR(12) NOT NULL,\n  lawyer_id VARCHAR(12) NOT NULL,\n  client_id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  rating INT NOT NULL,\n  comment VARCHAR(2000) NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO lawyer_reviews SET\n  id = 'RI_001',\n  case_id = 'CA_002',\n  client_id = 'CI_101',\n  lawyer_id = 'LI_01',\n  rating = 5,\n  comment = 'Clear explanation - demo.',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "One review per case; all participants must match.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. Review uses a separate fictional closed case CA_002; this does not claim the current UI exposes a completed-case review flow."
+  },
+  {
+    "table": "admin_activity",
+    "create": "CREATE TABLE admin_activity (\n  id VARCHAR(12) NOT NULL,\n  actor_id VARCHAR(12) NOT NULL,\n  target_id VARCHAR(12) NOT NULL,\n  action VARCHAR(40) NOT NULL,\n  reason VARCHAR(300) NOT NULL,\n  created_at DATETIME(6) NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO admin_activity SET\n  id = 'ADI_001',\n  actor_id = 'UI_003',\n  target_id = 'UI_002',\n  action = 'VERIFY_LAWYER',\n  reason = 'Demo credential check.',\n  created_at = @now,\n  updated_at = @now;",
+    "caption": "Audit references are stored without declared foreign keys.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "admin_control",
+    "create": "CREATE TABLE admin_control (\n  id INT NOT NULL,\n  PRIMARY KEY (id)\n);",
+    "insert": "INSERT INTO admin_control SET\n  id = 1;",
+    "caption": "A single row coordinates sensitive administrator operations.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "id_sequences",
+    "create": "CREATE TABLE id_sequences (\n  prefix VARCHAR(8) CHARACTER SET ascii COLLATE\n   ascii_bin NOT NULL,\n  next_value BIGINT NOT NULL,\n  PRIMARY KEY (prefix)\n);",
+    "insert": "INSERT INTO id_sequences\n  (prefix, next_value) VALUES\n  ('UI_',4), ('CI_',102),\n  ('LI_',2), ('AI_',2),\n  ('CA_',3), ('DI_',2);",
+    "caption": "Locked counters allocate readable IDs such as UI_001.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  },
+  {
+    "table": "flyway_schema_history",
+    "create": "CREATE TABLE flyway_schema_history (\n  installed_rank INT NOT NULL,\n  version VARCHAR(50) DEFAULT NULL,\n  description VARCHAR(200) NOT NULL,\n  type VARCHAR(20) NOT NULL,\n  script VARCHAR(1000) NOT NULL,\n  installed_on timestamp NOT NULL DEFAULT\n   CURRENT_TIMESTAMP,\n  success TINYINT(1) NOT NULL,\n  PRIMARY KEY (installed_rank)\n);",
+    "insert": "SELECT installed_rank, version,\n       description, type, success\nFROM flyway_schema_history\nORDER BY installed_rank;\n\n-- Example migration result:\n-- 12 | 12 | compact ids...\n-- JDBC | success = 1",
+    "caption": "Flyway writes migration history automatically.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. "
+  }
+]

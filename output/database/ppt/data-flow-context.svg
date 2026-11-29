@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="white"/>
+<text x="45" y="70" fill="#183D38" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Data-flow diagram: system context</text>
+<text x="45" y="111" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">External entities exchange data with Secure Lawyer Cloud. Arrows show data movement, not database cardinality.</text>
+<rect x="65" y="240" width="310" height="100" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="220.0" y="277" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">Client</text>
+<text x="220.0" y="308" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle">External entity</text>
+<rect x="65" y="490" width="310" height="100" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="220.0" y="527" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">Lawyer</text>
+<text x="220.0" y="558" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle">External entity</text>
+<rect x="65" y="740" width="310" height="100" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="220.0" y="777" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">Administrator</text>
+<text x="220.0" y="808" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle">External entity</text>
+<rect x="820" y="415" width="440" height="185" rx="10" fill="#EAF0FB" stroke="#286E62"/>
+<text x="1040.0" y="458" fill="#183D38" font-family="Arial,sans-serif" font-size="31" font-weight="700" text-anchor="middle">0. Secure Lawyer Cloud</text>
+<text x="1040.0" y="483" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle">Case and account services</text>
+<rect x="1560" y="450" width="305" height="120" rx="10" fill="#F4F4F4" stroke="#286E62"/>
+<text x="1712.5" y="487" fill="#183D38" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">AI provider</text>
+<text x="1712.5" y="518" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle">Gemini / OpenAI</text>
+<polyline points="375,260 650,260 650,440 820,440" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,435 820,440" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,445 820,440" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="238" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Registration, case details, documents</text>
+<polyline points="820,460 710,460 710,325 375,325" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,320 375,325" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,330 375,325" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="353" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Profiles, case updates, downloads</text>
+<polyline points="375,510 650,510 650,505 820,505" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,500 820,505" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,510 820,505" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="488" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Profile, decisions, questions</text>
+<polyline points="820,525 710,525 710,575 375,575" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,570 375,575" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,580 375,575" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="603" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Assigned cases, evidence, AI results</text>
+<polyline points="375,760 650,760 650,570 820,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,565 820,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="810,575 820,570" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="738" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Verification and account changes</text>
+<polyline points="820,590 710,590 710,825 375,825" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,820 375,825" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="385,830 375,825" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="390" y="853" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">User lists, statistics, activity</text>
+<polyline points="1260,470 1560,470" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1550,465 1560,470" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1550,475 1560,470" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1280" y="400" fill="#183D38" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Selected case text,</text>
+<text x="1280" y="432" fill="#183D38" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">prompts / source chunks</text>
+<polyline points="1560,535 1260,535" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1270,530 1260,535" fill="none" stroke="#286E62" stroke-width="2"/>
+<polyline points="1270,540 1260,535" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1280" y="602" fill="#183D38" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Generated results /</text>
+<text x="1280" y="634" fill="#183D38" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">embedding vectors</text>
+<text x="65" y="986" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">AI requests are initiated through the application. Account access and case ownership checks happen inside the system.</text>
+</svg>

@@ -1,0 +1,9 @@
+.tools/
+backend/target/
+backend/.env.local.ps1
+.env
+*.log
+.idea/
+*.iml
+.vscode/
+.private-documents/

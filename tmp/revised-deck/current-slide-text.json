@@ -1,0 +1,167 @@
+[
+  {
+    "slide": 1,
+    "text": "",
+    "notes": "Original title slide preserved visually from page 1 of class.pptx (2).pdf, including its original wording."
+  },
+  {
+    "slide": 2,
+    "text": "INTRODUCTION\n02\n01\nConfidential legal information\n02\nMultiple cases, one workspace\n03\nLengthy document review\n04\nCase selection and client meetings\n05\nA secure, organized platform\n06\nAI summaries and key facts\n07\nRAG document question answering\n08\nProtected files and authorized access\n09\nAcceptance and meeting coordination\n10\nFuture: digital document verification\n11\nFuture: verified lawyer credentials\n12\nSecure, organized and faster review",
+    "notes": "The 12 keyword prompts correspond one-to-one with the original introduction. Expand them verbally using the source page 2. Points 10 and 11 are future plans, not implemented verification integrations."
+  },
+  {
+    "slide": 3,
+    "text": "PROBLEM STATEMENTS\n03\n1. Slow initial case review\nLong documents delay the first understanding.\n2. Scattered facts and evidence\nCase details need one organized workspace.\n3. Difficult document search\nFinding one relevant passage takes effort.\n4. Sensitive client information\nFiles need encryption and controlled access.\n5. Unclear case decisions\nClients need visible status and decision notes.\n6. Meeting coordination\nBoth parties need a clear appointment workflow.",
+    "notes": "The open right-hand area is reserved for the user’s photo from source page 3. Problems relate to the implemented application. Digital document verification is a future proposal. No claim is made that all competing products lack AI."
+  },
+  {
+    "slide": 4,
+    "text": "SYSTEM ARCHITECTURE\n04\n\nUSERS\nCLIENTS\nLAWYERS\nADMINISTRATOR\n\n\n\n\nPRESENTATION\nLAYER\nHTML5 + CSS3 + JavaScript + Bootstrap 5\nBrowser dashboards and Fetch API\n\n\nAPPLICATION\nLAYER\nJava 21 + Spring Boot REST API\n\nAuthentication\nand roles\n\nCase\nmanagement\n\nDocument\nmanagement\n\nMeeting\nscheduling\n\nIn-app\nnotifications\n\n\n\nSECURITY LAYER\nAES-256-GCM document encryption\nJWT + BCrypt password hashes\nRole and case-ownership checks\n\nAI PROCESSING LAYER\nCase summaries and extracted insights\nRAG document Q&A with source excerpts\nGemini / OpenAI provider integration\n\n\n\nDATA LAYER\nMySQL 8 + Spring Data JPA / Hibernate\n16 tables: users, role profiles, cases, documents, summaries, meetings and more\n\nENCRYPTED\nSTORAGE\nLocal protected files\n\nEncrypted evidence\n\nVerified downloads\n\nCase access checks\n\nMetadata in MySQL\n\n\n\n\nSUPPORT: Flyway migrations  |  Maven build  |  External meeting links",
+    "notes": "Updated to the actual project stack. Layer arrangement and color coding follow the original architecture. This is the current local deployment; cloud hosting, payment and SMS integrations are future work. AI requires configured provider credentials."
+  },
+  {
+    "slide": 5,
+    "text": "ER DIAGRAM: CORE RELATIONSHIPS\n05\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nusers\n\nid (PK)\n\nemail\n\nphone\n\nProfile\n\nProfile\n\n1\n\n1\n\n1\n\nclients\n\nlawyers\n\nid (PK)\n\ncity\n\nid (PK)\n\nspecialization\n\nSubmits\n\nAssigned\n\n1\n\n1\n\nM\n\nM\n\nlegal_cases\n\nid (PK)\n\nstatus\n\n1\n\nContains\n\nM\n\ndocuments\n\nid (PK)\n\nfile name\n\nSchedules\n\nM\n\nmeetings\n\nid (PK)\n\nstarts_at\n\nSummary\n\n1\n\ncase_summaries\n\nid (PK)\n\nstate\n\nReviewed\n\n1\n\nlawyer_reviews\n\nid (PK)\n\nrating\nRectangle: entity   |   Oval: selected attributes   |   Diamond: relationship   |   1 = one, M = many",
+    "notes": "Maximum cardinalities: users to each matching role profile 1:1; clients and lawyers to cases 1:M; cases to documents and meetings 1:M; cases to summary and review 1:1. Related child records can be absent. Selected attributes, as in the prior diagram."
+  },
+  {
+    "slide": 6,
+    "text": "Secure Lawyer Cloud | ER diagram 2\nAll 16 tables | Selected fields | PK = primary key, FK = foreign key, UQ = unique\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n\n1\n\n1\n\n1\n\n1\n\nM\n\n1\n\nM\n\n1\n\nM\n\nM\n\nM\n\nM\n\n1\n\n1\n\n1\n\n\nusers\nPK id  VARCHAR(12)\nemail VARCHAR(254) / phone BIGINT\n\n\nclients\nPK id  VARCHAR(12)\nFK/UQ user_id  VARCHAR(12)\naccount_role  ENUM\n\n\nlawyers\nPK id  VARCHAR(12)\nFK/UQ user_id  VARCHAR(12)\nyears_of_experience  INT\n\n\nadmins\nPK id  VARCHAR(12)\nFK/UQ user_id  VARCHAR(12)\naccount_role  ENUM\n\n\nlegal_cases\nPK id  VARCHAR(12)\nFK client_id / lawyer_id  VARCHAR(12)\nstatus  VARCHAR(30)\n\n\ndocuments\nPK id\nFK case_id / uploaded_by\nfile_size  BIGINT\n\n\ncase_history\nPK id\nFK case_id / actor_id\nstatus  VARCHAR(30)\n\n\nmeetings\nPK id / FK case_id\nstarts_at  DATETIME(6)\ntype  VARCHAR(12)\n\n\nnotifications\nPK id / FK case_id\nFK recipient_id\nread_at  DATETIME(6)\n\n\ncase_summaries\nPK id / FK/UQ case_id\nstate  VARCHAR(16)\nkey_id  VARCHAR(32)\n\n\ncase_document_indexes\nPK/FK case_id\nstate  VARCHAR(16)\nkey_id  VARCHAR(32)\n\n\nlawyer_reviews\nPK id / FK/UQ case_id\nFK client_id / lawyer_id\nrating  INT\nAdditional FKs: clients to documents; users to case_history and notifications; clients and lawyers to lawyer_reviews.\nProfile FKs check (user_id, account_role). The review-to-case FK checks (case_id, client_id, lawyer_id) together.\nSupport tables without declared foreign keys\n\n\nadmin_activity\nPK id / actor_id / target_id\naction  VARCHAR(40)\n\n\nadmin_control\nPK id  INT\nSingle coordination row: id = 1\n\n\nid_sequences\nPK prefix  VARCHAR(8)\nnext_value  BIGINT\n\n\nflyway_schema_history\nPK installed_rank  INT\nversion  VARCHAR(50)\nEntity IDs and their references: VARCHAR(12). UUID request keys remain VARCHAR(36). Selected columns only.\n1 = one; M = many. Maximum counts shown; child records may be absent. Clients and lawyers are M:N through legal_cases.",
+    "notes": "ER diagram verified against the V12 schema: 16 tables, 17 foreign-key constraints. Maximum cardinalities are shown as 1 and M; parents may have no corresponding child records. Additional FKs are explicitly described on the table diagram. Selected attributes only. No invented case_assignment, payments or consultation_request tables."
+  },
+  {
+    "slide": 7,
+    "text": "KEY FEATURES\n07\n01\nRole-based workspaces\nSeparate client, lawyer and administrator access.\n02\nLawyer discovery\nSearch profiles by practice area and experience.\n03\nCase submission and decisions\nSubmit, review, accept or reject with a reason.\n04\nEncrypted evidence\nUpload and download protected case documents.\n05\nAI case insights\nOrganize key facts, people, dates and issues.\n06\nDocument Q&A\nAsk questions and inspect retrieved excerpts.\n07\nMeetings and notifications\nCoordinate appointments and receive case updates.\n08\nVerification and audit\nManage professional approval and admin actions.",
+    "notes": "Implemented features described from project source. Frontend: HTML/CSS/JavaScript. Backend: Spring Boot. Database: MySQL. AI is optional and requires configured provider access."
+  },
+  {
+    "slide": 8,
+    "text": "HOW OUR PROJECT IS DIFFERENT\n08\n01\nOne connected case workspace\nConnects participants, evidence, decisions and meetings.\n02\nAI assistance with source context\nSummaries and retrieved excerpts support initial review.\n03\nThe lawyer makes the decision\nAcceptance and rejection remain human choices.\n04\nPrivacy within the workflow\nRole and ownership checks protect case access.",
+    "notes": "Comparison is against a basic file-sharing workflow, not a researched claim that every competing legal product lacks these capabilities. No measured time-saving percentage is claimed."
+  },
+  {
+    "slide": 9,
+    "text": "AI-ASSISTED CASE REVIEW\n09\nFrom case information to a lawyer’s informed decision\n\n1. Case inputs\nClient narrative and\nsupported document text\n\n\n2. AI case insights\nKey facts, parties, dates\nand issues to review\n\n\n3. Lawyer review\nCheck original evidence;\naccept or reject\n\n4. Document indexing\nPrepare the encrypted\nretrieval index\n\n\n5. RAG questions\nRetrieve relevant passages\nfor a case question\n\n\n6. Source checking\nRead the answer alongside\nits source excerpts\nAI supports review. It does not decide guilt, guarantee correctness or accept a case.",
+    "notes": "Adapted to the user’s project from the friend’s analyzer-engine reference. Summary generation and document Q&A are different features. Q&A retrieves source passages; saved case insights have their own encrypted state. Human review remains required."
+  },
+  {
+    "slide": 10,
+    "text": "DATABASE CREATION\n10\nMySQL 8 • Schema managed through Flyway migrations\n\nCREATE DATABASE secure_lawyer_cloud\n  CHARACTER SET utf8mb4\n  COLLATE utf8mb4_0900_ai_ci;\n16\ndatabase tables\n17\nforeign-key constraints\nStart: .\\backend\\start.ps1\nSlide inserts use fictional records. Full DDL and sample setup are included in the companion SQL file.",
+    "notes": "Real schema contains 16 tables and 17 foreign-key constraints. Flyway owns versioned schema migration. Example INSERTs in this deck use fictional data and the separately supplied SQL file, with @now and a test-only @demo_hash. No production data was exported."
+  },
+  {
+    "slide": 11,
+    "text": "USERS TABLE\n11\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE users (\n  id VARCHAR(12) NOT NULL,\n  full_name VARCHAR(120) NOT NULL,\n  email VARCHAR(254) NOT NULL,\n  phone BIGINT NOT NULL,\n  password_hash VARCHAR(60) NOT NULL,\n  role ENUM('CLIENT','LAWYER','ADMIN') NOT NULL,\n  active TINYINT(1) NOT NULL DEFAULT '1',\n  PRIMARY KEY (id)\n);\n\nINSERT INTO users SET\n  id = 'UI_001',\n  full_name = 'Tejas Demo',\n  email = 'tejas@example.test',\n  phone = 9876543210,\n  password_hash = @demo_hash,\n  role = 'CLIENT',\n  created_at = @now,\n  updated_at = @now;\nOne shared identity supports every account role.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 12,
+    "text": "CLIENTS TABLE\n12\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE clients (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT\n   NULL DEFAULT 'CLIENT',\n  address VARCHAR(500) DEFAULT NULL,\n  city VARCHAR(100) DEFAULT NULL,\n  state VARCHAR(100) DEFAULT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO clients SET\n  id = 'CI_101',\n  user_id = 'UI_001',\n  city = 'Pune',\n  state = 'Maharashtra',\n  created_at = @now,\n  updated_at = @now;\nUNIQUE(user_id) allows one client profile per matching user.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 13,
+    "text": "LAWYERS TABLE\n13\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE lawyers (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  bar_registration_number VARCHAR(100) NOT NULL,\n  specialization VARCHAR(100) NOT NULL,\n  years_of_experience INT NOT NULL DEFAULT '0',\n  verification_status\n   ENUM('PENDING_VERIFICATION','VERIFIED','REJECTED')\n   NOT NULL DEFAULT 'PENDING_VERIFICATION',\n  available TINYINT(1) NOT NULL DEFAULT '0',\n  consultation_fee DECIMAL(10,2) DEFAULT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO lawyers SET\n  id = 'LI_01',\n  user_id = 'UI_002',\n  bar_registration_number = 'DEMO/BAR/001',\n  specialization = 'Civil Law',\n  years_of_experience = 5,\n  verification_status = 'VERIFIED',\n  available = 1,\n  created_at = @now,\n  updated_at = @now;\nExperience, specialization and approval support lawyer discovery.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 14,
+    "text": "ADMINS TABLE\n14\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE admins (\n  id VARCHAR(12) NOT NULL,\n  user_id VARCHAR(12) NOT NULL,\n  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT\n   NULL DEFAULT 'ADMIN',\n  PRIMARY KEY (id)\n);\n\nINSERT INTO admins SET\n  id = 'AI_01',\n  user_id = 'UI_003',\n  created_at = @now,\n  updated_at = @now;\nThe role link requires an ADMIN user account.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 15,
+    "text": "LEGAL_CASES TABLE\n15\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE legal_cases (\n  id VARCHAR(12) NOT NULL,\n  client_id VARCHAR(12) NOT NULL,\n  lawyer_id VARCHAR(12) NOT NULL,\n  submission_key VARCHAR(36) NOT NULL,\n  title VARCHAR(200) NOT NULL,\n  description TEXT NOT NULL,\n  status VARCHAR(30) NOT NULL DEFAULT 'SUBMITTED',\n  PRIMARY KEY (id)\n);\n\nINSERT INTO legal_cases SET\n  id = 'CA_001',\n  client_id = 'CI_101',\n  lawyer_id = 'LI_01',\n  submission_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  title = 'Marker dispute - demo',\n  category = 'General',\n  description = 'Fictional classroom complaint.',\n  location = 'Pune classroom',\n  status = 'ACCEPTED',\n  created_at = @now,\n  updated_at = @now;\nEach case links one client with one lawyer.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 16,
+    "text": "DOCUMENTS TABLE\n16\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE documents (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  uploaded_by VARCHAR(12) NOT NULL,\n  original_file_name VARCHAR(180) NOT NULL,\n  storage_name VARCHAR(40) NOT NULL,\n  file_size BIGINT NOT NULL,\n  nonce VARBINARY(12) NOT NULL,\n  key_id VARCHAR(32) NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO documents SET\n  id = 'DI_001',\n  case_id = 'CA_001',\n  uploaded_by = 'CI_101',\n  original_file_name = 'statement.pdf',\n  storage_name = 'demo-evidence.enc',\n  media_type = 'application/pdf',\n  file_size = 2048,\n  checksum = SHA2('demo',256),\n  nonce = UNHEX('00112233445566778899aabb'),\n  key_id = 'demo-key',\n  created_at = @now,\n  updated_at = @now;\nMetadata stays in MySQL; encrypted evidence stays in file storage.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. File metadata fixture only; no real ciphertext or usable uploaded file is represented. Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 17,
+    "text": "CASE_HISTORY TABLE\n17\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE case_history (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  actor_id VARCHAR(12) NOT NULL,\n  status VARCHAR(30) NOT NULL,\n  note VARCHAR(2000) DEFAULT NULL,\n  created_at DATETIME(6) NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO case_history SET\n  id = 'CHI_001',\n  case_id = 'CA_001',\n  actor_id = 'UI_002',\n  status = 'ACCEPTED',\n  note = 'Accepted for initial review.',\n  created_at = @now,\n  updated_at = @now;\nA case can have many recorded status events.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 18,
+    "text": "CASE_SUMMARIES TABLE\n18\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE case_summaries (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  request_key VARCHAR(36) NOT NULL,\n  state VARCHAR(16) NOT NULL,\n  started_at DATETIME(6) NOT NULL,\n  encrypted_result MEDIUMBLOB,\n  nonce VARBINARY(12) DEFAULT NULL,\n  key_id VARCHAR(32) DEFAULT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO case_summaries SET\n  id = 'CSI_001',\n  case_id = 'CA_001',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  state = 'RUNNING',\n  started_at = @now,\n  created_at = @now,\n  updated_at = @now;\nOne current summary-state row per case.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 19,
+    "text": "CASE_DOCUMENT_INDEXES TABLE\n19\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE case_document_indexes (\n  case_id VARCHAR(12) NOT NULL,\n  state VARCHAR(16) NOT NULL,\n  request_key VARCHAR(36) NOT NULL,\n  started_at DATETIME(6) NOT NULL,\n  encrypted_index MEDIUMBLOB,\n  nonce VARBINARY(12) DEFAULT NULL,\n  key_id VARCHAR(32) DEFAULT NULL,\n  PRIMARY KEY (case_id)\n);\n\nINSERT INTO case_document_indexes SET\n  case_id = 'CA_001',\n  state = 'RUNNING',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  started_at = @now;\nThe case ID is both the primary key and a foreign key.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 20,
+    "text": "MEETINGS TABLE\n20\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE meetings (\n  id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  starts_at DATETIME(6) NOT NULL,\n  ends_at DATETIME(6) NOT NULL,\n  type VARCHAR(12) NOT NULL,\n  status VARCHAR(24) NOT NULL,\n  destination VARCHAR(500) NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO meetings SET\n  id = 'MI_001',\n  case_id = 'CA_001',\n  request_key =\n   '550e8400-e29b-41d4-a716-446655440000',\n  starts_at = '2026-09-22 10:00:00',\n  ends_at = '2026-09-22 10:30:00',\n  type = 'ONLINE',\n  status = 'PROPOSED',\n  destination = 'https://meet.example.test/demo',\n  created_at = @now,\n  updated_at = @now;\nCase-linked appointments support online or offline meetings.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 21,
+    "text": "NOTIFICATIONS TABLE\n21\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE notifications (\n  id VARCHAR(12) NOT NULL,\n  recipient_id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  meeting_id VARCHAR(12) DEFAULT NULL,\n  message VARCHAR(250) NOT NULL,\n  read_at DATETIME(6) DEFAULT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO notifications SET\n  id = 'NI_001',\n  recipient_id = 'UI_001',\n  case_id = 'CA_001',\n  meeting_id = 'MI_001',\n  event_key = 'demo-meeting-proposed',\n  type = 'MEETING_PROPOSED',\n  message = 'A meeting has been proposed.',\n  created_at = @now,\n  updated_at = @now;\nOne recipient can receive many private case updates.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 22,
+    "text": "LAWYER_REVIEWS TABLE\n22\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE lawyer_reviews (\n  id VARCHAR(12) NOT NULL,\n  lawyer_id VARCHAR(12) NOT NULL,\n  client_id VARCHAR(12) NOT NULL,\n  case_id VARCHAR(12) NOT NULL,\n  rating INT NOT NULL,\n  comment VARCHAR(2000) NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO lawyer_reviews SET\n  id = 'RI_001',\n  case_id = 'CA_002',\n  client_id = 'CI_101',\n  lawyer_id = 'LI_01',\n  rating = 5,\n  comment = 'Clear explanation - demo.',\n  created_at = @now,\n  updated_at = @now;\nOne review per case; all participants must match.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. Review uses a separate fictional closed case CA_002; this does not claim the current UI exposes a completed-case review flow. Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 23,
+    "text": "ADMIN_ACTIVITY TABLE\n23\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE admin_activity (\n  id VARCHAR(12) NOT NULL,\n  actor_id VARCHAR(12) NOT NULL,\n  target_id VARCHAR(12) NOT NULL,\n  action VARCHAR(40) NOT NULL,\n  reason VARCHAR(300) NOT NULL,\n  created_at DATETIME(6) NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO admin_activity SET\n  id = 'ADI_001',\n  actor_id = 'UI_003',\n  target_id = 'UI_002',\n  action = 'VERIFY_LAWYER',\n  reason = 'Demo credential check.',\n  created_at = @now,\n  updated_at = @now;\nAudit references are stored without declared foreign keys.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 24,
+    "text": "ADMIN_CONTROL TABLE\n24\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE admin_control (\n  id INT NOT NULL,\n  PRIMARY KEY (id)\n);\n\nINSERT INTO admin_control SET\n  id = 1;\nA single row coordinates sensitive administrator operations.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 25,
+    "text": "ID_SEQUENCES TABLE\n25\nSCHEMA EXCERPT\nSAMPLE DATA INSERT\n\nCREATE TABLE id_sequences (\n  prefix VARCHAR(8) CHARACTER SET ascii COLLATE\n   ascii_bin NOT NULL,\n  next_value BIGINT NOT NULL,\n  PRIMARY KEY (prefix)\n);\n\nINSERT INTO id_sequences\n  (prefix, next_value) VALUES\n  ('UI_',4), ('CI_',102),\n  ('LI_',2), ('AI_',2),\n  ('CA_',3), ('DI_',2);\nLocked counters allocate readable IDs such as UI_001.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 26,
+    "text": "FLYWAY_SCHEMA_HISTORY TABLE\n26\nSCHEMA EXCERPT\nFRAMEWORK HISTORY QUERY\n\nCREATE TABLE flyway_schema_history (\n  installed_rank INT NOT NULL,\n  version VARCHAR(50) DEFAULT NULL,\n  description VARCHAR(200) NOT NULL,\n  type VARCHAR(20) NOT NULL,\n  script VARCHAR(1000) NOT NULL,\n  installed_on timestamp NOT NULL DEFAULT\n   CURRENT_TIMESTAMP,\n  success TINYINT(1) NOT NULL,\n  PRIMARY KEY (installed_rank)\n);\n\nSELECT installed_rank, version,\n       description, type, success\nFROM flyway_schema_history\nORDER BY installed_rank;\n\n-- Example migration result:\n-- 12 | 12 | compact ids...\n-- JDBC | success = 1\nFlyway writes migration history automatically.\nSelected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.",
+    "notes": "Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."
+  },
+  {
+    "slide": 27,
+    "text": "FUTURE SCOPE\n27\n01\nMobile access\nDedicated Android and iOS applications.\n02\nScanned-document support\nOCR and multilingual text extraction.\n03\nDigital verification\nCredential checks and document-signing integrations.\n04\nIntegrated consultations\nVideo appointments and payment processing.\n05\nBetter AI evaluation\nMeasure summary accuracy and source relevance.\n06\nProduction deployment\nCloud hosting, backups, monitoring and load testing.",
+    "notes": "These are proposed extensions, not claims of completed functionality. Current role checks, encrypted uploads, summaries and RAG are already implemented. Evaluate accuracy, privacy, consent and production security before deployment."
+  },
+  {
+    "slide": 28,
+    "text": "CONCLUSION\n28\n01\nOne organized legal workspace\nClients submit cases; lawyers review and manage them.\n02\nLess effort in initial review\nAI summaries highlight facts before a deeper reading.\n03\nProtected case information\nEncrypted documents and controlled access safeguard files.\n04\nClear coordination\nCase status, meetings and notifications keep users informed.\nAI assists the review. The lawyer makes the decision.",
+    "notes": "Summarizes implemented capabilities without claiming measured time savings or that AI replaces legal judgment. This is a local project demonstration; AI provider access is optional and configuration-dependent."
+  },
+  {
+    "slide": 29,
+    "text": "",
+    "notes": "AI-generated humorous closing illustration. The prayer is a student presentation joke, not a promise about marks. Generated with the built-in image generation tool."
+  },
+  {
+    "slide": 30,
+    "text": "",
+    "notes": "AI-generated friendly rivalry meme. KANVAS 8.5 is the score supplied by the user; LEX CORE winning is an aspirational joke, not a verified assessment result. No real person is depicted being stepped on."
+  },
+  {
+    "slide": 31,
+    "text": "ANY QUESTIONS?\nAandi Mandi Shandii.....",
+    "notes": "Humorous Q&A slide requested by the user. Portrait supplied as image-1.jpg. Caption transcribed from image-2.jpg; only the caption is reproduced, not the cat photo. Do not expand the rhyme beyond the supplied text."
+  },
+  {
+    "slide": 32,
+    "text": "I KNEW THIS QUESTION WAS COMING!\nAre there any apps in the market that offer features similar to yours?\nNoo, we're the UNIQUE KEY in this market!",
+    "notes": "SQL wordplay for the humorous Q&A segment, not an evidence-based claim that competing legal apps do not exist. If the teacher asks seriously, explain the specific project combination of case workflow, role-based access, encrypted evidence and optional AI review. Image supplied by user as image-3.jpg."
+  },
+  {
+    "slide": 33,
+    "text": "THANK YOU\n31",
+    "notes": "User-supplied video IMG_1325.MP4 is embedded in this slide. Click the video in PowerPoint slideshow mode to play."
+  }
+]

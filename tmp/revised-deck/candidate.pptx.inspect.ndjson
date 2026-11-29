@@ -1,0 +1,876 @@
+{"kind":"deck","id":"pr/axrywo","name":"Deck"}
+{"kind":"layout","layoutId":"1b745d8e-bfa0-43d8-9b8b-7d457154a978","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"20edf908-8548-4ee0-a1f8-63297034e608","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/6bnjy7","slide":1,"title":"Slide 1","textShapes":0}
+{"kind":"image","id":"im/3mdo3y1g","slide":1,"name":"","bbox":[0,0,1440,810]}
+{"kind":"notes","id":"nt/6bnjy7","slide":1,"text":"Original title slide preserved visually from page 1 of class.pptx (2).pdf, including its original wording."}
+{"kind":"slide","id":"sl/46nwwt","slide":2,"title":"INTRODUCTION","textShapes":26}
+{"kind":"textbox","id":"sh/gvyp8nex","slide":2,"text":"INTRODUCTION","textPreview":"INTRODUCTION","textChars":12,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/fup8fidc","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/etw76dwr","slide":2,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[80,185,55,45]}
+{"kind":"textbox","id":"sh/p07q5sve","slide":2,"text":"Confidential legal information","textPreview":"Confidential legal information","textChars":30,"textLines":1,"bbox":[145,185,550,42]}
+{"kind":"textbox","id":"sh/ozypcnet","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[80,273,55,45]}
+{"kind":"textbox","id":"sh/3yp83id8","slide":2,"text":"Multiple cases, one workspace","textPreview":"Multiple cases, one workspace","textChars":29,"textLines":1,"bbox":[145,273,550,42]}
+{"kind":"textbox","id":"sh/2xg7axwn","slide":2,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[80,361,55,45]}
+{"kind":"textbox","id":"sh/54n698fa","slide":2,"text":"Lengthy document review","textPreview":"Lengthy document review","textChars":23,"textLines":1,"bbox":[145,361,550,42]}
+{"kind":"textbox","id":"sh/43ep03ep","slide":2,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[80,449,55,45]}
+{"kind":"textbox","id":"sh/2hwvupoj","slide":2,"text":"Case selection and client meetings","textPreview":"Case selection and client meetings","textChars":34,"textLines":1,"bbox":[145,449,550,42]}
+{"kind":"textbox","id":"sh/3i5c3up4","slide":2,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[80,537,55,45]}
+{"kind":"textbox","id":"sh/4jedwz6p","slide":2,"text":"A secure, organized platform","textPreview":"A secure, organized platform","textChars":28,"textLines":1,"bbox":[145,537,550,42]}
+{"kind":"textbox","id":"sh/pkne54na","slide":2,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[80,625,55,45]}
+{"kind":"textbox","id":"sh/qlwvy9ov","slide":2,"text":"AI summaries and key facts","textPreview":"AI summaries and key facts","textChars":26,"textLines":1,"bbox":[145,625,550,42]}
+{"kind":"textbox","id":"sh/rm5w7u5g","slide":2,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[755,185,55,45]}
+{"kind":"textbox","id":"sh/cnyd0z61","slide":2,"text":"RAG document question answering","textPreview":"RAG document question answering","textChars":31,"textLines":1,"bbox":[820,185,550,42]}
+{"kind":"textbox","id":"sh/do7e94n6","slide":2,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[755,273,55,45]}
+{"kind":"textbox","id":"sh/epgv29or","slide":2,"text":"Protected files and authorized access","textPreview":"Protected files and authorized access","textChars":37,"textLines":1,"bbox":[820,273,550,42]}
+{"kind":"textbox","id":"sh/zapwbe5c","slide":2,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[755,361,55,45]}
+{"kind":"textbox","id":"sh/ve9czelk","slide":2,"text":"Acceptance and meeting coordination","textPreview":"Acceptance and meeting coordination","textChars":35,"textLines":1,"bbox":[820,361,550,42]}
+{"kind":"textbox","id":"sh/adgvq94z","slide":2,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[755,449,55,45]}
+{"kind":"textbox","id":"sh/xgru1o3q","slide":2,"text":"Future: digital document verification","textPreview":"Future: digital document verification","textChars":37,"textLines":1,"bbox":[820,449,550,42]}
+{"kind":"textbox","id":"sh/wfidsjm5","slide":2,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[755,537,55,45]}
+{"kind":"textbox","id":"sh/nqpcvelo","slide":2,"text":"Future: verified lawyer credentials","textPreview":"Future: verified lawyer credentials","textChars":35,"textLines":1,"bbox":[820,537,550,42]}
+{"kind":"textbox","id":"sh/mpgbm943","slide":2,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[755,625,55,45]}
+{"kind":"textbox","id":"sh/9c7ux43e","slide":2,"text":"Secure, organized and faster review","textPreview":"Secure, organized and faster review","textChars":35,"textLines":1,"bbox":[820,625,550,42]}
+{"kind":"notes","id":"nt/46nwwt","slide":2,"text":"The 12 keyword prompts correspond one-to-one with the original introduction. Expand them verbally using the source page 2. Points 10 and 11 are future plans, not implemented verification integrations."}
+{"kind":"slide","id":"sl/1mw52v","slide":3,"title":"PROBLEM STATEMENTS","textShapes":15}
+{"kind":"textbox","id":"sh/0v2lgv6h","slide":3,"text":"PROBLEM STATEMENTS","textPreview":"PROBLEM STATEMENTS","textChars":18,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/zut47qpw","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/ytk3elob","slide":3,"text":"1. Slow initial case review","textPreview":"1. Slow initial case review","textChars":27,"textLines":1,"bbox":[75,160,750,38]}
+{"kind":"textbox","id":"sh/9kvmd0ny","slide":3,"text":"Long documents delay the first understanding.","textPreview":"Long documents delay the first understanding.","textChars":45,"textLines":1,"bbox":[104,199,730,35]}
+{"kind":"textbox","id":"sh/8jmlkv6d","slide":3,"text":"2. Scattered facts and evidence","textPreview":"2. Scattered facts and evidence","textChars":31,"textLines":1,"bbox":[75,256,750,38]}
+{"kind":"textbox","id":"sh/nit4baps","slide":3,"text":"Case details need one organized workspace.","textPreview":"Case details need one organized workspace.","textChars":42,"textLines":1,"bbox":[104,295,730,35]}
+{"kind":"textbox","id":"sh/mhk3i5on","slide":3,"text":"3. Difficult document search","textPreview":"3. Difficult document search","textChars":28,"textLines":1,"bbox":[75,352,750,38]}
+{"kind":"textbox","id":"sh/xovmhkna","slide":3,"text":"Finding one relevant passage takes effort.","textPreview":"Finding one relevant passage takes effort.","textChars":42,"textLines":1,"bbox":[104,391,730,35]}
+{"kind":"textbox","id":"sh/wnm5of6p","slide":3,"text":"4. Sensitive client information","textPreview":"4. Sensitive client information","textChars":31,"textLines":1,"bbox":[75,448,750,38]}
+{"kind":"textbox","id":"sh/mtsj2p0f","slide":3,"text":"Files need encryption and controlled access.","textPreview":"Files need encryption and controlled access.","textChars":44,"textLines":1,"bbox":[104,487,730,35]}
+{"kind":"textbox","id":"sh/7u10bu10","slide":3,"text":"5. Unclear case decisions","textPreview":"5. Unclear case decisions","textChars":25,"textLines":1,"bbox":[75,544,750,38]}
+{"kind":"textbox","id":"sh/8va14zil","slide":3,"text":"Clients need visible status and decision notes.","textPreview":"Clients need visible status and decision notes.","textChars":47,"textLines":1,"bbox":[104,583,730,35]}
+{"kind":"textbox","id":"sh/9wjidkj6","slide":3,"text":"6. Meeting coordination","textPreview":"6. Meeting coordination","textChars":23,"textLines":1,"bbox":[75,640,750,38]}
+{"kind":"textbox","id":"sh/uxsj6p0r","slide":3,"text":"Both parties need a clear appointment workflow.","textPreview":"Both parties need a clear appointment workflow.","textChars":47,"textLines":1,"bbox":[104,679,730,35]}
+{"kind":"textbox","id":"sh/vy1kfuhc","slide":3,"text":"Photo space","textPreview":"Photo space","textChars":11,"textLines":1,"bbox":[965,720,330,30]}
+{"kind":"notes","id":"nt/1mw52v","slide":3,"text":"The open right-hand area is reserved for the user’s photo from source page 3. Problems relate to the implemented application. Digital document verification is a future proposal. No claim is made that all competing products lack AI."}
+{"kind":"slide","id":"sl/54mzjl","slide":4,"title":"Slide 4","textShapes":0}
+{"kind":"image","id":"im/vi98vi1w","slide":4,"name":"","bbox":[0,0,1440,810]}
+{"kind":"notes","id":"nt/54mzjl","slide":4,"text":"Original architecture artwork retained unchanged from source PDF page 4 at the user’s explicit request. Important implementation distinction: this artwork labels React/Django and proposed external services. The current project uses HTML/CSS/JavaScript, Spring Boot 3, MySQL 8 and encrypted local file storage. Payment, SMS/email delivery, managed high availability and private-cloud deployment are not asserted as completed features."}
+{"kind":"slide","id":"sl/jb892j","slide":5,"title":"Secure Lawyer Cloud | ER diagram 1","textShapes":51}
+{"kind":"textbox","id":"sh/76xsr2ls","slide":5,"text":"Secure Lawyer Cloud | ER diagram 1","textPreview":"Secure Lawyer Cloud | ER diagram 1","textChars":34,"textLines":1,"bbox":[45,1.58,1350,55.5]}
+{"kind":"textbox","id":"sh/s76907md","slide":5,"text":"Core entities, selected attributes and relationship diamonds","textPreview":"Core entities, selected attributes and relationship diamonds","textChars":60,"textLines":1,"bbox":[416.69,45.28,606.62,21.09]}
+{"kind":"shape","id":"sh/t8fatc3y","slide":5,"bbox":[472.5,109.69,146.25,90]}
+{"kind":"shape","id":"sh/u9ob2h43","slide":5,"bbox":[281.25,199.69,191.25,53.44]}
+{"kind":"shape","id":"sh/fahsvmlo","slide":5,"bbox":[821.25,109.69,146.25,90]}
+{"kind":"shape","id":"sh/gbqtorm9","slide":5,"bbox":[967.5,199.69,191.25,53.44]}
+{"kind":"shape","id":"sh/hczaxw3u","slide":5,"bbox":[281.25,301.5,163.13,55.69]}
+{"kind":"shape","id":"sh/2d8bqh4f","slide":5,"bbox":[444.38,357.19,174.38,60.75]}
+{"kind":"shape","id":"sh/3ehszml0","slide":5,"bbox":[995.62,301.5,163.13,55.69]}
+{"kind":"shape","id":"sh/ji5gbqds","slide":5,"bbox":[821.25,357.19,174.38,60.75]}
+{"kind":"shape","id":"sh/yxwfilw7","slide":5,"bbox":[433.13,433.13,185.62,78.75]}
+{"kind":"shape","id":"sh/lknyd0vy","slide":5,"bbox":[303.75,511.87,129.38,29.25]}
+{"kind":"shape","id":"sh/kjexkved","slide":5,"bbox":[821.25,433.13,185.62,78.75]}
+{"kind":"shape","id":"sh/bulw7qdw","slide":5,"bbox":[1006.87,511.87,129.38,29.25]}
+{"kind":"shape","id":"sh/atcfelwb","slide":5,"bbox":[585,442.13,84.38,159.75]}
+{"kind":"shape","id":"sh/xwne9gv2","slide":5,"bbox":[478.13,601.87,106.87,78.75]}
+{"kind":"shape","id":"sh/wvexgbeh","slide":5,"bbox":[770.62,442.13,84.38,159.75]}
+{"kind":"shape","id":"sh/fqpgjad0","slide":5,"bbox":[855,601.87,101.25,78.75]}
+{"kind":"shape","id":"sh/upgfq5cf","slide":5,"bbox":[424.69,172.69,95.62,54]}
+{"kind":"textbox","id":"sh/qxkryd0z","slide":5,"text":"Profile","textPreview":"Profile","textChars":7,"textLines":1,"bbox":[431.42,192.04,82.15,20.25]}
+{"kind":"shape","id":"sh/byts7i1k","slide":5,"bbox":[919.69,172.69,95.62,54]}
+{"kind":"textbox","id":"sh/cjm903i5","slide":5,"text":"Profile","textPreview":"Profile","textChars":7,"textLines":1,"bbox":[926.42,192.04,82.15,20.25]}
+{"kind":"shape","id":"sh/dkva98jq","slide":5,"bbox":[396.56,330.19,95.62,54]}
+{"kind":"textbox","id":"sh/yl4r2d0b","slide":5,"text":"Submits","textPreview":"Submits","textChars":7,"textLines":1,"bbox":[403.3,349.54,82.15,20.25]}
+{"kind":"shape","id":"sh/zmdsbi1g","slide":5,"bbox":[947.81,330.19,95.62,54]}
+{"kind":"textbox","id":"sh/0nm94ni1","slide":5,"text":"Assigned","textPreview":"Assigned","textChars":8,"textLines":1,"bbox":[949.82,349.54,91.6,20.25]}
+{"kind":"shape","id":"sh/lovadsjm","slide":5,"bbox":[385.31,484.87,95.62,54]}
+{"kind":"textbox","id":"sh/ep0rqtkr","slide":5,"text":"Contains","textPreview":"Contains","textChars":8,"textLines":1,"bbox":[387.33,504.22,91.6,20.25]}
+{"kind":"shape","id":"sh/fq98zy1c","slide":5,"bbox":[959.06,484.87,95.62,54]}
+{"kind":"textbox","id":"sh/xkzu5w3u","slide":5,"text":"Summary","textPreview":"Summary","textChars":7,"textLines":1,"bbox":[965.8,504.22,82.15,20.25]}
+{"kind":"shape","id":"sh/wjqtwr29","slide":5,"bbox":[531.56,574.87,106.87,54]}
+{"kind":"textbox","id":"sh/vihc3mlo","slide":5,"text":"Schedules","textPreview":"Schedules","textChars":9,"textLines":1,"bbox":[534.47,594.22,101.05,20.25]}
+{"kind":"shape","id":"sh/ahobuhkj","slide":5,"bbox":[801.56,574.87,106.87,54]}
+{"kind":"textbox","id":"sh/58zu9w36","slide":5,"text":"Reviewed","textPreview":"Reviewed","textChars":8,"textLines":1,"bbox":[809.2,594.22,91.6,20.25]}
+{"kind":"shape","id":"sh/knqd0r2l","slide":5,"bbox":[560.25,127.69,27,20.25]}
+{"kind":"textbox","id":"sh/jmhc76l0","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[560.24,128.7,27.02,23.62]}
+{"kind":"shape","id":"sh/il8vy1kf","slide":5,"bbox":[332.44,231.75,27,20.25]}
+{"kind":"textbox","id":"sh/lcfuxc3m","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[332.42,232.76,27.02,23.62]}
+{"kind":"shape","id":"sh/0r6to7m1","slide":5,"bbox":[852.75,127.69,27,20.25]}
+{"kind":"textbox","id":"sh/o7uxwfmp","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[852.74,128.7,27.02,23.62]}
+{"kind":"shape","id":"sh/p83y5kna","slide":5,"bbox":[1080.56,231.75,27,20.25]}
+{"kind":"textbox","id":"sh/25cfu54j","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1080.55,232.76,27.02,23.62]}
+{"kind":"shape","id":"sh/36lw3a54","slide":5,"bbox":[312.75,310.5,27,20.25]}
+{"kind":"textbox","id":"sh/g3uxsvmt","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[312.74,311.51,27.02,23.62]}
+{"kind":"shape","id":"sh/143e10ne","slide":5,"bbox":[560.25,386.44,27,20.25]}
+{"kind":"textbox","id":"sh/ehcfq54n","slide":5,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[560.24,387.45,27.02,23.62]}
+{"kind":"shape","id":"sh/f2lwzq58","slide":5,"bbox":[1100.25,310.5,27,20.25]}
+{"kind":"textbox","id":"sh/sfaxovmh","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1100.24,311.51,27.02,23.62]}
+{"kind":"shape","id":"sh/tgjex0n2","slide":5,"bbox":[852.75,386.44,27,20.25]}
+{"kind":"textbox","id":"sh/va1g7qp4","slide":5,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[852.74,387.45,27.02,23.62]}
+{"kind":"shape","id":"sh/a98fel8j","slide":5,"bbox":[554.62,445.5,27,20.25]}
+{"kind":"textbox","id":"sh/xcjy907u","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[554.61,446.51,27.02,23.62]}
+{"kind":"shape","id":"sh/wbaxgvqp","slide":5,"bbox":[335.25,523.69,27,20.25]}
+{"kind":"textbox","id":"sh/je1gbqp0","slide":5,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[335.24,524.7,27.02,23.62]}
+{"kind":"shape","id":"sh/idsfil8f","slide":5,"bbox":[858.38,445.5,27,20.25]}
+{"kind":"textbox","id":"sh/50jyd076","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[858.36,446.51,27.02,23.62]}
+{"kind":"shape","id":"sh/kfahkvql","slide":5,"bbox":[1077.75,523.69,27,20.25]}
+{"kind":"textbox","id":"sh/r2lgfapc","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1077.74,524.7,27.02,23.62]}
+{"kind":"shape","id":"sh/61szm58r","slide":5,"bbox":[633.38,482.06,27,20.25]}
+{"kind":"textbox","id":"sh/2xwje9sz","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[633.36,483.07,27.02,23.62]}
+{"kind":"shape","id":"sh/3y507e9k","slide":5,"bbox":[501.19,645.19,27,20.25]}
+{"kind":"textbox","id":"sh/oze1gjap","slide":5,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[501.18,646.2,27.02,23.62]}
+{"kind":"shape","id":"sh/p0ni94ra","slide":5,"bbox":[779.62,482.06,27,20.25]}
+{"kind":"textbox","id":"sh/e9wjapsn","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[779.61,483.07,27.02,23.62]}
+{"kind":"shape","id":"sh/fu503u98","slide":5,"bbox":[909,645.19,27,20.25]}
+{"kind":"textbox","id":"sh/gve1czat","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[908.99,646.2,27.02,23.62]}
+{"kind":"shape","id":"sh/1wni54re","slide":5,"bbox":[480.94,96.75,137.81,2.81]}
+{"kind":"shape","id":"sh/y5gjmts7","slide":5,"bbox":[821.25,96.75,132.19,2.81]}
+{"kind":"shape","id":"sh/zqpkfy9c","slide":5,"bbox":[821.25,123.19,132.19,16.87]}
+{"kind":"shape","id":"sh/9wbu1cfq","slide":5,"bbox":[151.87,203.06,95.62,50.06]}
+{"kind":"shape","id":"sh/8v2dsryl","slide":5,"bbox":[298.13,199.13,11.25,54]}
+{"kind":"shape","id":"sh/7atczmx0","slide":5,"bbox":[1119.38,196.87,16.87,56.25]}
+{"kind":"shape","id":"sh/m9kvqhgf","slide":5,"bbox":[1220.62,219.38,101.25,33.75]}
+{"kind":"shape","id":"sh/l8buxcfu","slide":5,"bbox":[720,357.19,0.1,36.56]}
+{"kind":"shape","id":"sh/k72do7y9","slide":5,"bbox":[821.25,309.94,28.13,93.38]}
+{"kind":"shape","id":"sh/z6tcv2xo","slide":5,"bbox":[140.62,482.62,33.75,34.87]}
+{"kind":"shape","id":"sh/y50vmxg3","slide":5,"bbox":[157.5,565.87,39.38,47.25]}
+{"kind":"shape","id":"sh/54ve9wfy","slide":5,"bbox":[1248.75,475.31,50.62,42.19]}
+{"kind":"shape","id":"sh/43md0byt","slide":5,"bbox":[1248.75,565.87,50.62,47.25]}
+{"kind":"shape","id":"sh/0zqxsvi1","slide":5,"bbox":[376.87,729,50.62,24.75]}
+{"kind":"shape","id":"sh/10zy10z6","slide":5,"bbox":[905.62,729,22.5,24.75]}
+{"kind":"shape","id":"sh/ex8fq50v","slide":5,"bbox":[618.75,84.38,202.5,48.38]}
+{"kind":"textbox","id":"sh/fyhgzahg","slide":5,"text":"users","textPreview":"users","textChars":5,"textLines":1,"bbox":[681.48,98.49,77.03,26.16]}
+{"kind":"shape","id":"sh/onqxwfix","slide":5,"bbox":[340.31,79.31,140.62,34.87]}
+{"kind":"textbox","id":"sh/pojy5kzi","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[368.17,89.16,84.91,21.09]}
+{"kind":"shape","id":"sh/2l8fu50r","slide":5,"bbox":[387,104.62,47.25,0.1]}
+{"kind":"shape","id":"sh/nmhg3ahc","slide":5,"bbox":[953.44,79.31,140.62,34.87]}
+{"kind":"textbox","id":"sh/4r6xkbit","slide":5,"text":"email","textPreview":"email","textChars":5,"textLines":1,"bbox":[991.14,89.16,65.22,21.09]}
+{"kind":"shape","id":"sh/5sfytgzy","slide":5,"bbox":[953.44,122.62,140.62,34.87]}
+{"kind":"textbox","id":"sh/7ml0zy1w","slide":5,"text":"phone","textPreview":"phone","textChars":5,"textLines":1,"bbox":[991.14,132.47,65.22,21.09]}
+{"kind":"shape","id":"sh/mlcj6tkb","slide":5,"bbox":[185.62,253.13,191.25,48.38]}
+{"kind":"textbox","id":"sh/9oni1ojm","slide":5,"text":"clients","textPreview":"clients","textChars":7,"textLines":1,"bbox":[230.53,267.24,101.44,26.16]}
+{"kind":"shape","id":"sh/8ne18ji1","slide":5,"bbox":[59.06,168.19,140.62,34.87]}
+{"kind":"textbox","id":"sh/zil0ve1k","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[86.92,178.03,84.91,21.09]}
+{"kind":"shape","id":"sh/yhcj29kz","slide":5,"bbox":[105.75,193.5,47.25,0.1]}
+{"kind":"shape","id":"sh/lk3ixojq","slide":5,"bbox":[239.06,164.25,140.62,34.87]}
+{"kind":"textbox","id":"sh/kju14j25","slide":5,"text":"city","textPreview":"city","textChars":4,"textLines":1,"bbox":[281.69,174.09,55.38,21.09]}
+{"kind":"shape","id":"sh/bu10ru1o","slide":5,"bbox":[1063.13,253.13,191.25,48.38]}
+{"kind":"textbox","id":"sh/atsjy9k3","slide":5,"text":"lawyers","textPreview":"lawyers","textChars":7,"textLines":1,"bbox":[1108.03,267.24,101.44,26.16]}
+{"kind":"shape","id":"sh/nu1srqh0","slide":5,"bbox":[1023.75,162,180,34.87]}
+{"kind":"textbox","id":"sh/mtsril0v","slide":5,"text":"specialization","textPreview":"specialization","textChars":14,"textLines":1,"bbox":[1036.84,171.84,153.81,21.09]}
+{"kind":"shape","id":"sh/9gjat0z6","slide":5,"bbox":[1251.56,184.5,140.62,34.87]}
+{"kind":"textbox","id":"sh/ova9kvil","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[1279.42,194.34,84.91,21.09]}
+{"kind":"shape","id":"sh/bilsvahc","slide":5,"bbox":[1298.25,209.81,47.25,0.1]}
+{"kind":"shape","id":"sh/ahsrm5gr","slide":5,"bbox":[618.75,393.75,202.5,48.38]}
+{"kind":"textbox","id":"sh/xk3ax0zi","slide":5,"text":"legal_cases","textPreview":"legal_cases","textChars":11,"textLines":1,"bbox":[644.87,407.87,150.27,26.16]}
+{"kind":"shape","id":"sh/wjutovyx","slide":5,"bbox":[649.69,322.31,140.62,34.87]}
+{"kind":"textbox","id":"sh/jmlszah8","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[677.55,332.16,84.91,21.09]}
+{"kind":"shape","id":"sh/ylcbq5gn","slide":5,"bbox":[696.38,347.62,47.25,0.1]}
+{"kind":"shape","id":"sh/gre9gfe1","slide":5,"bbox":[779.06,275.06,140.62,34.87]}
+{"kind":"textbox","id":"sh/hsnapkfm","slide":5,"text":"status","textPreview":"status","textChars":6,"textLines":1,"bbox":[811.84,284.91,75.06,21.09]}
+{"kind":"shape","id":"sh/upwre5wv","slide":5,"bbox":[112.5,517.5,191.25,48.38]}
+{"kind":"textbox","id":"sh/vq58naxg","slide":5,"text":"documents","textPreview":"documents","textChars":9,"textLines":1,"bbox":[145.2,531.62,125.86,26.16]}
+{"kind":"shape","id":"sh/8nu9cfep","slide":5,"bbox":[59.06,447.75,140.62,34.87]}
+{"kind":"textbox","id":"sh/to3ql0fa","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[86.92,457.59,84.91,21.09]}
+{"kind":"shape","id":"sh/6lcra5wz","slide":5,"bbox":[105.75,473.06,47.25,0.1]}
+{"kind":"shape","id":"sh/7ml8jaxk","slide":5,"bbox":[61.87,613.13,180,34.87]}
+{"kind":"textbox","id":"sh/kju98vet","slide":5,"text":"original_file_name","textPreview":"original_file_name","textChars":18,"textLines":1,"bbox":[55.28,622.97,193.19,21.09]}
+{"kind":"shape","id":"sh/lk3qh0fe","slide":5,"bbox":[1136.25,517.5,208.13,48.38]}
+{"kind":"textbox","id":"sh/lgv6lw72","slide":5,"text":"case_summaries","textPreview":"case_summaries","textChars":14,"textLines":1,"bbox":[1146.87,531.62,186.89,26.16]}
+{"kind":"shape","id":"sh/0fmpcr6h","slide":5,"bbox":[1229.06,440.44,140.62,34.87]}
+{"kind":"textbox","id":"sh/zedojmpw","slide":5,"text":"id (PK)","textPreview":"id (PK)","textChars":7,"textLines":1,"bbox":[1256.92,450.28,84.91,21.09]}
+{"kind":"shape","id":"sh/ydk7ahor","slide":5,"bbox":[1275.75,465.75,47.25,0.1]}
+{"kind":"shape","id":"sh/dcb6hc76","slide":5,"bbox":[1229.06,613.13,140.62,34.87]}
+{"kind":"textbox","id":"sh/cb2p87ql","slide":5,"text":"state","textPreview":"state","textChars":5,"textLines":1,"bbox":[1266.77,622.97,65.22,21.09]}
+{"kind":"shape","id":"sh/bqtof2p0","slide":5,"bbox":[382.5,680.62,191.25,48.38]}
+{"kind":"textbox","id":"sh/qpk76h8f","slide":5,"text":"meetings","textPreview":"meetings","textChars":8,"textLines":1,"bbox":[421.3,694.74,113.65,26.16]}
+{"kind":"shape","id":"sh/x8fqtg7a","slide":5,"bbox":[295.31,746.44,140.62,34.87]}
+{"kind":"textbox","id":"sh/w76pkb6p","slide":5,"text":"starts_at","textPreview":"starts_at","textChars":9,"textLines":1,"bbox":[313.33,756.28,104.59,21.09]}
+{"kind":"shape","id":"sh/etg3edo7","slide":5,"bbox":[860.62,680.62,191.25,48.38]}
+{"kind":"textbox","id":"sh/fu947y5s","slide":5,"text":"lawyer_reviews","textPreview":"lawyer_reviews","textChars":14,"textLines":1,"bbox":[862.81,694.74,186.89,26.16]}
+{"kind":"shape","id":"sh/gvilg3md","slide":5,"bbox":[852.19,746.44,140.62,34.87]}
+{"kind":"textbox","id":"sh/1wrm98ny","slide":5,"text":"rating","textPreview":"rating","textChars":6,"textLines":1,"bbox":[884.97,756.28,75.06,21.09]}
+{"kind":"textbox","id":"sh/6pg3atob","slide":5,"text":"Rectangle: entity   |   Oval: attribute   |   Diamond: relationship   |   Underline: primary key","textPreview":"Rectangle: entity   |   Oval: attribute   |   Diamond: relationship   |   Underline: primary key","textChars":96,"textLines":1,"bbox":[45,781.48,885.4,19.41]}
+{"kind":"textbox","id":"sh/rqp43y5w","slide":5,"text":"Maximum counts shown; related records may be absent.","textPreview":"Maximum counts shown; related records may be absent.","textChars":52,"textLines":1,"bbox":[908.07,781.48,486.93,19.41]}
+{"kind":"notes","id":"nt/jb892j","slide":5,"text":"ER diagram verified against the V12 schema: 16 tables, 17 foreign-key constraints. Maximum cardinalities are shown as 1 and M; parents may have no corresponding child records. Additional FKs are explicitly described on the table diagram. Selected attributes only. No invented case_assignment, payments or consultation_request tables."}
+{"kind":"slide","id":"sl/8i3v6c","slide":6,"title":"Secure Lawyer Cloud | ER diagram 2","textShapes":82}
+{"kind":"textbox","id":"sh/hcz6pcfa","slide":6,"text":"Secure Lawyer Cloud | ER diagram 2","textPreview":"Secure Lawyer Cloud | ER diagram 2","textChars":34,"textLines":1,"bbox":[45,1.58,1350,55.5]}
+{"kind":"textbox","id":"sh/u987exwj","slide":6,"text":"All 16 tables | Selected fields | PK = primary key, FK = foreign key, UQ = unique","textPreview":"All 16 tables | Selected fields | PK = primary key, FK = foreign key, UQ = unique","textChars":81,"textLines":1,"bbox":[313.33,45.28,813.34,21.09]}
+{"kind":"shape","id":"sh/vahon2x4","slide":6,"bbox":[720,148.5,0.1,15.75]}
+{"kind":"shape","id":"sh/4fapk7el","slide":6,"bbox":[298.13,164.25,421.87,0.1]}
+{"kind":"shape","id":"sh/50jqtcf6","slide":6,"bbox":[298.13,164.25,0.1,18.56]}
+{"kind":"shape","id":"sh/id87ihwf","slide":6,"bbox":[720,148.5,0.1,34.31]}
+{"kind":"shape","id":"sh/3eh8rmx0","slide":6,"bbox":[720,164.25,421.87,0.1]}
+{"kind":"shape","id":"sh/kj6poneh","slide":6,"bbox":[1141.87,164.25,0.1,18.56]}
+{"kind":"shape","id":"sh/lkf6hsf2","slide":6,"bbox":[298.13,275.62,0.1,19.13]}
+{"kind":"shape","id":"sh/hwf2tony","slide":6,"bbox":[298.13,294.75,337.5,0.1]}
+{"kind":"shape","id":"sh/gv61kj6d","slide":6,"bbox":[635.62,294.75,0.1,20.25]}
+{"kind":"shape","id":"sh/fux0re58","slide":6,"bbox":[720,275.62,0.1,39.38]}
+{"kind":"shape","id":"sh/utoji9on","slide":6,"bbox":[720,415.13,0.1,26.44]}
+{"kind":"shape","id":"sh/p0z2xona","slide":6,"bbox":[106.87,441.56,1226.25,0.1]}
+{"kind":"shape","id":"sh/4zq1oj6p","slide":6,"bbox":[106.87,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/3yhkvy54","slide":6,"bbox":[309.38,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/2x8jmtoj","slide":6,"bbox":[511.87,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/d4j218n6","slide":6,"bbox":[714.38,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/c3q1s36l","slide":6,"bbox":[916.87,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/w7yl47ux","slide":6,"bbox":[1119.38,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/x8rmxcvi","slide":6,"bbox":[1321.87,441.56,0.1,42.19]}
+{"kind":"shape","id":"sh/a5g32xcr","slide":6,"bbox":[554.62,149.62,27,20.25]}
+{"kind":"textbox","id":"sh/b6p4v2dc","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[554.61,150.64,27.02,23.62]}
+{"kind":"shape","id":"sh/kvil8rut","slide":6,"bbox":[301.5,162,27,20.25]}
+{"kind":"textbox","id":"sh/lwrm1wve","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[301.49,163.01,27.02,23.62]}
+{"kind":"shape","id":"sh/y9036hc3","slide":6,"bbox":[723.38,161.44,27,20.25]}
+{"kind":"textbox","id":"sh/ja94zmdo","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[723.36,162.45,27.02,23.62]}
+{"kind":"shape","id":"sh/0felwnep","slide":6,"bbox":[1111.5,161.44,27,20.25]}
+{"kind":"textbox","id":"sh/10n2psva","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1111.49,162.45,27.02,23.62]}
+{"kind":"shape","id":"sh/36xgru14","slide":6,"bbox":[301.5,278.44,27,20.25]}
+{"kind":"textbox","id":"sh/25ofip0j","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[301.49,279.45,27.02,23.62]}
+{"kind":"shape","id":"sh/p8fyt4ju","slide":6,"bbox":[598.5,296.44,27,20.25]}
+{"kind":"textbox","id":"sh/476xkzip","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[598.49,297.45,27.02,23.62]}
+{"kind":"shape","id":"sh/f2dgna1s","slide":6,"bbox":[723.38,272.25,27,20.25]}
+{"kind":"textbox","id":"sh/u14fe5k7","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[723.36,273.26,27.02,23.62]}
+{"kind":"shape","id":"sh/h4vypkjy","slide":6,"bbox":[723.38,296.44,27,20.25]}
+{"kind":"textbox","id":"sh/g3mxgfid","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[723.36,297.45,27.02,23.62]}
+{"kind":"shape","id":"sh/7edwja1w","slide":6,"bbox":[723.38,418.5,27,20.25]}
+{"kind":"textbox","id":"sh/6d4fa5kb","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[723.36,419.51,27.02,23.62]}
+{"kind":"shape","id":"sh/mlojetgv","slide":6,"bbox":[105.75,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/nmxknyxg","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[105.74,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/8n61g3y1","slide":6,"bbox":[308.25,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/9of2p8fm","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[308.24,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/yh4jatgz","slide":6,"bbox":[510.75,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/zid0jyxk","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[510.74,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/0j61c3yp","slide":6,"bbox":[713.25,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/lkfil8fa","slide":6,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[713.24,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/qd4j69gn","slide":6,"bbox":[915.75,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/bed0fex8","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[915.74,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/t8jmlwzq","slide":6,"bbox":[1118.25,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/s7alcri5","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1118.24,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/r614jmhk","slide":6,"bbox":[1320.75,451.13,27,20.25]}
+{"kind":"textbox","id":"sh/65s3ah0f","slide":6,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1320.74,452.14,27.02,23.62]}
+{"kind":"shape","id":"sh/54jmhczu","slide":6,"bbox":[593.44,74.25,253.13,74.25]}
+{"kind":"shape","id":"sh/43al87i9","slide":6,"bbox":[593.44,74.25,253.13,24.19]}
+{"kind":"textbox","id":"sh/jih4f2ho","slide":6,"text":"users","textPreview":"users","textChars":5,"textLines":1,"bbox":[685.42,78.02,69.16,22.78]}
+{"kind":"textbox","id":"sh/ih836x03","slide":6,"text":"PK id  VARCHAR(12)","textPreview":"PK id  VARCHAR(12)","textChars":18,"textLines":1,"bbox":[602.44,105.92,179.01,19.41]}
+{"kind":"textbox","id":"sh/hgzmdszi","slide":6,"text":"email VARCHAR(254) / phone BIGINT","textPreview":"email VARCHAR(254) / phone BIGINT","textChars":33,"textLines":1,"bbox":[602.44,124.48,314.86,19.41]}
+{"kind":"shape","id":"sh/wfql47ix","slide":6,"bbox":[171.56,182.81,253.13,92.81]}
+{"kind":"shape","id":"sh/8ju507qt","slide":6,"bbox":[171.56,182.81,253.13,24.19]}
+{"kind":"textbox","id":"sh/9k3mtc7e","slide":6,"text":"clients","textPreview":"clients","textChars":7,"textLines":1,"bbox":[252.92,186.58,90.42,22.78]}
+{"kind":"textbox","id":"sh/mxc3yx83","slide":6,"text":"PK id  VARCHAR(12)","textPreview":"PK id  VARCHAR(12)","textChars":18,"textLines":1,"bbox":[180.56,214.48,179.01,19.41]}
+{"kind":"textbox","id":"sh/nyl4r2p8","slide":6,"text":"FK/UQ user_id  VARCHAR(12)","textPreview":"FK/UQ user_id  VARCHAR(12)","textChars":26,"textLines":1,"bbox":[180.56,233.04,251.46,19.41]}
+{"kind":"textbox","id":"sh/0valwnqx","slide":6,"text":"account_role  ENUM","textPreview":"account_role  ENUM","textChars":18,"textLines":1,"bbox":[180.56,251.61,179.01,19.41]}
+{"kind":"shape","id":"sh/1w3mps7i","slide":6,"bbox":[593.44,182.81,253.13,92.81]}
+{"kind":"shape","id":"sh/ets3ux8r","slide":6,"bbox":[593.44,182.81,253.13,24.19]}
+{"kind":"textbox","id":"sh/zu14nipc","slide":6,"text":"lawyers","textPreview":"lawyers","textChars":7,"textLines":1,"bbox":[674.79,186.58,90.42,22.78]}
+{"kind":"textbox","id":"sh/kre58rq1","slide":6,"text":"PK id  VARCHAR(12)","textPreview":"PK id  VARCHAR(12)","textChars":18,"textLines":1,"bbox":[602.44,214.48,179.01,19.41]}
+{"kind":"textbox","id":"sh/5snm1w7m","slide":6,"text":"FK/UQ user_id  VARCHAR(12)","textPreview":"FK/UQ user_id  VARCHAR(12)","textChars":26,"textLines":1,"bbox":[602.44,233.04,251.46,19.41]}
+{"kind":"textbox","id":"sh/fmporq9o","slide":6,"text":"years_of_experience  INT","textPreview":"years_of_experience  INT","textChars":24,"textLines":1,"bbox":[602.44,251.61,233.35,19.41]}
+{"kind":"shape","id":"sh/ulg7yls3","slide":6,"bbox":[1015.31,182.81,253.13,92.81]}
+{"kind":"shape","id":"sh/h8rqt0ru","slide":6,"bbox":[1015.31,182.81,253.13,24.19]}
+{"kind":"textbox","id":"sh/gnip0va9","slide":6,"text":"admins","textPreview":"admins","textChars":6,"textLines":1,"bbox":[1101.98,186.58,79.79,22.78]}
+{"kind":"textbox","id":"sh/3a98vq90","slide":6,"text":"PK id  VARCHAR(12)","textPreview":"PK id  VARCHAR(12)","textChars":18,"textLines":1,"bbox":[1024.31,214.48,179.01,19.41]}
+{"kind":"textbox","id":"sh/29072lsf","slide":6,"text":"FK/UQ user_id  VARCHAR(12)","textPreview":"FK/UQ user_id  VARCHAR(12)","textChars":26,"textLines":1,"bbox":[1024.31,233.04,251.46,19.41]}
+{"kind":"textbox","id":"sh/pcrqx0r6","slide":6,"text":"account_role  ENUM","textPreview":"account_role  ENUM","textChars":18,"textLines":1,"bbox":[1024.31,251.61,179.01,19.41]}
+{"kind":"shape","id":"sh/4bip4val","slide":6,"bbox":[579.38,315,281.25,100.13]}
+{"kind":"shape","id":"sh/je5oj69g","slide":6,"bbox":[579.38,315,281.25,24.19]}
+{"kind":"textbox","id":"sh/idw7q1sb","slide":6,"text":"legal_cases","textPreview":"legal_cases","textChars":11,"textLines":1,"bbox":[653.53,318.77,132.94,22.78]}
+{"kind":"textbox","id":"sh/m5cfu5wb","slide":6,"text":"PK id  VARCHAR(12)","textPreview":"PK id  VARCHAR(12)","textChars":18,"textLines":1,"bbox":[588.38,346.67,179.01,19.41]}
+{"kind":"textbox","id":"sh/76lw3axg","slide":6,"text":"FK client_id / lawyer_id  VARCHAR(12)","textPreview":"FK client_id / lawyer_id  VARCHAR(12)","textChars":37,"textLines":1,"bbox":[588.38,365.23,351.08,19.41]}
+{"kind":"textbox","id":"sh/87uxwfe1","slide":6,"text":"status  VARCHAR(30)","textPreview":"status  VARCHAR(30)","textChars":19,"textLines":1,"bbox":[588.38,383.79,188.07,19.41]}
+{"kind":"shape","id":"sh/983e5kfm","slide":6,"bbox":[14.06,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/utcfypw7","slide":6,"bbox":[14.06,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/vulg7uxs","slide":6,"text":"documents","textPreview":"documents","textChars":9,"textLines":1,"bbox":[58.12,489.54,97.51,19.41]}
+{"kind":"textbox","id":"sh/wvex0zed","slide":6,"text":"PK id","textPreview":"PK id","textChars":5,"textLines":1,"bbox":[23.06,515.42,61.28,19.41]}
+{"kind":"textbox","id":"sh/hwny94fy","slide":6,"text":"FK case_id / uploaded_by","textPreview":"FK case_id / uploaded_by","textChars":24,"textLines":1,"bbox":[23.06,533.98,233.35,19.41]}
+{"kind":"textbox","id":"sh/axsfmlw3","slide":6,"text":"file_size  BIGINT","textPreview":"file_size  BIGINT","textChars":17,"textLines":1,"bbox":[23.06,552.54,169.96,19.41]}
+{"kind":"shape","id":"sh/by1wvqxo","slide":6,"bbox":[216.56,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/ts7i1oz6","slide":6,"bbox":[216.56,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/sryhs3yl","slide":6,"text":"case_history","textPreview":"case_history","textChars":12,"textLines":1,"bbox":[247.04,489.54,124.67,19.41]}
+{"kind":"textbox","id":"sh/rqp0zyh0","slide":6,"text":"PK id","textPreview":"PK id","textChars":5,"textLines":1,"bbox":[225.56,515.42,61.28,19.41]}
+{"kind":"textbox","id":"sh/6pgzqtgf","slide":6,"text":"FK case_id / actor_id","textPreview":"FK case_id / actor_id","textChars":21,"textLines":1,"bbox":[225.56,533.98,206.18,19.41]}
+{"kind":"textbox","id":"sh/1wri58z2","slide":6,"text":"status  VARCHAR(30)","textPreview":"status  VARCHAR(30)","textChars":19,"textLines":1,"bbox":[225.56,552.54,188.07,19.41]}
+{"kind":"shape","id":"sh/gvihw3yh","slide":6,"bbox":[419.06,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/fu903yhw","slide":6,"bbox":[419.06,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/etgzutgb","slide":6,"text":"meetings","textPreview":"meetings","textChars":8,"textLines":1,"bbox":[467.65,489.54,88.45,19.41]}
+{"kind":"textbox","id":"sh/h0nit4zy","slide":6,"text":"PK id / FK case_id","textPreview":"PK id / FK case_id","textChars":18,"textLines":1,"bbox":[428.06,515.42,179.01,19.41]}
+{"kind":"textbox","id":"sh/wzehkjyd","slide":6,"text":"starts_at  DATETIME(6)","textPreview":"starts_at  DATETIME(6)","textChars":22,"textLines":1,"bbox":[428.06,533.98,215.24,19.41]}
+{"kind":"textbox","id":"sh/9obqls7q","slide":6,"text":"type  VARCHAR(12)","textPreview":"type  VARCHAR(12)","textChars":17,"textLines":1,"bbox":[428.06,552.54,169.96,19.41]}
+{"kind":"shape","id":"sh/8n2psnq5","slide":6,"bbox":[621.56,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/nmt8j2pk","slide":6,"bbox":[621.56,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/ml07qx8f","slide":6,"text":"notifications","textPreview":"notifications","textChars":13,"textLines":1,"bbox":[647.51,489.54,133.73,19.41]}
+{"kind":"textbox","id":"sh/xsbqpc72","slide":6,"text":"PK id / FK case_id","textPreview":"PK id / FK case_id","textChars":18,"textLines":1,"bbox":[630.56,515.42,179.01,19.41]}
+{"kind":"textbox","id":"sh/wr2pw7qh","slide":6,"text":"FK recipient_id","textPreview":"FK recipient_id","textChars":15,"textLines":1,"bbox":[630.56,533.98,151.84,19.41]}
+{"kind":"textbox","id":"sh/vqt8n2pw","slide":6,"text":"read_at  DATETIME(6)","textPreview":"read_at  DATETIME(6)","textChars":20,"textLines":1,"bbox":[630.56,552.54,197.13,19.41]}
+{"kind":"shape","id":"sh/apk7ux8b","slide":6,"bbox":[824.06,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/dwr6d87i","slide":6,"bbox":[824.06,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/cvipk3qx","slide":6,"text":"case_summaries","textPreview":"case_summaries","textChars":14,"textLines":1,"bbox":[845.48,489.54,142.79,19.41]}
+{"kind":"textbox","id":"sh/2pwvypkj","slide":6,"text":"PK id / FK/UQ case_id","textPreview":"PK id / FK/UQ case_id","textChars":21,"textLines":1,"bbox":[833.06,515.42,206.18,19.41]}
+{"kind":"textbox","id":"sh/3q5w7u14","slide":6,"text":"state  VARCHAR(16)","textPreview":"state  VARCHAR(16)","textChars":18,"textLines":1,"bbox":[833.06,533.98,179.01,19.41]}
+{"kind":"textbox","id":"sh/4red0f2p","slide":6,"text":"key_id  VARCHAR(32)","textPreview":"key_id  VARCHAR(32)","textChars":19,"textLines":1,"bbox":[833.06,552.54,188.07,19.41]}
+{"kind":"shape","id":"sh/psne9kja","slide":6,"bbox":[1026.56,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/qtwv2pkv","slide":6,"bbox":[1026.56,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/re5wbu1g","slide":6,"text":"case_document_indexes","textPreview":"case_document_indexes","textChars":21,"textLines":1,"bbox":[1020.42,490.05,197.91,18.56]}
+{"kind":"textbox","id":"sh/cfed4z21","slide":6,"text":"PK/FK case_id","textPreview":"PK/FK case_id","textChars":13,"textLines":1,"bbox":[1035.56,515.42,133.73,19.41]}
+{"kind":"textbox","id":"sh/dgned4j6","slide":6,"text":"state  VARCHAR(16)","textPreview":"state  VARCHAR(16)","textChars":18,"textLines":1,"bbox":[1035.56,533.98,179.01,19.41]}
+{"kind":"textbox","id":"sh/6xsvq5kr","slide":6,"text":"key_id  VARCHAR(32)","textPreview":"key_id  VARCHAR(32)","textChars":19,"textLines":1,"bbox":[1035.56,552.54,188.07,19.41]}
+{"kind":"shape","id":"sh/7ylcza1w","slide":6,"bbox":[1229.06,483.75,185.62,101.81]}
+{"kind":"shape","id":"sh/b2hsr6ho","slide":6,"bbox":[1229.06,483.75,185.62,24.19]}
+{"kind":"textbox","id":"sh/a18by10j","slide":6,"text":"lawyer_reviews","textPreview":"lawyer_reviews","textChars":14,"textLines":1,"bbox":[1250.48,489.54,142.79,19.41]}
+{"kind":"textbox","id":"sh/x4zatwzu","slide":6,"text":"PK id / FK/UQ case_id","textPreview":"PK id / FK/UQ case_id","textChars":21,"textLines":1,"bbox":[1238.06,515.42,206.18,19.41]}
+{"kind":"textbox","id":"sh/w3qt0bi9","slide":6,"text":"FK client_id / lawyer_id","textPreview":"FK client_id / lawyer_id","textChars":24,"textLines":1,"bbox":[1238.06,533.98,233.35,19.41]}
+{"kind":"textbox","id":"sh/nyhsnm1s","slide":6,"text":"rating  INT","textPreview":"rating  INT","textChars":11,"textLines":1,"bbox":[1238.06,552.54,115.62,19.41]}
+{"kind":"textbox","id":"sh/mxoruh07","slide":6,"text":"Additional FKs: clients to documents; users to case_history and notifications; clients and lawyers to lawyer_reviews.","textPreview":"Additional FKs: clients to documents; users to case_history and notifications; clients and lawyers to lawyer_reviews.","textChars":117,"textLines":1,"bbox":[45,600.47,1167.72,21.09]}
+{"kind":"textbox","id":"sh/90zapwzy","slide":6,"text":"Profile FKs check (user_id, account_role). The review-to-case FK checks (case_id, client_id, lawyer_id) together.","textPreview":"Profile FKs check (user_id, account_role). The review-to-case FK checks (case_id, client_id, lawyer_id) together.","textChars":113,"textLines":1,"bbox":[45,622.97,1128.34,21.09]}
+{"kind":"textbox","id":"sh/ozqtwrid","slide":6,"text":"Support tables without declared foreign keys","textPreview":"Support tables without declared foreign keys","textChars":44,"textLines":1,"bbox":[45,651.82,501.1,23.62]}
+{"kind":"shape","id":"sh/7u1szqhw","slide":6,"bbox":[45,680.62,303.75,74.25]}
+{"kind":"shape","id":"sh/6tsb6l0b","slide":6,"bbox":[45,680.62,303.75,24.19]}
+{"kind":"textbox","id":"sh/4zmp0nyt","slide":6,"text":"admin_activity","textPreview":"admin_activity","textChars":14,"textLines":1,"bbox":[114.46,684.39,164.84,22.78]}
+{"kind":"textbox","id":"sh/p0vqtsze","slide":6,"text":"PK id / actor_id / target_id","textPreview":"PK id / actor_id / target_id","textChars":28,"textLines":1,"bbox":[54,712.29,269.58,19.41]}
+{"kind":"textbox","id":"sh/2dk7ydg3","slide":6,"text":"action  VARCHAR(40)","textPreview":"action  VARCHAR(40)","textChars":19,"textLines":1,"bbox":[54,730.86,188.07,19.41]}
+{"kind":"shape","id":"sh/3et8rih8","slide":6,"bbox":[393.75,680.62,303.75,74.25]}
+{"kind":"shape","id":"sh/c3mp4ny5","slide":6,"bbox":[393.75,680.62,303.75,24.19]}
+{"kind":"textbox","id":"sh/d4vqxsfq","slide":6,"text":"admin_control","textPreview":"admin_control","textChars":13,"textLines":1,"bbox":[468.52,684.39,154.21,22.78]}
+{"kind":"textbox","id":"sh/q1472dgz","slide":6,"text":"PK id  INT","textPreview":"PK id  INT","textChars":10,"textLines":1,"bbox":[402.75,712.29,106.56,19.41]}
+{"kind":"textbox","id":"sh/r2d8vixk","slide":6,"text":"Single coordination row: id = 1","textPreview":"Single coordination row: id = 1","textChars":31,"textLines":1,"bbox":[402.75,730.86,296.74,19.41]}
+{"kind":"shape","id":"sh/076p87y1","slide":6,"bbox":[742.5,680.62,303.75,74.25]}
+{"kind":"shape","id":"sh/18fq1cfm","slide":6,"bbox":[742.5,680.62,303.75,24.19]}
+{"kind":"textbox","id":"sh/l4ny1ozq","slide":6,"text":"id_sequences","textPreview":"id_sequences","textChars":12,"textLines":1,"bbox":[822.59,684.39,143.58,22.78]}
+{"kind":"textbox","id":"sh/03uhs3y5","slide":6,"text":"PK prefix  VARCHAR(8)","textPreview":"PK prefix  VARCHAR(8)","textChars":21,"textLines":1,"bbox":[751.5,712.29,206.18,19.41]}
+{"kind":"textbox","id":"sh/z2lgzyhk","slide":6,"text":"next_value  BIGINT","textPreview":"next_value  BIGINT","textChars":18,"textLines":1,"bbox":[751.5,730.86,179.01,19.41]}
+{"kind":"shape","id":"sh/y1czqtgz","slide":6,"bbox":[1091.25,680.62,303.75,74.25]}
+{"kind":"shape","id":"sh/d03yxoze","slide":6,"bbox":[1091.25,680.62,303.75,24.19]}
+{"kind":"textbox","id":"sh/czuhojyt","slide":6,"text":"flyway_schema_history","textPreview":"flyway_schema_history","textChars":21,"textLines":1,"bbox":[1123.5,684.39,239.26,22.78]}
+{"kind":"textbox","id":"sh/bylgveho","slide":6,"text":"PK installed_rank  INT","textPreview":"PK installed_rank  INT","textChars":22,"textLines":1,"bbox":[1100.25,712.29,215.24,19.41]}
+{"kind":"textbox","id":"sh/qxczm9g3","slide":6,"text":"version  VARCHAR(50)","textPreview":"version  VARCHAR(50)","textChars":20,"textLines":1,"bbox":[1100.25,730.86,197.13,19.41]}
+{"kind":"textbox","id":"sh/xw7i98fy","slide":6,"text":"Entity IDs and their references: VARCHAR(12). UUID request keys remain VARCHAR(36). Selected columns only.","textPreview":"Entity IDs and their references: VARCHAR(12). UUID request keys remain VARCHAR(36). Selected columns only.","textChars":106,"textLines":1,"bbox":[45,769.16,1017.7,20.25]}
+{"kind":"textbox","id":"sh/wvyh0nyd","slide":6,"text":"1 = one; M = many. Maximum counts shown; child records may be absent. Clients and lawyers are M:N through legal_cases.","textPreview":"1 = one; M = many. Maximum counts shown; child records may be absent. Clients and lawyers are M:N through legal_cases.","textChars":118,"textLines":1,"bbox":[45,789.41,1131.1,20.25]}
+{"kind":"notes","id":"nt/8i3v6c","slide":6,"text":"ER diagram verified against the V12 schema: 16 tables, 17 foreign-key constraints. Maximum cardinalities are shown as 1 and M; parents may have no corresponding child records. Additional FKs are explicitly described on the table diagram. Selected attributes only. No invented case_assignment, payments or consultation_request tables."}
+{"kind":"slide","id":"sl/1589pv","slide":7,"title":"KEY FEATURES","textShapes":26}
+{"kind":"textbox","id":"sh/3yx8fu50","slide":7,"text":"KEY FEATURES","textPreview":"KEY FEATURES","textChars":12,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/4jqp8zml","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/pkzqh4nq","slide":7,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[75,170,55,45]}
+{"kind":"textbox","id":"sh/uto72p43","slide":7,"text":"Role-based workspaces","textPreview":"Role-based workspaces","textChars":21,"textLines":1,"bbox":[140,170,555,42]}
+{"kind":"textbox","id":"sh/fux8bu5o","slide":7,"text":"Separate client, lawyer and administrator access.","textPreview":"Separate client, lawyer and administrator access.","textChars":49,"textLines":1,"bbox":[140,215,555,64]}
+{"kind":"textbox","id":"sh/gv6p4zm9","slide":7,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[75,310,55,45]}
+{"kind":"textbox","id":"sh/hwfqdknu","slide":7,"text":"Lawyer discovery","textPreview":"Lawyer discovery","textChars":16,"textLines":1,"bbox":[140,310,555,42]}
+{"kind":"textbox","id":"sh/yp8re94n","slide":7,"text":"Search profiles by practice area and experience.","textPreview":"Search profiles by practice area and experience.","textChars":48,"textLines":1,"bbox":[140,355,555,64]}
+{"kind":"textbox","id":"sh/zq18ne58","slide":7,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[75,450,55,45]}
+{"kind":"textbox","id":"sh/va5kni98","slide":7,"text":"Case submission and decisions","textPreview":"Case submission and decisions","textChars":29,"textLines":1,"bbox":[140,450,555,42]}
+{"kind":"textbox","id":"sh/a9wjud8n","slide":7,"text":"Submit, review, accept or reject with a reason.","textPreview":"Submit, review, accept or reject with a reason.","textChars":47,"textLines":1,"bbox":[140,495,555,64]}
+{"kind":"textbox","id":"sh/xc72p8ry","slide":7,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[75,590,55,45]}
+{"kind":"textbox","id":"sh/wbe1wnqt","slide":7,"text":"Encrypted evidence","textPreview":"Encrypted evidence","textChars":18,"textLines":1,"bbox":[140,590,555,42]}
+{"kind":"textbox","id":"sh/jypkri94","slide":7,"text":"Upload and download protected case documents.","textPreview":"Upload and download protected case documents.","textChars":45,"textLines":1,"bbox":[140,635,555,64]}
+{"kind":"textbox","id":"sh/ixgjyd8j","slide":7,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[750,170,55,45]}
+{"kind":"textbox","id":"sh/5072ts7a","slide":7,"text":"AI case insights","textPreview":"AI case insights","textChars":16,"textLines":1,"bbox":[815,170,555,42]}
+{"kind":"textbox","id":"sh/kzy10nqp","slide":7,"text":"Organize key facts, people, dates and issues.","textPreview":"Organize key facts, people, dates and issues.","textChars":45,"textLines":1,"bbox":[815,215,555,64]}
+{"kind":"textbox","id":"sh/72pkv2pg","slide":7,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[750,310,55,45]}
+{"kind":"textbox","id":"sh/61g32x8v","slide":7,"text":"Document Q&A","textPreview":"Document Q&A","textChars":12,"textLines":1,"bbox":[815,310,555,42]}
+{"kind":"textbox","id":"sh/294valwf","slide":7,"text":"Ask questions and inspect retrieved excerpts.","textPreview":"Ask questions and inspect retrieved excerpts.","textChars":45,"textLines":1,"bbox":[815,355,555,64]}
+{"kind":"textbox","id":"sh/3adwjqxk","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[750,450,55,45]}
+{"kind":"textbox","id":"sh/obmdcve5","slide":7,"text":"Meetings and notifications","textPreview":"Meetings and notifications","textChars":26,"textLines":1,"bbox":[815,450,555,42]}
+{"kind":"textbox","id":"sh/pcvel0vq","slide":7,"text":"Coordinate appointments and receive case updates.","textPreview":"Coordinate appointments and receive case updates.","textChars":49,"textLines":1,"bbox":[815,495,555,64]}
+{"kind":"textbox","id":"sh/e5kv6lw3","slide":7,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[750,590,55,45]}
+{"kind":"textbox","id":"sh/f6twfqxo","slide":7,"text":"Verification and audit","textPreview":"Verification and audit","textChars":22,"textLines":1,"bbox":[815,590,555,42]}
+{"kind":"textbox","id":"sh/g72d8ve9","slide":7,"text":"Manage professional approval and admin actions.","textPreview":"Manage professional approval and admin actions.","textChars":47,"textLines":1,"bbox":[815,635,555,64]}
+{"kind":"notes","id":"nt/1589pv","slide":7,"text":"Implemented features described from project source. Frontend: HTML/CSS/JavaScript. Backend: Spring Boot. Database: MySQL. AI is optional and requires configured provider access."}
+{"kind":"slide","id":"sl/q0iho4","slide":8,"title":"HOW OUR PROJECT IS DIFFERENT","textShapes":14}
+{"kind":"textbox","id":"sh/vulwr69w","slide":8,"text":"HOW OUR PROJECT IS DIFFERENT","textPreview":"HOW OUR PROJECT IS DIFFERENT","textChars":28,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/gvud0bqh","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/hgnetgrm","slide":8,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[90,170,55,45]}
+{"kind":"textbox","id":"sh/6pcvu18z","slide":8,"text":"One connected case workspace","textPreview":"One connected case workspace","textChars":28,"textLines":1,"bbox":[155,170,1195,42]}
+{"kind":"textbox","id":"sh/7qlwn69k","slide":8,"text":"Connects participants, evidence, decisions and meetings.","textPreview":"Connects participants, evidence, decisions and meetings.","textChars":56,"textLines":1,"bbox":[155,215,1195,64]}
+{"kind":"textbox","id":"sh/8rudwbq5","slide":8,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[90,310,55,45]}
+{"kind":"textbox","id":"sh/ts3epgrq","slide":8,"text":"AI assistance with source context","textPreview":"AI assistance with source context","textChars":33,"textLines":1,"bbox":[155,310,1195,42]}
+{"kind":"textbox","id":"sh/ylsvqh83","slide":8,"text":"Summaries and retrieved excerpts support initial review.","textPreview":"Summaries and retrieved excerpts support initial review.","textChars":56,"textLines":1,"bbox":[155,355,1195,64]}
+{"kind":"textbox","id":"sh/jm1wjm9o","slide":8,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[90,450,55,45]}
+{"kind":"textbox","id":"sh/ru1o32p8","slide":8,"text":"The lawyer makes the decision","textPreview":"The lawyer makes the decision","textChars":29,"textLines":1,"bbox":[155,450,1195,42]}
+{"kind":"textbox","id":"sh/qts7ax83","slide":8,"text":"Acceptance and rejection remain human choices.","textPreview":"Acceptance and rejection remain human choices.","textChars":46,"textLines":1,"bbox":[155,495,1195,64]}
+{"kind":"textbox","id":"sh/dgj65c7e","slide":8,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[90,590,55,45]}
+{"kind":"textbox","id":"sh/svapc7qt","slide":8,"text":"Privacy within the workflow","textPreview":"Privacy within the workflow","textChars":27,"textLines":1,"bbox":[155,590,1195,42]}
+{"kind":"textbox","id":"sh/fi1o7mpk","slide":8,"text":"Role and ownership checks protect case access.","textPreview":"Role and ownership checks protect case access.","textChars":46,"textLines":1,"bbox":[155,635,1195,64]}
+{"kind":"notes","id":"nt/q0iho4","slide":8,"text":"Comparison is against a basic file-sharing workflow, not a researched claim that every competing legal product lacks these capabilities. No measured time-saving percentage is claimed."}
+{"kind":"slide","id":"sl/t4t7jy","slide":9,"title":"AI-ASSISTED CASE REVIEW","textShapes":16}
+{"kind":"textbox","id":"sh/650nelgz","slide":9,"text":"AI-ASSISTED CASE REVIEW","textPreview":"AI-ASSISTED CASE REVIEW","textChars":23,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/tsrmp0za","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/sri5gvyp","slide":9,"text":"From case information to a lawyer’s informed decision","textPreview":"From case information to a lawyer’s informed decision","textChars":53,"textLines":1,"bbox":[73,122,1300,40]}
+{"kind":"shape","id":"sh/fu94rqhg","slide":9,"bbox":[75,225,395,170]}
+{"kind":"textbox","id":"sh/ut0nilgv","slide":9,"text":"1. Case inputs","textPreview":"1. Case inputs","textChars":14,"textLines":1,"bbox":[97,250,355,40]}
+{"kind":"textbox","id":"sh/hwbmt0zm","slide":9,"text":"Client narrative and\nsupported document text","textPreview":"Client narrative and | supported document text","textChars":44,"textLines":2,"bbox":[97,305,355,72]}
+{"kind":"shape","id":"sh/gvi5kvy1","slide":9,"bbox":[480,290,40,35]}
+{"kind":"shape","id":"sh/vyp4f6hc","slide":9,"bbox":[530,225,395,170]}
+{"kind":"textbox","id":"sh/axg3m10r","slide":9,"text":"2. AI case insights","textPreview":"2. AI case insights","textChars":19,"textLines":1,"bbox":[552,250,355,40]}
+{"kind":"textbox","id":"sh/4bmpkjup","slide":9,"text":"Key facts, parties, dates\nand issues to review","textPreview":"Key facts, parties, dates | and issues to review","textChars":46,"textLines":2,"bbox":[552,305,355,72]}
+{"kind":"shape","id":"sh/5cv6tova","slide":9,"bbox":[935,290,40,35]}
+{"kind":"shape","id":"sh/i94nitcz","slide":9,"bbox":[985,225,395,170]}
+{"kind":"textbox","id":"sh/3adoredk","slide":9,"text":"3. Lawyer review","textPreview":"3. Lawyer review","textChars":16,"textLines":1,"bbox":[1007,250,355,40]}
+{"kind":"textbox","id":"sh/sf6po3u1","slide":9,"text":"Check original evidence;\naccept or reject","textPreview":"Check original evidence; | accept or reject","textChars":41,"textLines":2,"bbox":[1007,305,355,72]}
+{"kind":"shape","id":"sh/dgf6x8vm","slide":9,"bbox":[75,485,395,170]}
+{"kind":"textbox","id":"sh/qd47mtcv","slide":9,"text":"4. Document indexing","textPreview":"4. Document indexing","textChars":20,"textLines":1,"bbox":[97,510,355,40]}
+{"kind":"textbox","id":"sh/redovydg","slide":9,"text":"Prepare the encrypted\nretrieval index","textPreview":"Prepare the encrypted | retrieval index","textChars":37,"textLines":2,"bbox":[97,565,355,72]}
+{"kind":"shape","id":"sh/8j25czux","slide":9,"bbox":[480,550,40,35]}
+{"kind":"shape","id":"sh/9kb6l4v2","slide":9,"bbox":[530,485,395,170]}
+{"kind":"textbox","id":"sh/9g3mp0n6","slide":9,"text":"5. RAG questions","textPreview":"5. RAG questions","textChars":16,"textLines":1,"bbox":[552,510,355,40]}
+{"kind":"textbox","id":"sh/ofulgv6l","slide":9,"text":"Retrieve relevant passages\nfor a case question","textPreview":"Retrieve relevant passages | for a case question","textChars":46,"textLines":2,"bbox":[552,565,355,72]}
+{"kind":"shape","id":"sh/nel4nq50","slide":9,"bbox":[935,550,40,35]}
+{"kind":"shape","id":"sh/mdc3elof","slide":9,"bbox":[985,485,395,170]}
+{"kind":"textbox","id":"sh/x4nmt0n2","slide":9,"text":"6. Source checking","textPreview":"6. Source checking","textChars":18,"textLines":1,"bbox":[1007,510,355,40]}
+{"kind":"textbox","id":"sh/w3ulkf6h","slide":9,"text":"Read the answer alongside\nits source excerpts","textPreview":"Read the answer alongside | its source excerpts","textChars":45,"textLines":2,"bbox":[1007,565,355,72]}
+{"kind":"textbox","id":"sh/b2l4ra5w","slide":9,"text":"AI supports review. It does not decide guilt, guarantee correctness or accept a case.","textPreview":"AI supports review. It does not decide guilt, guarantee correctness or accept a case.","textChars":85,"textLines":1,"bbox":[75,721,1300,42]}
+{"kind":"notes","id":"nt/t4t7jy","slide":9,"text":"Adapted to the user’s project from the friend’s analyzer-engine reference. Summary generation and document Q&A are different features. Q&A retrieves source passages; saved case insights have their own encrypted state. Human review remains required."}
+{"kind":"slide","id":"sl/o2gaqd","slide":10,"title":"DATABASE CREATION","textShapes":10}
+{"kind":"textbox","id":"sh/210bidwn","slide":10,"text":"DATABASE CREATION","textPreview":"DATABASE CREATION","textChars":17,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/p4ratsvy","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/o3itkned","slide":10,"text":"MySQL 8 • Schema managed through Flyway migrations","textPreview":"MySQL 8 • Schema managed through Flyway migrations","textChars":50,"textLines":1,"bbox":[73,122,1300,40]}
+{"kind":"shape","id":"sh/bq9sv2d4","slide":10,"bbox":[75,275,865,180]}
+{"kind":"textbox","id":"sh/q50bmxwj","slide":10,"text":"CREATE DATABASE secure_lawyer_cloud\n  CHARACTER SET utf8mb4\n  COLLATE utf8mb4_0900_ai_ci;","textPreview":"CREATE DATABASE secure_lawyer_cloud |   CHARACTER SET utf8mb4 |   COLLATE utf8mb4_0900_ai_ci;","textChars":89,"textLines":3,"bbox":[100,309,825,130]}
+{"kind":"textbox","id":"sh/dsbaxsva","slide":10,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1080,220,200,100]}
+{"kind":"textbox","id":"sh/critonep","slide":10,"text":"database tables","textPreview":"database tables","textChars":15,"textLines":1,"bbox":[1010,326,320,44]}
+{"kind":"textbox","id":"sh/zutsz2d0","slide":10,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1080,428,200,100]}
+{"kind":"textbox","id":"sh/ytkbqxwv","slide":10,"text":"foreign-key constraints","textPreview":"foreign-key constraints","textChars":23,"textLines":1,"bbox":[985,535,385,44]}
+{"kind":"textbox","id":"sh/sj6hori9","slide":10,"text":"Start: .\\backend\\start.ps1","textPreview":"Start: .\\backend\\start.ps1","textChars":26,"textLines":1,"bbox":[75,640,1200,45]}
+{"kind":"textbox","id":"sh/dkfyhwzu","slide":10,"text":"Slide inserts use fictional records. Full DDL and sample setup are included in the companion SQL file.","textPreview":"Slide inserts use fictional records. Full DDL and sample setup are included in the companion SQL file.","textChars":102,"textLines":1,"bbox":[75,709,1280,62]}
+{"kind":"notes","id":"nt/o2gaqd","slide":10,"text":"Real schema contains 16 tables and 17 foreign-key constraints. Flyway owns versioned schema migration. Example INSERTs in this deck use fictional data and the separately supplied SQL file, with @now and a test-only @demo_hash. No production data was exported."}
+{"kind":"slide","id":"sl/5p30us","slide":11,"title":"USERS TABLE","textShapes":25}
+{"kind":"textbox","id":"sh/k3i1kve5","slide":11,"text":"USERS TABLE","textPreview":"USERS TABLE","textChars":11,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/z290bqdk","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/y10jilwz","slide":11,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/98b2hkvm","slide":11,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/8721ofeh","slide":11,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/76t0fadw","slide":11,"text":"CREATE TABLE users (","textPreview":"CREATE TABLE users (","textChars":20,"textLines":1,"bbox":[89,223,590,26.25]}
+{"kind":"textbox","id":"sh/m5kjm5wb","slide":11,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,246.94,590,26.25]}
+{"kind":"textbox","id":"sh/pc7i5gfi","slide":11,"text":"  full_name VARCHAR(120) NOT NULL,","textPreview":"full_name VARCHAR(120) NOT NULL,","textChars":34,"textLines":1,"bbox":[89,270.88,590,26.25]}
+{"kind":"textbox","id":"sh/oby1cbex","slide":11,"text":"  email VARCHAR(254) NOT NULL,","textPreview":"email VARCHAR(254) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,294.82,590,26.25]}
+{"kind":"textbox","id":"sh/ml8ne1oj","slide":11,"text":"  phone BIGINT NOT NULL,","textPreview":"phone BIGINT NOT NULL,","textChars":24,"textLines":1,"bbox":[89,318.76,590,26.25]}
+{"kind":"textbox","id":"sh/7mh4n654","slide":11,"text":"  password_hash VARCHAR(60) NOT NULL,","textPreview":"password_hash VARCHAR(60) NOT NULL,","textChars":37,"textLines":1,"bbox":[89,342.7,590,26.25]}
+{"kind":"textbox","id":"sh/8nq5gb6p","slide":11,"text":"  role ENUM('CLIENT','LAWYER','ADMIN') NOT NULL,","textPreview":"role ENUM('CLIENT','LAWYER','ADMIN') NOT NULL,","textChars":48,"textLines":1,"bbox":[89,366.64,590,26.25]}
+{"kind":"textbox","id":"sh/9ozmpgna","slide":11,"text":"  active TINYINT(1) NOT NULL DEFAULT '1',","textPreview":"active TINYINT(1) NOT NULL DEFAULT '1',","textChars":41,"textLines":1,"bbox":[89,390.58,590,26.25]}
+{"kind":"textbox","id":"sh/up8nilov","slide":11,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,414.52,590,26.25]}
+{"kind":"textbox","id":"sh/vqh4rq5g","slide":11,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,438.46,590,26.25]}
+{"kind":"shape","id":"sh/wrq5kv6l","slide":11,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/hsj6tgn6","slide":11,"text":"INSERT INTO users SET","textPreview":"INSERT INTO users SET","textChars":21,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/itsnmlor","slide":11,"text":"  id = 'UI_001',","textPreview":"id = 'UI_001',","textChars":16,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/je1ovq5c","slide":11,"text":"  full_name = 'Tejas Demo',","textPreview":"full_name = 'Tejas Demo',","textChars":27,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/fi14jqlk","slide":11,"text":"  email = 'tejas@example.test',","textPreview":"email = 'tejas@example.test',","textChars":31,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/ehs3alkz","slide":11,"text":"  phone = 9876543210,","textPreview":"phone = 9876543210,","textChars":21,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/1k3ml03a","slide":11,"text":"  password_hash = @demo_hash,","textPreview":"password_hash = @demo_hash,","textChars":29,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/0julcv25","slide":11,"text":"  role = 'CLIENT',","textPreview":"role = 'CLIENT',","textChars":18,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ru14fql8","slide":11,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/6ts36lkn","slide":11,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/dgjmh03e","slide":11,"text":"One shared identity supports every account role.","textPreview":"One shared identity supports every account role.","textChars":48,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/sval8v2t","slide":11,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/5p30us","slide":11,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/dzjuy0","slide":12,"title":"CLIENTS TABLE","textShapes":23}
+{"kind":"textbox","id":"sh/0bud0n6l","slide":12,"text":"CLIENTS TABLE","textPreview":"CLIENTS TABLE","textChars":13,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/zalw7i5g","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/y9cvyxov","slide":12,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/90nedcni","slide":12,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/8zex476x","slide":12,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/ne5wb25c","slide":12,"text":"CREATE TABLE clients (","textPreview":"CREATE TABLE clients (","textChars":22,"textLines":1,"bbox":[89,223,590,25]}
+{"kind":"textbox","id":"sh/mdcf2xor","slide":12,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,245.8,590,25]}
+{"kind":"textbox","id":"sh/h4nehcne","slide":12,"text":"  user_id VARCHAR(12) NOT NULL,","textPreview":"user_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,268.6,590,25]}
+{"kind":"textbox","id":"sh/w3ex876t","slide":12,"text":"  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT","textPreview":"account_role ENUM('CLIENT','LAWYER','ADMIN') NOT","textChars":50,"textLines":1,"bbox":[89,291.4,590,25]}
+{"kind":"textbox","id":"sh/el87mtor","slide":12,"text":"   NULL DEFAULT 'CLIENT',","textPreview":"NULL DEFAULT 'CLIENT',","textChars":25,"textLines":1,"bbox":[89,314.2,590,25]}
+{"kind":"textbox","id":"sh/zm1ofy5c","slide":12,"text":"  address VARCHAR(500) DEFAULT NULL,","textPreview":"address VARCHAR(500) DEFAULT NULL,","textChars":36,"textLines":1,"bbox":[89,337,590,25]}
+{"kind":"textbox","id":"sh/0napo36x","slide":12,"text":"  city VARCHAR(100) DEFAULT NULL,","textPreview":"city VARCHAR(100) DEFAULT NULL,","textChars":33,"textLines":1,"bbox":[89,359.8,590,25]}
+{"kind":"textbox","id":"sh/1oj6h8ni","slide":12,"text":"  state VARCHAR(100) DEFAULT NULL,","textPreview":"state VARCHAR(100) DEFAULT NULL,","textChars":34,"textLines":1,"bbox":[89,382.6,590,25]}
+{"kind":"textbox","id":"sh/mps7qdo3","slide":12,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,405.4,590,25]}
+{"kind":"textbox","id":"sh/nq1oji5o","slide":12,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,428.2,590,25]}
+{"kind":"shape","id":"sh/8rapsnm9","slide":12,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/9cjqlsne","slide":12,"text":"INSERT INTO clients SET","textPreview":"INSERT INTO clients SET","textChars":23,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/2tone9oz","slide":12,"text":"  id = 'CI_101',","textPreview":"id = 'CI_101',","textChars":16,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/3uho7e54","slide":12,"text":"  user_id = 'UI_001',","textPreview":"user_id = 'UI_001',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/7yd4falw","slide":12,"text":"  city = 'Pune',","textPreview":"city = 'Pune',","textChars":16,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/6x43mp4b","slide":12,"text":"  state = 'Maharashtra',","textPreview":"state = 'Maharashtra',","textChars":24,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/t0vmhk32","slide":12,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/szmlofmh","slide":12,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/jut4bal0","slide":12,"text":"UNIQUE(user_id) allows one client profile per matching user.","textPreview":"UNIQUE(user_id) allows one client profile per matching user.","textChars":60,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/itk3i54f","slide":12,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/dzjuy0","slide":12,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/2fzkmv","slide":13,"title":"LAWYERS TABLE","textShapes":29}
+{"kind":"textbox","id":"sh/ad8ne9cz","slide":13,"text":"LAWYERS TABLE","textPreview":"LAWYERS TABLE","textChars":13,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/x0j6povq","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/cza5gju5","slide":13,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/z21orydw","slide":13,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/y1snitcb","slide":13,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/l4j6t8bm","slide":13,"text":"CREATE TABLE lawyers (","textPreview":"CREATE TABLE lawyers (","textChars":22,"textLines":1,"bbox":[89,223,590,23.75]}
+{"kind":"textbox","id":"sh/k3a5k3u1","slide":13,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,244.66,590,23.75]}
+{"kind":"textbox","id":"sh/76lovyts","slide":13,"text":"  user_id VARCHAR(12) NOT NULL,","textPreview":"user_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,266.32,590,23.75]}
+{"kind":"textbox","id":"sh/m5cnmtc7","slide":13,"text":"  bar_registration_number VARCHAR(100) NOT NULL,","textPreview":"bar_registration_number VARCHAR(100) NOT NULL,","textChars":48,"textLines":1,"bbox":[89,287.98,590,23.75]}
+{"kind":"textbox","id":"sh/8jaxwr2x","slide":13,"text":"  specialization VARCHAR(100) NOT NULL,","textPreview":"specialization VARCHAR(100) NOT NULL,","textChars":39,"textLines":1,"bbox":[89,309.64,590,23.75]}
+{"kind":"textbox","id":"sh/94jepw3i","slide":13,"text":"  years_of_experience INT NOT NULL DEFAULT '0',","textPreview":"years_of_experience INT NOT NULL DEFAULT '0',","textChars":47,"textLines":1,"bbox":[89,331.3,590,23.75]}
+{"kind":"textbox","id":"sh/mhsfuhkr","slide":13,"text":"  verification_status","textPreview":"verification_status","textChars":21,"textLines":1,"bbox":[89,352.96,590,23.75]}
+{"kind":"textbox","id":"sh/7i1wnmlc","slide":13,"text":"   ENUM('PENDING_VERIFICATION','VERIFIED','REJECTED')","textPreview":"ENUM('PENDING_VERIFICATION','VERIFIED','REJECTED')","textChars":53,"textLines":1,"bbox":[89,374.62,590,23.75]}
+{"kind":"textbox","id":"sh/w7ax0r29","slide":13,"text":"   NOT NULL DEFAULT 'PENDING_VERIFICATION',","textPreview":"NOT NULL DEFAULT 'PENDING_VERIFICATION',","textChars":43,"textLines":1,"bbox":[89,396.28,590,23.75]}
+{"kind":"textbox","id":"sh/h83etw3e","slide":13,"text":"  available TINYINT(1) NOT NULL DEFAULT '0',","textPreview":"available TINYINT(1) NOT NULL DEFAULT '0',","textChars":44,"textLines":1,"bbox":[89,417.94,590,23.75]}
+{"kind":"textbox","id":"sh/u5sfyhk3","slide":13,"text":"  consultation_fee DECIMAL(10,2) DEFAULT NULL,","textPreview":"consultation_fee DECIMAL(10,2) DEFAULT NULL,","textChars":46,"textLines":1,"bbox":[89,439.6,590,23.75]}
+{"kind":"textbox","id":"sh/v61wrmlo","slide":13,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,461.26,590,23.75]}
+{"kind":"textbox","id":"sh/4bux4b25","slide":13,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,482.92,590,23.75]}
+{"kind":"shape","id":"sh/5c3exg3q","slide":13,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/dszehwvu","slide":13,"text":"INSERT INTO lawyers SET","textPreview":"INSERT INTO lawyers SET","textChars":23,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/srqx8ru9","slide":13,"text":"  id = 'LI_01',","textPreview":"id = 'LI_01',","textChars":15,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/rqhwf6do","slide":13,"text":"  user_id = 'UI_002',","textPreview":"user_id = 'UI_002',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/qp8v61c3","slide":13,"text":"  bar_registration_number = 'DEMO/BAR/001',","textPreview":"bar_registration_number = 'DEMO/BAR/001',","textChars":43,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/1wjelgvq","slide":13,"text":"  specialization = 'Civil Law',","textPreview":"specialization = 'Civil Law',","textChars":31,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/0vaxcbul","slide":13,"text":"  years_of_experience = 5,","textPreview":"years_of_experience = 5,","textChars":26,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/fuhwj6d0","slide":13,"text":"  verification_status = 'VERIFIED',","textPreview":"verification_status = 'VERIFIED',","textChars":35,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/et8fa1cf","slide":13,"text":"  available = 1,","textPreview":"available = 1,","textChars":16,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/h0fe9cvm","slide":13,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/gz6d07u1","slide":13,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,458.98,590,28.75]}
+{"kind":"textbox","id":"sh/mtk3uton","slide":13,"text":"Experience, specialization and approval support lawyer discovery.","textPreview":"Experience, specialization and approval support lawyer discovery.","textChars":65,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/7utknyp8","slide":13,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/2fzkmv","slide":13,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/c8ttrz","slide":14,"title":"ADMINS TABLE","textShapes":18}
+{"kind":"textbox","id":"sh/7yxwry58","slide":14,"text":"ADMINS TABLE","textPreview":"ADMINS TABLE","textChars":12,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/8j6x036t","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/tkfet8ny","slide":14,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/yt4vutob","slide":14,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/judwny5w","slide":14,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/kvmdwj6h","slide":14,"text":"CREATE TABLE admins (","textPreview":"CREATE TABLE admins (","textChars":21,"textLines":1,"bbox":[89,223,590,25]}
+{"kind":"textbox","id":"sh/lwfepon2","slide":14,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,245.8,590,25]}
+{"kind":"textbox","id":"sh/ip8f6dov","slide":14,"text":"  user_id VARCHAR(12) NOT NULL,","textPreview":"user_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,268.6,590,25]}
+{"kind":"textbox","id":"sh/3qhwzi5g","slide":14,"text":"  account_role ENUM('CLIENT','LAWYER','ADMIN') NOT","textPreview":"account_role ENUM('CLIENT','LAWYER','ADMIN') NOT","textChars":50,"textLines":1,"bbox":[89,291.4,590,25]}
+{"kind":"textbox","id":"sh/jm1cnql8","slide":14,"text":"   NULL DEFAULT 'ADMIN',","textPreview":"NULL DEFAULT 'ADMIN',","textChars":24,"textLines":1,"bbox":[89,314.2,590,25]}
+{"kind":"textbox","id":"sh/ylsbul4n","slide":14,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,337,590,25]}
+{"kind":"textbox","id":"sh/lojup03y","slide":14,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,359.8,590,25]}
+{"kind":"shape","id":"sh/knatwvmd","slide":14,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/7q1cral4","slide":14,"text":"INSERT INTO admins SET","textPreview":"INSERT INTO admins SET","textChars":22,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/6psby54j","slide":14,"text":"  id = 'AI_01',","textPreview":"id = 'AI_01',","textChars":15,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/ts3ut03a","slide":14,"text":"  user_id = 'UI_003',","textPreview":"user_id = 'UI_003',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/8rut0vmp","slide":14,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/velcval0","slide":14,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/udcb254v","slide":14,"text":"The role link requires an ADMIN user account.","textPreview":"The role link requires an ADMIN user account.","textChars":45,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/q9wfu9o3","slide":14,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/c8ttrz","slide":14,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/6d133p","slide":15,"title":"LEGAL_CASES TABLE","textShapes":29}
+{"kind":"textbox","id":"sh/tcj6l8re","slide":15,"text":"LEGAL_CASES TABLE","textPreview":"LEGAL_CASES TABLE","textChars":17,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/69s7ad8n","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/ra1oji98","slide":15,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/gfapgnq5","slide":15,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/1g36psra","slide":15,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/eds7ed8z","slide":15,"text":"CREATE TABLE legal_cases (","textPreview":"CREATE TABLE legal_cases (","textChars":26,"textLines":1,"bbox":[89,223,590,25]}
+{"kind":"textbox","id":"sh/fe1oni9k","slide":15,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,245.8,590,25]}
+{"kind":"textbox","id":"sh/o3upk7q1","slide":15,"text":"  client_id VARCHAR(12) NOT NULL,","textPreview":"client_id VARCHAR(12) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,268.6,590,25]}
+{"kind":"textbox","id":"sh/p436tcrm","slide":15,"text":"  lawyer_id VARCHAR(12) NOT NULL,","textPreview":"lawyer_id VARCHAR(12) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,291.4,590,25]}
+{"kind":"textbox","id":"sh/l8vutsby","slide":15,"text":"  submission_key VARCHAR(36) NOT NULL,","textPreview":"submission_key VARCHAR(36) NOT NULL,","textChars":38,"textLines":1,"bbox":[89,314.2,590,25]}
+{"kind":"textbox","id":"sh/k7mtknud","slide":15,"text":"  title VARCHAR(200) NOT NULL,","textPreview":"title VARCHAR(200) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,337,590,25]}
+{"kind":"textbox","id":"sh/z6dcrits","slide":15,"text":"  description TEXT NOT NULL,","textPreview":"description TEXT NOT NULL,","textChars":28,"textLines":1,"bbox":[89,359.8,590,25]}
+{"kind":"textbox","id":"sh/y54bidc7","slide":15,"text":"  status VARCHAR(30) NOT NULL DEFAULT 'SUBMITTED',","textPreview":"status VARCHAR(30) NOT NULL DEFAULT 'SUBMITTED',","textChars":50,"textLines":1,"bbox":[89,382.6,590,25]}
+{"kind":"textbox","id":"sh/9cfuxcbu","slide":15,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,405.4,590,25]}
+{"kind":"textbox","id":"sh/8b6do7up","slide":15,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,428.2,590,25]}
+{"kind":"shape","id":"sh/7axcv2t4","slide":15,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/m94vmxcj","slide":15,"text":"INSERT INTO legal_cases SET","textPreview":"INSERT INTO legal_cases SET","textChars":27,"textLines":1,"bbox":[769,223,590,25]}
+{"kind":"textbox","id":"sh/pgbul8bq","slide":15,"text":"  id = 'CA_001',","textPreview":"id = 'CA_001',","textChars":16,"textLines":1,"bbox":[769,245.8,590,25]}
+{"kind":"textbox","id":"sh/of2tc3u5","slide":15,"text":"  client_id = 'CI_101',","textPreview":"client_id = 'CI_101',","textChars":23,"textLines":1,"bbox":[769,268.6,590,25]}
+{"kind":"textbox","id":"sh/gj6ds321","slide":15,"text":"  lawyer_id = 'LI_01',","textPreview":"lawyer_id = 'LI_01',","textChars":22,"textLines":1,"bbox":[769,291.4,590,25]}
+{"kind":"textbox","id":"sh/1kfu18jm","slide":15,"text":"  submission_key =","textPreview":"submission_key =","textChars":18,"textLines":1,"bbox":[769,314.2,590,25]}
+{"kind":"textbox","id":"sh/exobqdkv","slide":15,"text":"   '550e8400-e29b-41d4-a716-446655440000',","textPreview":"'550e8400-e29b-41d4-a716-446655440000',","textChars":42,"textLines":1,"bbox":[769,337,590,25]}
+{"kind":"textbox","id":"sh/fyxczi1g","slide":15,"text":"  title = 'Marker dispute - demo',","textPreview":"title = 'Marker dispute - demo',","textChars":34,"textLines":1,"bbox":[769,359.8,590,25]}
+{"kind":"textbox","id":"sh/on6dwn2d","slide":15,"text":"  category = 'General',","textPreview":"category = 'General',","textChars":23,"textLines":1,"bbox":[769,382.6,590,25]}
+{"kind":"textbox","id":"sh/pozu5sji","slide":15,"text":"  description = 'Fictional classroom complaint.',","textPreview":"description = 'Fictional classroom complaint.',","textChars":49,"textLines":1,"bbox":[769,405.4,590,25]}
+{"kind":"textbox","id":"sh/2lovudk7","slide":15,"text":"  location = 'Pune classroom',","textPreview":"location = 'Pune classroom',","textChars":30,"textLines":1,"bbox":[769,428.2,590,25]}
+{"kind":"textbox","id":"sh/3mxc3i1s","slide":15,"text":"  status = 'ACCEPTED',","textPreview":"status = 'ACCEPTED',","textChars":22,"textLines":1,"bbox":[769,451,590,25]}
+{"kind":"textbox","id":"sh/crqd0n29","slide":15,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,473.8,590,25]}
+{"kind":"textbox","id":"sh/dszu9sju","slide":15,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,496.6,590,25]}
+{"kind":"textbox","id":"sh/nm1gzmlw","slide":15,"text":"Each case links one client with one lawyer.","textPreview":"Each case links one client with one lawyer.","textChars":43,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/mlsf614b","slide":15,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/6d133p","slide":15,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/4xckg8","slide":16,"title":"DOCUMENTS TABLE","textShapes":30}
+{"kind":"textbox","id":"sh/p07al0zy","slide":16,"text":"DOCUMENTS TABLE","textPreview":"DOCUMENTS TABLE","textChars":15,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/2xwrq507","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/3yp8ja1s","slide":16,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/c3y9wfi9","slide":16,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/do7apkzu","slide":16,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/q1gru503","slide":16,"text":"CREATE TABLE documents (","textPreview":"CREATE TABLE documents (","textChars":24,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/b2psnaho","slide":16,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/0ri90zil","slide":16,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/lsratkzq","slide":16,"text":"  uploaded_by VARCHAR(12) NOT NULL,","textPreview":"uploaded_by VARCHAR(12) NOT NULL,","textChars":35,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/xwzepwf6","slide":16,"text":"  original_file_name VARCHAR(180) NOT NULL,","textPreview":"original_file_name VARCHAR(180) NOT NULL,","textChars":43,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/wvqdwryl","slide":16,"text":"  storage_name VARCHAR(40) NOT NULL,","textPreview":"storage_name VARCHAR(40) NOT NULL,","textChars":36,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/vahwnmxg","slide":16,"text":"  file_size BIGINT NOT NULL,","textPreview":"file_size BIGINT NOT NULL,","textChars":28,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/a9ovuhgv","slide":16,"text":"  nonce VARBINARY(12) NOT NULL,","textPreview":"nonce VARBINARY(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/50zetwfi","slide":16,"text":"  key_id VARCHAR(32) NOT NULL,","textPreview":"key_id VARCHAR(32) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/kzqd0ryx","slide":16,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,458.98,590,28.75]}
+{"kind":"textbox","id":"sh/jyhwrmxc","slide":16,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,485.2,590,28.75]}
+{"kind":"shape","id":"sh/ix8vyhgr","slide":16,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/l4fehcfy","slide":16,"text":"INSERT INTO documents SET","textPreview":"INSERT INTO documents SET","textChars":25,"textLines":1,"bbox":[769,223,590,27.5]}
+{"kind":"textbox","id":"sh/036do7yt","slide":16,"text":"  id = 'DI_001',","textPreview":"id = 'DI_001',","textChars":16,"textLines":1,"bbox":[769,248.08,590,27.5]}
+{"kind":"textbox","id":"sh/cza5kral","slide":16,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,273.16,590,27.5]}
+{"kind":"textbox","id":"sh/d0jmtwr6","slide":16,"text":"  uploaded_by = 'CI_101',","textPreview":"uploaded_by = 'CI_101',","textChars":25,"textLines":1,"bbox":[769,298.24,590,27.5]}
+{"kind":"textbox","id":"sh/qxsni1sv","slide":16,"text":"  original_file_name = 'statement.pdf',","textPreview":"original_file_name = 'statement.pdf',","textChars":39,"textLines":1,"bbox":[769,323.32,590,27.5]}
+{"kind":"textbox","id":"sh/by14r690","slide":16,"text":"  storage_name = 'demo-evidence.enc',","textPreview":"storage_name = 'demo-evidence.enc',","textChars":37,"textLines":1,"bbox":[769,348.4,590,27.5]}
+{"kind":"textbox","id":"sh/0nu5obax","slide":16,"text":"  media_type = 'application/pdf',","textPreview":"media_type = 'application/pdf',","textChars":33,"textLines":1,"bbox":[769,373.48,590,27.5]}
+{"kind":"textbox","id":"sh/lo3mxgri","slide":16,"text":"  file_size = 2048,","textPreview":"file_size = 2048,","textChars":19,"textLines":1,"bbox":[769,398.56,590,27.5]}
+{"kind":"textbox","id":"sh/y1cnm1sr","slide":16,"text":"  checksum = SHA2('demo',256),","textPreview":"checksum = SHA2('demo',256),","textChars":30,"textLines":1,"bbox":[769,423.64,590,27.5]}
+{"kind":"textbox","id":"sh/zml4v69c","slide":16,"text":"  nonce = UNHEX('00112233445566778899aabb'),","textPreview":"nonce = UNHEX('00112233445566778899aabb'),","textChars":44,"textLines":1,"bbox":[769,448.72,590,27.5]}
+{"kind":"textbox","id":"sh/8ru5sbat","slide":16,"text":"  key_id = 'demo-key',","textPreview":"key_id = 'demo-key',","textChars":22,"textLines":1,"bbox":[769,473.8,590,27.5]}
+{"kind":"textbox","id":"sh/9s361gre","slide":16,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,498.88,590,27.5]}
+{"kind":"textbox","id":"sh/jmp8ratg","slide":16,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,523.96,590,27.5]}
+{"kind":"textbox","id":"sh/ilg7ypcv","slide":16,"text":"Metadata stays in MySQL; encrypted evidence stays in file storage.","textPreview":"Metadata stays in MySQL; encrypted evidence stays in file storage.","textChars":66,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/5o7qtkbm","slide":16,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/4xckg8","slide":16,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. File metadata fixture only; no real ciphertext or usable uploaded file is represented. Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/irxfd6","slide":17,"title":"CASE_HISTORY TABLE","textShapes":23}
+{"kind":"textbox","id":"sh/fadcrah0","slide":17,"text":"CASE_HISTORY TABLE","textPreview":"CASE_HISTORY TABLE","textChars":18,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/0bmdkvil","slide":17,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/1cvut0z6","slide":17,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/2x4vm5gr","slide":17,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/nydcvahc","slide":17,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/ozmdofyh","slide":17,"text":"CREATE TABLE case_history (","textPreview":"CREATE TABLE case_history (","textChars":27,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/p0vuxkz2","slide":17,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/a1ovqpgn","slide":17,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/b2xczuh8","slide":17,"text":"  actor_id VARCHAR(12) NOT NULL,","textPreview":"actor_id VARCHAR(12) NOT NULL,","textChars":32,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/r21knyh0","slide":17,"text":"  status VARCHAR(30) NOT NULL,","textPreview":"status VARCHAR(30) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/q1sjet0f","slide":17,"text":"  note VARCHAR(2000) DEFAULT NULL,","textPreview":"note VARCHAR(2000) DEFAULT NULL,","textChars":34,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/d4j2p8z6","slide":17,"text":"  created_at DATETIME(6) NOT NULL,","textPreview":"created_at DATETIME(6) NOT NULL,","textChars":34,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/c3a1g3il","slide":17,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/3yhkjyh4","slide":17,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"shape","id":"sh/2x8jat0j","slide":17,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/p0z2l8za","slide":17,"text":"INSERT INTO case_history SET","textPreview":"INSERT INTO case_history SET","textChars":28,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/4zq1c3ip","slide":17,"text":"  id = 'CHI_001',","textPreview":"id = 'CHI_001',","textChars":17,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/nulkvih8","slide":17,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/mtcjmx0n","slide":17,"text":"  actor_id = 'UI_002',","textPreview":"actor_id = 'UI_002',","textChars":22,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/ypwnehkv","slide":17,"text":"  status = 'ACCEPTED',","textPreview":"status = 'ACCEPTED',","textChars":22,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/jq54nm1g","slide":17,"text":"  note = 'Accepted for initial review.',","textPreview":"note = 'Accepted for initial review.',","textChars":40,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/kre5gr21","slide":17,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ls7mpwjm","slide":17,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/6tgni1k7","slide":17,"text":"A case can have many recorded status events.","textPreview":"A case can have many recorded status events.","textChars":44,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/7up4r61s","slide":17,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/irxfd6","slide":17,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/dqwdhy","slide":18,"title":"CASE_SUMMARIES TABLE","textShapes":26}
+{"kind":"textbox","id":"sh/7qh0ju10","slide":18,"text":"CASE_SUMMARIES TABLE","textPreview":"CASE_SUMMARIES TABLE","textChars":20,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/srqhsz2l","slide":18,"text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/tszil4jq","slide":18,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/ut8zup0b","slide":18,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/fuh0nu1w","slide":18,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/gvqhwzih","slide":18,"text":"CREATE TABLE case_summaries (","textPreview":"CREATE TABLE case_summaries (","textChars":29,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/hwjip4j2","slide":18,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/ax4zi5k7","slide":18,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/byxgba1s","slide":18,"text":"  request_key VARCHAR(36) NOT NULL,","textPreview":"request_key VARCHAR(36) NOT NULL,","textChars":35,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/nqlsrulo","slide":18,"text":"  state VARCHAR(16) NOT NULL,","textPreview":"state VARCHAR(16) NOT NULL,","textChars":29,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/2pcbipk3","slide":18,"text":"  started_at DATETIME(6) NOT NULL,","textPreview":"started_at DATETIME(6) NOT NULL,","textChars":34,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/pcnat4je","slide":18,"text":"  encrypted_result MEDIUMBLOB,","textPreview":"encrypted_result MEDIUMBLOB,","textChars":30,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/obetkz2t","slide":18,"text":"  nonce VARBINARY(12) DEFAULT NULL,","textPreview":"nonce VARBINARY(12) DEFAULT NULL,","textChars":35,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/fmlsnalc","slide":18,"text":"  key_id VARCHAR(32) DEFAULT NULL,","textPreview":"key_id VARCHAR(32) DEFAULT NULL,","textChars":34,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/elcrepkr","slide":18,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,458.98,590,28.75]}
+{"kind":"textbox","id":"sh/1o3apk3i","slide":18,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,485.2,590,28.75]}
+{"kind":"shape","id":"sh/0nu9gf2x","slide":18,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/ri1sjalg","slide":18,"text":"INSERT INTO case_summaries SET","textPreview":"INSERT INTO case_summaries SET","textChars":30,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/6hsra5kv","slide":18,"text":"  id = 'CSI_001',","textPreview":"id = 'CSI_001',","textChars":17,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/udsb254n","slide":18,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/ve1sva58","slide":18,"text":"  request_key =","textPreview":"request_key =","textChars":15,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/wfat4fmt","slide":18,"text":"   '550e8400-e29b-41d4-a716-446655440000',","textPreview":"'550e8400-e29b-41d4-a716-446655440000',","textChars":42,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/hgjuxkne","slide":18,"text":"  state = 'RUNNING',","textPreview":"state = 'RUNNING',","textChars":20,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/ihsb654j","slide":18,"text":"  started_at = @now,","textPreview":"started_at = @now,","textChars":20,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ji1cza54","slide":18,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/4jat8fmp","slide":18,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/5k3u1kna","slide":18,"text":"One current summary-state row per case.","textPreview":"One current summary-state row per case.","textChars":39,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/qlcbap4v","slide":18,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/dqwdhy","slide":18,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/h30isp","slide":19,"title":"CASE_DOCUMENT_INDEXES TABLE","textShapes":22}
+{"kind":"textbox","id":"sh/pw3mh0fi","slide":19,"text":"CASE_DOCUMENT_INDEXES TABLE","textPreview":"CASE_DOCUMENT_INDEXES TABLE","textChars":27,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/29s3m5w7","slide":19,"text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/3al4fqxc","slide":19,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/czulsfe9","slide":19,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/d03mlkfu","slide":19,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/qxc3q5w3","slide":19,"text":"CREATE TABLE case_document_indexes (","textPreview":"CREATE TABLE case_document_indexes (","textChars":36,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/byl4jaxo","slide":19,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/03elwfe5","slide":19,"text":"  state VARCHAR(16) NOT NULL,","textPreview":"state VARCHAR(16) NOT NULL,","textChars":29,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/l4nmpkfq","slide":19,"text":"  request_key VARCHAR(36) NOT NULL,","textPreview":"request_key VARCHAR(36) NOT NULL,","textChars":35,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/d8r29w7u","slide":19,"text":"  started_at DATETIME(6) NOT NULL,","textPreview":"started_at DATETIME(6) NOT NULL,","textChars":34,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/snil0b69","slide":19,"text":"  encrypted_index MEDIUMBLOB,","textPreview":"encrypted_index MEDIUMBLOB,","textChars":29,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/rm9k76po","slide":19,"text":"  nonce VARBINARY(12) DEFAULT NULL,","textPreview":"nonce VARBINARY(12) DEFAULT NULL,","textChars":35,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ql03y1oj","slide":19,"text":"  key_id VARCHAR(32) DEFAULT NULL,","textPreview":"key_id VARCHAR(32) DEFAULT NULL,","textChars":34,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/1cb2dgn6","slide":19,"text":"  PRIMARY KEY (case_id)","textPreview":"PRIMARY KEY (case_id)","textChars":23,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/0b2l4b6l","slide":19,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,458.98,590,28.75]}
+{"kind":"shape","id":"sh/zatkb650","slide":19,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/e90321of","slide":19,"text":"INSERT INTO case_document_indexes SET","textPreview":"INSERT INTO case_document_indexes SET","textChars":37,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/hg721c7m","slide":19,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/gfy1sr61","slide":19,"text":"  state = 'RUNNING',","textPreview":"state = 'RUNNING',","textChars":20,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/8z2l8rex","slide":19,"text":"  request_key =","textPreview":"request_key =","textChars":15,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/90b2hwfi","slide":19,"text":"   '550e8400-e29b-41d4-a716-446655440000',","textPreview":"'550e8400-e29b-41d4-a716-446655440000',","textChars":42,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/mxk36hw7","slide":19,"text":"  started_at = @now;","textPreview":"started_at = @now;","textChars":20,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/7ytkfmxc","slide":19,"text":"The case ID is both the primary key and a foreign key.","textPreview":"The case ID is both the primary key and a foreign key.","textChars":54,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/w3mlcre9","slide":19,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/h30isp","slide":19,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/pz9gqr","slide":20,"title":"MEETINGS TABLE","textShapes":28}
+{"kind":"textbox","id":"sh/9kb6xcri","slide":20,"text":"MEETINGS TABLE","textPreview":"MEETINGS TABLE","textChars":14,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/mh072x8r","slide":20,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/ni9ov29c","slide":20,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/wn2p8rqt","slide":20,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/xobq1cre","slide":20,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/alk76h8n","slide":20,"text":"CREATE TABLE meetings (","textPreview":"CREATE TABLE meetings (","textChars":23,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/vmt8zm98","slide":20,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/crypwnap","slide":20,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/dsr6psra","slide":20,"text":"  starts_at DATETIME(6) NOT NULL,","textPreview":"starts_at DATETIME(6) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/lkr6pknu","slide":20,"text":"  ends_at DATETIME(6) NOT NULL,","textPreview":"ends_at DATETIME(6) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/kjipgf69","slide":20,"text":"  type VARCHAR(12) NOT NULL,","textPreview":"type VARCHAR(12) NOT NULL,","textChars":28,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/zi9ona5o","slide":20,"text":"  status VARCHAR(24) NOT NULL,","textPreview":"status VARCHAR(24) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/yh07e5o3","slide":20,"text":"  destination VARCHAR(500) NOT NULL,","textPreview":"destination VARCHAR(500) NOT NULL,","textChars":36,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/98b6tknq","slide":20,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/872pkf65","slide":20,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,458.98,590,28.75]}
+{"kind":"shape","id":"sh/7mtoru50","slide":20,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/mlk7ipof","slide":20,"text":"INSERT INTO meetings SET","textPreview":"INSERT INTO meetings SET","textChars":24,"textLines":1,"bbox":[769,223,590,25]}
+{"kind":"textbox","id":"sh/hcvqx4n2","slide":20,"text":"  id = 'MI_001',","textPreview":"id = 'MI_001',","textChars":16,"textLines":1,"bbox":[769,245.8,590,25]}
+{"kind":"textbox","id":"sh/wb2poz6h","slide":20,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,268.6,590,25]}
+{"kind":"textbox","id":"sh/gruhg7ip","slide":20,"text":"  request_key =","textPreview":"request_key =","textChars":15,"textLines":1,"bbox":[769,291.4,590,25]}
+{"kind":"textbox","id":"sh/1s3i9cza","slide":20,"text":"   '550e8400-e29b-41d4-a716-446655440000',","textPreview":"'550e8400-e29b-41d4-a716-446655440000',","textChars":42,"textLines":1,"bbox":[769,314.2,590,25]}
+{"kind":"textbox","id":"sh/epczex0z","slide":20,"text":"  starts_at = '2026-09-22 10:00:00',","textPreview":"starts_at = '2026-09-22 10:00:00',","textChars":36,"textLines":1,"bbox":[769,337,590,25]}
+{"kind":"textbox","id":"sh/fql072h4","slide":20,"text":"  ends_at = '2026-09-22 10:30:00',","textPreview":"ends_at = '2026-09-22 10:30:00',","textChars":34,"textLines":1,"bbox":[769,359.8,590,25]}
+{"kind":"textbox","id":"sh/ove1k7y1","slide":20,"text":"  type = 'ONLINE',","textPreview":"type = 'ONLINE',","textChars":18,"textLines":1,"bbox":[769,382.6,590,25]}
+{"kind":"textbox","id":"sh/pwnidczm","slide":20,"text":"  status = 'PROPOSED',","textPreview":"status = 'PROPOSED',","textChars":22,"textLines":1,"bbox":[769,405.4,590,25]}
+{"kind":"textbox","id":"sh/2tczix0v","slide":20,"text":"  destination = 'https://meet.example.test/demo',","textPreview":"destination = 'https://meet.example.test/demo',","textChars":49,"textLines":1,"bbox":[769,428.2,590,25]}
+{"kind":"textbox","id":"sh/3u50b2hg","slide":20,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,451,590,25]}
+{"kind":"textbox","id":"sh/4zah8nih","slide":20,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,473.8,590,25]}
+{"kind":"textbox","id":"sh/50ji1sz2","slide":20,"text":"Case-linked appointments support online or offline meetings.","textPreview":"Case-linked appointments support online or offline meetings.","textChars":60,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/7u9k7q1k","slide":20,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/pz9gqr","slide":20,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/mwxw71","slide":21,"title":"NOTIFICATIONS TABLE","textShapes":25}
+{"kind":"textbox","id":"sh/dgbapsfy","slide":21,"text":"NOTIFICATIONS TABLE","textPreview":"NOTIFICATIONS TABLE","textChars":19,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/qdkbudgn","slide":21,"text":"21","textPreview":"21","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/betsnix8","slide":21,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/03mt0nep","slide":21,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/l4vatsfa","slide":21,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/yhkbydwj","slide":21,"text":"CREATE TABLE notifications (","textPreview":"CREATE TABLE notifications (","textChars":28,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/zidsrix4","slide":21,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/g7i9o3yl","slide":21,"text":"  recipient_id VARCHAR(12) NOT NULL,","textPreview":"recipient_id VARCHAR(12) NOT NULL,","textChars":36,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/18rah8fq","slide":21,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/po3mx07q","slide":21,"text":"  meeting_id VARCHAR(12) DEFAULT NULL,","textPreview":"meeting_id VARCHAR(12) DEFAULT NULL,","textChars":38,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/4nulov65","slide":21,"text":"  message VARCHAR(250) NOT NULL,","textPreview":"message VARCHAR(250) NOT NULL,","textChars":32,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/3ml4vqpk","slide":21,"text":"  read_at DATETIME(6) DEFAULT NULL,","textPreview":"read_at DATETIME(6) DEFAULT NULL,","textChars":35,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ilc3mloz","slide":21,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/dsnm107m","slide":21,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"shape","id":"sh/cru5sv6h","slide":21,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/rql4zapw","slide":21,"text":"INSERT INTO notifications SET","textPreview":"INSERT INTO notifications SET","textChars":29,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/qpc3q5ob","slide":21,"text":"  id = 'NI_001',","textPreview":"id = 'NI_001',","textChars":16,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/1gnm5k7y","slide":21,"text":"  recipient_id = 'UI_001',","textPreview":"recipient_id = 'UI_001',","textChars":26,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/0fe5wf6d","slide":21,"text":"  case_id = 'CA_001',","textPreview":"case_id = 'CA_001',","textChars":21,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/kzmpsjep","slide":21,"text":"  meeting_id = 'MI_001',","textPreview":"meeting_id = 'MI_001',","textChars":24,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/lkv61ova","slide":21,"text":"  event_key = 'demo-meeting-proposed',","textPreview":"event_key = 'demo-meeting-proposed',","textChars":38,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/yx47q9wj","slide":21,"text":"  type = 'MEETING_PROPOSED',","textPreview":"type = 'MEETING_PROPOSED',","textChars":28,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/zydozed4","slide":21,"text":"  message = 'A meeting has been proposed.',","textPreview":"message = 'A meeting has been proposed.',","textChars":43,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/8nmpw3el","slide":21,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/9of658v6","slide":21,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,458.98,590,28.75]}
+{"kind":"textbox","id":"sh/ml47utwf","slide":21,"text":"One recipient can receive many private case updates.","textPreview":"One recipient can receive many private case updates.","textChars":52,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/7mdo3yd0","slide":21,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/mwxw71","slide":21,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/7oa51z","slide":22,"title":"LAWYER_REVIEWS TABLE","textShapes":24}
+{"kind":"textbox","id":"sh/f69w3ytc","slide":22,"text":"LAWYER_REVIEWS TABLE","textPreview":"LAWYER_REVIEWS TABLE","textChars":20,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/07idc3ax","slide":22,"text":"22","textPreview":"22","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/1sbe58bi","slide":22,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/q10v69sv","slide":22,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/r29czetg","slide":22,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/s3id8ja1","slide":22,"text":"CREATE TABLE lawyer_reviews (","textPreview":"CREATE TABLE lawyer_reviews (","textChars":29,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/d4ru1obm","slide":22,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/axkvidsz","slide":22,"text":"  lawyer_id VARCHAR(12) NOT NULL,","textPreview":"lawyer_id VARCHAR(12) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/bytwbitk","slide":22,"text":"  client_id VARCHAR(12) NOT NULL,","textPreview":"client_id VARCHAR(12) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/z6pcvu1g","slide":22,"text":"  case_id VARCHAR(12) NOT NULL,","textPreview":"case_id VARCHAR(12) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/y5gv2pkv","slide":22,"text":"  rating INT NOT NULL,","textPreview":"rating INT NOT NULL,","textChars":22,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/l87ux4j6","slide":22,"text":"  comment VARCHAR(2000) NOT NULL,","textPreview":"comment VARCHAR(2000) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/07yd4z21","slide":22,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/napwze1c","slide":22,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"shape","id":"sh/m9gv69kr","slide":22,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/9cre14ji","slide":22,"text":"INSERT INTO lawyer_reviews SET","textPreview":"INSERT INTO lawyer_reviews SET","textChars":30,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/8bid8z2x","slide":22,"text":"  id = 'RI_001',","textPreview":"id = 'RI_001',","textChars":16,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/vy9w3e1o","slide":22,"text":"  case_id = 'CA_002',","textPreview":"case_id = 'CA_002',","textChars":21,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/ux0va9k3","slide":22,"text":"  client_id = 'CI_101',","textPreview":"client_id = 'CI_101',","textChars":23,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/6tkf2d4b","slide":22,"text":"  lawyer_id = 'LI_01',","textPreview":"lawyer_id = 'LI_01',","textChars":22,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/rutgvilw","slide":22,"text":"  rating = 5,","textPreview":"rating = 5,","textChars":13,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/svmx4nm1","slide":22,"text":"  comment = 'Clear explanation - demo.',","textPreview":"comment = 'Clear explanation - demo.',","textChars":40,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/twvyxs3m","slide":22,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/i5kfyd4z","slide":22,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/j6tgrylk","slide":22,"text":"One review per case; all participants must match.","textPreview":"One review per case; all participants must match.","textChars":49,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/4r2x03m5","slide":22,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/7oa51z","slide":22,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records. Review uses a separate fictional closed case CA_002; this does not claim the current UI exposes a completed-case review flow. Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/hv7rwh","slide":23,"title":"ADMIN_ACTIVITY TABLE","textShapes":23}
+{"kind":"textbox","id":"sh/edwjihov","slide":23,"text":"ADMIN_ACTIVITY TABLE","textPreview":"ADMIN_ACTIVITY TABLE","textChars":20,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/1g7itw76","slide":23,"text":"23","textPreview":"23","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/gfy1kr61","slide":23,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/3ip0vmpc","slide":23,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/2hgjm1or","slide":23,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/p472xw7i","slide":23,"text":"CREATE TABLE admin_activity (","textPreview":"CREATE TABLE admin_activity (","textChars":29,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/ojy1or6x","slide":23,"text":"  id VARCHAR(12) NOT NULL,","textPreview":"id VARCHAR(12) NOT NULL,","textChars":26,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/b69kz6po","slide":23,"text":"  actor_id VARCHAR(12) NOT NULL,","textPreview":"actor_id VARCHAR(12) NOT NULL,","textChars":32,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/q5gjq1o3","slide":23,"text":"  target_id VARCHAR(12) NOT NULL,","textPreview":"target_id VARCHAR(12) NOT NULL,","textChars":33,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/sf2l8zut","slide":23,"text":"  action VARCHAR(40) NOT NULL,","textPreview":"action VARCHAR(40) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/t0bmh4ve","slide":23,"text":"  reason VARCHAR(300) NOT NULL,","textPreview":"reason VARCHAR(300) NOT NULL,","textChars":31,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/6dk36pcn","slide":23,"text":"  created_at DATETIME(6) NOT NULL,","textPreview":"created_at DATETIME(6) NOT NULL,","textChars":34,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/ret4fud8","slide":23,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/g3mlcju5","slide":23,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"shape","id":"sh/14vmlova","slide":23,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/e143a9cz","slide":23,"text":"INSERT INTO admin_activity SET","textPreview":"INSERT INTO admin_activity SET","textChars":30,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/f2d4jedk","slide":23,"text":"  id = 'ADI_001',","textPreview":"id = 'ADI_001',","textChars":17,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/o7m5gju1","slide":23,"text":"  actor_id = 'UI_003',","textPreview":"actor_id = 'UI_003',","textChars":22,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/p8fmpovm","slide":23,"text":"  target_id = 'UI_002',","textPreview":"target_id = 'UI_002',","textChars":23,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/dcrudkje","slide":23,"text":"  action = 'VERIFY_LAWYER',","textPreview":"action = 'VERIFY_LAWYER',","textChars":27,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/cbidkzit","slide":23,"text":"  reason = 'Demo credential check.',","textPreview":"reason = 'Demo credential check.',","textChars":36,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/ba9cbu18","slide":23,"text":"  created_at = @now,","textPreview":"created_at = @now,","textChars":20,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/q9gvip03","slide":23,"text":"  updated_at = @now;","textPreview":"updated_at = @now;","textChars":20,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/lgruh4zq","slide":23,"text":"Audit references are stored without declared foreign keys.","textPreview":"Audit references are stored without declared foreign keys.","textChars":58,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/0fidozi5","slide":23,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/hv7rwh","slide":23,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/y9183n","slide":24,"title":"ADMIN_CONTROL TABLE","textShapes":12}
+{"kind":"textbox","id":"sh/czudsvep","slide":24,"text":"ADMIN_CONTROL TABLE","textPreview":"ADMIN_CONTROL TABLE","textChars":19,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/bylwzqd4","slide":24,"text":"24","textPreview":"24","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/qxcvqlwj","slide":24,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/lone50v6","slide":24,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/03exwvel","slide":24,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/z25w3qdg","slide":24,"text":"CREATE TABLE admin_control (","textPreview":"CREATE TABLE admin_control (","textChars":28,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/y1wfulwv","slide":24,"text":"  id INT NOT NULL,","textPreview":"id INT NOT NULL,","textChars":18,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/9s7e90vi","slide":24,"text":"  PRIMARY KEY (id)","textPreview":"PRIMARY KEY (id)","textChars":18,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/8ryx0fex","slide":24,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"shape","id":"sh/il4n25cz","slide":24,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/jmdovadk","slide":24,"text":"INSERT INTO admin_control SET","textPreview":"INSERT INTO admin_control SET","textChars":29,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/kn654fu5","slide":24,"text":"  id = 1;","textPreview":"id = 1;","textChars":9,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/5of6xkvq","slide":24,"text":"A single row coordinates sensitive administrator operations.","textPreview":"A single row coordinates sensitive administrator operations.","textChars":60,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/6pon6pcb","slide":24,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/y9183n","slide":24,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/vd79tf","slide":25,"title":"ID_SEQUENCES TABLE","textShapes":17}
+{"kind":"textbox","id":"sh/qdofupkn","slide":25,"text":"ID_SEQUENCES TABLE","textPreview":"ID_SEQUENCES TABLE","textChars":18,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/dgfep4jy","slide":25,"text":"25","textPreview":"25","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/cf6xwz2d","slide":25,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/3adwjalw","slide":25,"text":"SAMPLE DATA INSERT","textPreview":"SAMPLE DATA INSERT","textChars":18,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/294fq5kb","slide":25,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/pcfelk32","slide":25,"text":"CREATE TABLE id_sequences (","textPreview":"CREATE TABLE id_sequences (","textChars":27,"textLines":1,"bbox":[89,223,590,26.25]}
+{"kind":"textbox","id":"sh/4bmxsf2h","slide":25,"text":"  prefix VARCHAR(8) CHARACTER SET ascii COLLATE","textPreview":"prefix VARCHAR(8) CHARACTER SET ascii COLLATE","textChars":47,"textLines":1,"bbox":[89,246.94,590,26.25]}
+{"kind":"textbox","id":"sh/n6hwve10","slide":25,"text":"   ascii_bin NOT NULL,","textPreview":"ascii_bin NOT NULL,","textChars":22,"textLines":1,"bbox":[89,270.88,590,26.25]}
+{"kind":"textbox","id":"sh/m58f29kv","slide":25,"text":"  next_value BIGINT NOT NULL,","textPreview":"next_value BIGINT NOT NULL,","textChars":29,"textLines":1,"bbox":[89,294.82,590,26.25]}
+{"kind":"textbox","id":"sh/4n294zup","slide":25,"text":"  PRIMARY KEY (prefix)","textPreview":"PRIMARY KEY (prefix)","textChars":22,"textLines":1,"bbox":[89,318.76,590,26.25]}
+{"kind":"textbox","id":"sh/pobqdkba","slide":25,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,342.7,590,26.25]}
+{"kind":"shape","id":"sh/2lkr2pcj","slide":25,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/3mt8but4","slide":25,"text":"INSERT INTO id_sequences","textPreview":"INSERT INTO id_sequences","textChars":24,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/gj290fut","slide":25,"text":"  (prefix, next_value) VALUES","textPreview":"(prefix, next_value) VALUES","textChars":29,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/hkbq9kby","slide":25,"text":"  ('UI_',4), ('CI_',102),","textPreview":"('UI_',4), ('CI_',102),","textChars":25,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/uh0ry5cn","slide":25,"text":"  ('LI_',2), ('AI_',2),","textPreview":"('LI_',2), ('AI_',2),","textChars":23,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/fit87at8","slide":25,"text":"  ('CA_',3), ('DI_',2);","textPreview":"('CA_',3), ('DI_',2);","textChars":23,"textLines":1,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/sfi9wfuh","slide":25,"text":"Locked counters allocate readable IDs such as UI_001.","textPreview":"Locked counters allocate readable IDs such as UI_001.","textChars":53,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/tgrq50b2","slide":25,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/vd79tf","slide":25,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/snh9kt","slide":26,"title":"FLYWAY_SCHEMA_HISTORY TABLE","textShapes":24}
+{"kind":"textbox","id":"sh/d4v65cve","slide":26,"text":"FLYWAY_SCHEMA_HISTORY TABLE","textPreview":"FLYWAY_SCHEMA_HISTORY TABLE","textChars":27,"textLines":1,"bbox":[70,38,1300,77]}
+{"kind":"textbox","id":"sh/q14naxwn","slide":26,"text":"26","textPreview":"26","textChars":2,"textLines":1,"bbox":[1340,772,45,25]}
+{"kind":"textbox","id":"sh/b2do32d8","slide":26,"text":"SCHEMA EXCERPT","textPreview":"SCHEMA EXCERPT","textChars":14,"textLines":1,"bbox":[75,140,620,44]}
+{"kind":"textbox","id":"sh/07mpgre5","slide":26,"text":"FRAMEWORK HISTORY QUERY","textPreview":"FRAMEWORK HISTORY QUERY","textChars":23,"textLines":1,"bbox":[755,140,620,44]}
+{"kind":"shape","id":"sh/l8f69wvq","slide":26,"bbox":[75,205,610,505]}
+{"kind":"textbox","id":"sh/y547ehwz","slide":26,"text":"CREATE TABLE flyway_schema_history (","textPreview":"CREATE TABLE flyway_schema_history (","textChars":36,"textLines":1,"bbox":[89,223,590,28.75]}
+{"kind":"textbox","id":"sh/z6do7mdk","slide":26,"text":"  installed_rank INT NOT NULL,","textPreview":"installed_rank INT NOT NULL,","textChars":30,"textLines":1,"bbox":[89,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/8b6pkre1","slide":26,"text":"  version VARCHAR(50) DEFAULT NULL,","textPreview":"version VARCHAR(50) DEFAULT NULL,","textChars":35,"textLines":1,"bbox":[89,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/9wf6dwvm","slide":26,"text":"  description VARCHAR(200) NOT NULL,","textPreview":"description VARCHAR(200) NOT NULL,","textChars":36,"textLines":1,"bbox":[89,301.66,590,28.75]}
+{"kind":"textbox","id":"sh/x8v6pcnm","slide":26,"text":"  type VARCHAR(20) NOT NULL,","textPreview":"type VARCHAR(20) NOT NULL,","textChars":28,"textLines":1,"bbox":[89,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/c7mpw7m1","slide":26,"text":"  script VARCHAR(1000) NOT NULL,","textPreview":"script VARCHAR(1000) NOT NULL,","textChars":32,"textLines":1,"bbox":[89,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/b6donm5g","slide":26,"text":"  installed_on timestamp NOT NULL DEFAULT","textPreview":"installed_on timestamp NOT NULL DEFAULT","textChars":41,"textLines":1,"bbox":[89,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/q547uh4v","slide":26,"text":"   CURRENT_TIMESTAMP,","textPreview":"CURRENT_TIMESTAMP,","textChars":21,"textLines":1,"bbox":[89,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/lcfqtw3i","slide":26,"text":"  success TINYINT(1) NOT NULL,","textPreview":"success TINYINT(1) NOT NULL,","textChars":30,"textLines":1,"bbox":[89,432.76,590,28.75]}
+{"kind":"textbox","id":"sh/kbmp0rmx","slide":26,"text":"  PRIMARY KEY (installed_rank)","textPreview":"PRIMARY KEY (installed_rank)","textChars":30,"textLines":1,"bbox":[89,458.98,590,28.75]}
+{"kind":"textbox","id":"sh/zad8rm5c","slide":26,"text":");","textPreview":");","textChars":2,"textLines":1,"bbox":[89,485.2,590,28.75]}
+{"kind":"shape","id":"sh/y947yh47","slide":26,"bbox":[755,205,610,505]}
+{"kind":"textbox","id":"sh/1gb6hsne","slide":26,"text":"SELECT installed_rank, version,","textPreview":"SELECT installed_rank, version,","textChars":31,"textLines":1,"bbox":[769,223,590,28.75]}
+{"kind":"textbox","id":"sh/gf2ponmt","slide":26,"text":"       description, type, success","textPreview":"description, type, success","textChars":33,"textLines":1,"bbox":[769,249.22,590,28.75]}
+{"kind":"textbox","id":"sh/sz6p47up","slide":26,"text":"FROM flyway_schema_history","textPreview":"FROM flyway_schema_history","textChars":26,"textLines":1,"bbox":[769,275.44,590,28.75]}
+{"kind":"textbox","id":"sh/tkfqxcva","slide":26,"text":"ORDER BY installed_rank;","textPreview":"ORDER BY installed_rank;","textChars":24,"textLines":1,"bbox":[769,301.66,590,28.75]}
+{"kind":"shape","id":"sh/6x472xcj","slide":26,"bbox":[769,327.88,590,28.75]}
+{"kind":"textbox","id":"sh/7yxov2d4","slide":26,"text":"-- Example migration result:","textPreview":"-- Example migration result:","textChars":28,"textLines":1,"bbox":[769,354.1,590,28.75]}
+{"kind":"textbox","id":"sh/gn6p87ul","slide":26,"text":"-- 12 | 12 | compact ids...","textPreview":"-- 12 | 12 | compact ids...","textChars":27,"textLines":1,"bbox":[769,380.32,590,28.75]}
+{"kind":"textbox","id":"sh/hofq1cv6","slide":26,"text":"-- JDBC | success = 1","textPreview":"-- JDBC | success = 1","textChars":21,"textLines":1,"bbox":[769,406.54,590,28.75]}
+{"kind":"textbox","id":"sh/ulo76xcv","slide":26,"text":"Flyway writes migration history automatically.","textPreview":"Flyway writes migration history automatically.","textChars":46,"textLines":1,"bbox":[75,726,1290,34]}
+{"kind":"textbox","id":"sh/fmx8z2d0","slide":26,"text":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textPreview":"Selected columns; full DDL in companion SQL. Fictional data only. @now / @demo_hash are setup variables.","textChars":104,"textLines":1,"bbox":[75,773,1250,22]}
+{"kind":"notes","id":"nt/snh9kt","slide":26,"text":"Schema excerpt for presentation; exact complete DDL is supplied separately. Fictional sample values, not live database records.  Source: project SHOW CREATE TABLE export after V12. @now and @demo_hash are setup variables from the companion SQL."}
+{"kind":"slide","id":"sl/jlnz2l","slide":27,"title":"Slide 27","textShapes":0}
+{"kind":"image","id":"im/bahgrexg","slide":27,"name":"","bbox":[0,0,1440,810]}
+{"kind":"notes","id":"nt/jlnz2l","slide":27,"text":"Original future-scope slide preserved from source PDF page 10. These are proposed extensions. Existing basic dashboards and external meeting links should not be described as future-only; this slide’s analytics/video items refer to richer reporting and integrated video."}
+{"kind":"slide","id":"sl/k7obc9","slide":28,"title":"Slide 28","textShapes":0}
+{"kind":"image","id":"im/uhcf2hs7","slide":28,"name":"","bbox":[0,0,1440,810]}
+{"kind":"notes","id":"nt/k7obc9","slide":28,"text":"Original conclusion preserved from source PDF page 11. Explain the local implementation accurately; avoid claiming verified production cloud deployment or measured accuracy/time-saving results."}

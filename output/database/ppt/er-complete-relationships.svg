@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="white"/>
+<text x="45" y="70" fill="#183D38" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">ER diagram: complete relationship index</text>
+<text x="45" y="111" fill="#183D38" font-family="Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">All 17 physical foreign-key constraints. Use this slide with the connected overview to include the secondary relationships.</text>
+<rect x="45" y="163" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="196" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">users</text>
+<rect x="570" y="163" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="196" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">admins</text>
+<polyline points="330,187 570,187" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="175" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="175" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="45" y="233" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: user_id, account_role</text>
+<rect x="45" y="252" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="285" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="570" y="252" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="285" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">case_document_indexes</text>
+<polyline points="330,276 570,276" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="264" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="264" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="45" y="322" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<rect x="45" y="341" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="374" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="570" y="341" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="374" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">case_history</text>
+<polyline points="330,365 570,365" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="353" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="353" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="45" y="411" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<rect x="45" y="430" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="463" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">users</text>
+<rect x="570" y="430" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="463" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">case_history</text>
+<polyline points="330,454 570,454" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="442" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="442" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="45" y="500" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: actor_id</text>
+<rect x="45" y="519" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="552" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="570" y="519" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="552" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">case_summaries</text>
+<polyline points="330,543 570,543" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="531" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="531" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="45" y="589" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<rect x="45" y="608" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="641" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">users</text>
+<rect x="570" y="608" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="641" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">clients</text>
+<polyline points="330,632 570,632" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="620" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="620" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="45" y="678" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: user_id, account_role</text>
+<rect x="45" y="697" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="730" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="570" y="697" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="730" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">documents</text>
+<polyline points="330,721 570,721" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="709" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="709" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="45" y="767" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<rect x="45" y="786" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="819" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">clients</text>
+<rect x="570" y="786" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="819" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">documents</text>
+<polyline points="330,810 570,810" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="798" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="798" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="45" y="856" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: uploaded_by</text>
+<rect x="45" y="875" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="187.5" y="908" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="570" y="875" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="740.0" y="908" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyer_reviews</text>
+<polyline points="330,899 570,899" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="345" y="887" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="450" y="887" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="45" y="945" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id, client_id, lawyer_id</text>
+<rect x="1005" y="163" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="196" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">clients</text>
+<rect x="1530" y="163" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="196" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyer_reviews</text>
+<polyline points="1290,187 1530,187" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="175" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="175" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="233" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: client_id</text>
+<rect x="1005" y="252" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="285" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyers</text>
+<rect x="1530" y="252" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="285" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyer_reviews</text>
+<polyline points="1290,276 1530,276" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="264" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="264" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="322" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: lawyer_id</text>
+<rect x="1005" y="341" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="374" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">users</text>
+<rect x="1530" y="341" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="374" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyers</text>
+<polyline points="1290,365 1530,365" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="353" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="353" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+<text x="1005" y="411" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: user_id, account_role</text>
+<rect x="1005" y="430" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="463" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">clients</text>
+<rect x="1530" y="430" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="463" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<polyline points="1290,454 1530,454" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="442" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="442" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="500" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: client_id</text>
+<rect x="1005" y="519" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="552" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">lawyers</text>
+<rect x="1530" y="519" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="552" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<polyline points="1290,543 1530,543" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="531" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="531" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="589" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: lawyer_id</text>
+<rect x="1005" y="608" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="641" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="1530" y="608" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="641" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">meetings</text>
+<polyline points="1290,632 1530,632" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="620" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="620" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="678" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<rect x="1005" y="697" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="730" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">users</text>
+<rect x="1530" y="697" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="730" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">notifications</text>
+<polyline points="1290,721 1530,721" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="709" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="709" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="767" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: recipient_id</text>
+<rect x="1005" y="786" width="285" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1147.5" y="819" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">legal_cases</text>
+<rect x="1530" y="786" width="340" height="48" rx="10" fill="#EDF5F0" stroke="#286E62"/>
+<text x="1700.0" y="819" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">notifications</text>
+<polyline points="1290,810 1530,810" fill="none" stroke="#286E62" stroke-width="2"/>
+<text x="1305" y="798" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+<text x="1410" y="798" fill="#183D38" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start">0..N</text>
+<text x="1005" y="856" fill="#183D38" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">FK: case_id</text>
+<text x="45" y="1035" fill="#183D38" font-family="Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start">No physical FKs: admin_activity, admin_control, id_sequences, flyway_schema_history. M:N clients/lawyers is represented by cases.</text>
+</svg>

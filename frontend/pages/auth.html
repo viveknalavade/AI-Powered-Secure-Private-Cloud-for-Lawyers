@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Account access | Secure Lawyer Cloud</title>
+  <link href="/css/vendor/bootstrap-5.3.8.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB">
+  <link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/discovery.css"><link rel="stylesheet" href="/css/dashboard.css">
+  <script src="/js/auth.js" defer></script><script src="/js/admin.js" defer></script><script src="/js/notifications.js" defer></script><script src="/js/meetings.js" defer></script><script src="/js/rag.js" defer></script>
+  <script src="/js/analysis.js" defer></script><script src="/js/documents.js" defer></script><script src="/js/cases.js" defer></script><script src="/js/lawyer-cases.js" defer></script><script src="/js/dashboard.js" defer></script><script src="/js/discovery.js" defer></script>
+  <link rel="stylesheet" href="/css/polish.css">
+  <script src="/js/polish.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="container d-flex justify-content-between align-items-center"><a class="brand" href="/"><span class="brand-mark">SL</span><span>Secure Lawyer<span class="brand-sub">CLOUD</span></span></a></div></header>
+<main id="main-content" tabindex="-1" class="container auth-main">
+  <div id="access-view" class="row g-5">
+    <section class="col-lg-5 auth-intro"><p class="eyebrow">YOUR LEGAL WORKSPACE STARTS HERE</p><h1>A trusted connection.<br>A clearer path forward.</h1><p class="intro-text">One place to begin your legal journey. Create your account or sign in to your dedicated workspace.</p><div class="trust-note"><strong>Built around your role</strong><p>Clients, lawyers, and administrators each have their own account space.</p></div><p class="small text-secondary">Discover verified lawyers, keep your case documents together, and arrange your next consultation.</p></section>
+    <section class="col-lg-7"><div class="auth-card">
+      <div class="auth-tabs" role="group" aria-label="Account access"><button id="show-login" class="tab-button selected" type="button" aria-pressed="true">Sign in</button><button id="show-register" class="tab-button" type="button" aria-pressed="false">Create account</button></div>
+      <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+      <form id="login-form"><h2>Welcome back</h2><p class="form-caption">Sign in to continue to your workspace.</p>
+        <label for="login-email">Email address</label><input class="form-control" id="login-email" name="email" type="email" autocomplete="username" maxlength="254" required>
+        <label for="login-password">Password</label><input class="form-control" id="login-password" name="password" type="password" autocomplete="current-password" maxlength="72" required>
+        <button class="btn btn-primary w-100 mt-4" type="submit">Sign in →</button><p class="form-footnote">For privacy, refreshing or closing this page signs you out locally. Sessions expire after 15 minutes.</p>
+      </form>
+      <form id="register-form" hidden><h2>Begin with your account</h2><p class="form-caption">Choose the account that fits your role.</p>
+        <label for="register-role">I am a</label><select class="form-select" id="register-role" name="role"><option value="CLIENT">Client — seeking legal support</option><option value="LAWYER">Lawyer — providing legal support</option></select>
+        <label for="register-name">Full name</label><input class="form-control" id="register-name" name="fullName" autocomplete="name" maxlength="120" required>
+        <div class="row g-3"><div class="col-sm-7"><label for="register-email">Email address</label><input class="form-control" id="register-email" name="email" type="email" autocomplete="email" maxlength="254" required></div><div class="col-sm-5"><label for="register-phone">Phone number</label><input class="form-control" id="register-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" minlength="10" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="9876543210" title="Enter a 10-digit Indian mobile number without +91" required></div></div>
+        <label for="register-password">Create password</label><input class="form-control" id="register-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="72" required aria-describedby="password-help"><small id="password-help" class="text-secondary">At least 12 characters. Maximum 72 UTF-8 bytes.</small>
+        <label for="confirm-password">Confirm password</label><input class="form-control" id="confirm-password" type="password" autocomplete="new-password" minlength="12" maxlength="72" required>
+        <fieldset id="lawyer-fields" hidden disabled><legend>Professional details</legend><p class="form-caption">Your profile starts as pending verification. An administrator reviews your professional information before your profile becomes discoverable.</p>
+          <label for="bar-number">Bar / licence registration number</label><input class="form-control" id="bar-number" name="barRegistrationNumber" maxlength="100" required>
+          <div class="row g-3"><div class="col-sm-8"><label for="specialization">Specialization</label><select class="form-select" id="specialization" name="specialization" required><option>Civil Law</option><option>Criminal Law</option><option>Family Law</option><option>Corporate Law</option><option>Property Law</option><option>Cyber Law</option><option>Constitutional Law</option><option>Tax Law</option><option>Intellectual Property</option><option>Employment Law</option></select></div><div class="col-sm-4"><label for="experience">Years of experience</label><input class="form-control" id="experience" name="yearsOfExperience" type="number" min="0" max="80" value="0" required></div></div>
+          <label for="address">Office address (optional)</label><input class="form-control" id="address" name="address" maxlength="500">
+          <div class="row g-3"><div class="col-sm-6"><label for="city">City (optional)</label><input class="form-control" id="city" name="city" maxlength="100"></div><div class="col-sm-6"><label for="state">State (optional)</label><input class="form-control" id="state" name="state" maxlength="100"></div></div>
+          <label for="languages">Languages (optional)</label><input class="form-control" id="languages" name="languages" maxlength="500" placeholder="English, Hindi">
+          <label for="education">Education (optional)</label><textarea class="form-control" id="education" name="education" maxlength="2000" rows="2"></textarea>
+          <label for="professional-experience">Professional experience (optional)</label><textarea class="form-control" id="professional-experience" name="professionalExperience" maxlength="4000" rows="2"></textarea>
+          <label for="biography">Short biography (optional)</label><textarea class="form-control" id="biography" name="biography" maxlength="2000" rows="2"></textarea>
+          <div class="row g-3"><div class="col-sm-7"><label for="consultation-type">Consultation type</label><select class="form-select" id="consultation-type" name="consultationType"><option value="BOTH">Online and offline</option><option value="ONLINE">Online</option><option value="OFFLINE">Offline</option></select></div><div class="col-sm-5"><label for="fee">Consultation fee (₹, optional)</label><input class="form-control" id="fee" name="consultationFee" type="number" min="0" max="99999999.99" step="0.01"></div></div>
+        </fieldset>
+        <button class="btn btn-primary w-100 mt-4" type="submit">Create account →</button><p class="form-footnote">Administrator accounts are provisioned separately by the platform operator.</p>
+      </form>
+    </div></section>
+  </div>
+  <section id="workspace-view" hidden><div id="workspace-feedback" class="feedback" role="status" hidden></div><div id="workspace-content"></div></section>
+</main><footer class="container d-flex justify-content-between"><span>Secure Lawyer Cloud</span><span>Your private legal workspace</span></footer>
+</body></html>
+
+
+

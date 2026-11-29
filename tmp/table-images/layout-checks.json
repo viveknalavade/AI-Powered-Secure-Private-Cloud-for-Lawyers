@@ -1,0 +1,115 @@
+[
+  {
+    "name": "01_users",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "02_clients",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "03_lawyers",
+    "overflows": [],
+    "fonts": [
+      "22px",
+      "22px"
+    ]
+  },
+  {
+    "name": "04_admins",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "05_legal_cases",
+    "overflows": [],
+    "fonts": [
+      "21px"
+    ]
+  },
+  {
+    "name": "06_documents",
+    "overflows": [],
+    "fonts": [
+      "23px"
+    ]
+  },
+  {
+    "name": "07_case_history",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "08_case_summaries",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "09_case_document_indexes",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "10_meetings",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "11_notifications",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "12_lawyer_reviews",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "13_admin_activity",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "14_admin_control",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "15_id_sequences",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  },
+  {
+    "name": "16_flyway_schema_history",
+    "overflows": [],
+    "fonts": [
+      "24px"
+    ]
+  }
+]
